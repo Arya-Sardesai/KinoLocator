@@ -1,16 +1,16 @@
 {
  "stats_version": 1,
- "generated_at": "2026-11-28T21:06:21.691326+00:00",
- "days": 43,
+ "generated_at": "2026-11-29T08:57:59.429815+00:00",
+ "days": 44,
  "first_day": "2026-10-12",
- "last_day": "2026-11-28",
+ "last_day": "2026-11-29",
  "screening_dates": {
   "first": "2026-10-12",
   "last": "2027-02-09"
  },
  "totals": {
   "screenings": 968,
-  "films": 294,
+  "films": 295,
   "cinemas": 5
  },
  "decades": [
@@ -63,11 +63,11 @@
   },
   "new": {
    "films": 89,
-   "screenings": 576
+   "screenings": 575
   },
   "unknown_year": {
-   "films": 72,
-   "screenings": 132
+   "films": 73,
+   "screenings": 133
   }
  },
  "languages": [
@@ -139,7 +139,7 @@
    "title": "Wicker",
    "year": 2026,
    "tmdb_id": 1195803,
-   "screenings": 42
+   "screenings": 41
   },
   {
    "title": "LA BOLA NEGRA",

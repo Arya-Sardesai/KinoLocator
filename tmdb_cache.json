@@ -812,23 +812,6 @@
    "title": "Drazen",
    "year": 2024
   },
-  "1315657": {
-   "directors": [
-    "İlker Çatak"
-   ],
-   "fetched_at": "2026-10-30T07:13:23.131975+00:00",
-   "genres": [
-    "Drama"
-   ],
-   "id": 1315657,
-   "original_language": "tr",
-   "original_title": "Gelbe Briefe",
-   "overview": "The marriage of Derya and Aziz is under pressure after losing their jobs because of state arbitrariness and moving to Istanbul to live with Aziz's parents. They and their 13-year-old daughter Ezgi have to redefine their way of life.",
-   "poster_path": "/8Sxp3QIdamyoAfgLsUaGCQ1Z1ID.jpg",
-   "runtime": 128,
-   "title": "Yellow Letters",
-   "year": 2026
-  },
   "1317149": {
    "directors": [
     "Kirk Jones"
@@ -3081,7 +3064,7 @@
    "directors": [
     "Brad Bird"
    ],
-   "fetched_at": "2026-10-30T07:13:23.131975+00:00",
+   "fetched_at": "2026-11-29T08:49:51.835672+00:00",
    "genres": [
     "Animation",
     "Science Fiction",
@@ -3093,7 +3076,7 @@
    "original_title": "Ray Gunn",
    "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
    "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-   "runtime": 119,
+   "runtime": 120,
    "title": "Ray Gunn",
    "year": 2026
   },
