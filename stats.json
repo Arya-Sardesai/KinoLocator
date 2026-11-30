@@ -1,16 +1,16 @@
 {
  "stats_version": 1,
- "generated_at": "2026-11-29T21:33:59.097378+00:00",
- "days": 44,
+ "generated_at": "2026-11-30T10:02:34.035709+00:00",
+ "days": 45,
  "first_day": "2026-10-12",
- "last_day": "2026-11-29",
+ "last_day": "2026-11-30",
  "screening_dates": {
   "first": "2026-10-12",
   "last": "2027-02-09"
  },
  "totals": {
   "screenings": 968,
-  "films": 295,
+  "films": 296,
   "cinemas": 5
  },
  "decades": [
@@ -63,11 +63,11 @@
   },
   "new": {
    "films": 89,
-   "screenings": 575
+   "screenings": 566
   },
   "unknown_year": {
-   "films": 73,
-   "screenings": 133
+   "films": 74,
+   "screenings": 142
   }
  },
  "languages": [

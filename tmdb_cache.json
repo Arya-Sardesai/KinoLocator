@@ -57,23 +57,6 @@
    "title": "Xalé",
    "year": 2023
   },
-  "1021848": {
-   "directors": [
-    "Lance Hammer"
-   ],
-   "fetched_at": "2026-10-31T07:02:11.186923+00:00",
-   "genres": [
-    "Drama"
-   ],
-   "id": 1021848,
-   "original_language": "en",
-   "original_title": "Queen at Sea",
-   "overview": "As advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and autonomy.",
-   "poster_path": "/ueYawr1nldKchzyP8Q9KJpn31SK.jpg",
-   "runtime": 121,
-   "title": "Queen at Sea",
-   "year": 2026
-  },
   "1030970": {
    "directors": [
     "Miha Hočevar"
@@ -96,7 +79,7 @@
    "directors": [
     "Zhang Yimou"
    ],
-   "fetched_at": "2026-10-31T07:02:11.186923+00:00",
+   "fetched_at": "2026-11-30T09:54:54.870265+00:00",
    "genres": [
     "Drama"
    ],
@@ -1572,23 +1555,6 @@
    "title": "The Lost Boys",
    "year": 1987
   },
-  "1579941": {
-   "directors": [
-    "Giselle Bonilla"
-   ],
-   "fetched_at": "2026-10-31T07:02:11.186923+00:00",
-   "genres": [
-    "Comedy"
-   ],
-   "id": 1579941,
-   "original_language": "en",
-   "original_title": "The Musical",
-   "overview": "Doug, a frustrated playwright and middle school theater teacher, learns his ex is dating his nemesis, the school principal. To get revenge and cost him a Blue Ribbon Award, Doug secretly stages the most inappropriate play imaginable.",
-   "poster_path": "/paoRPVNta4eYyPO1vsdHTK8dUYa.jpg",
-   "runtime": 84,
-   "title": "The Musical",
-   "year": 2026
-  },
   "1580": {
    "directors": [
     "Alfred Hitchcock"
@@ -2018,6 +1984,21 @@
    "title": "High Ground",
    "year": 2026
   },
+  "1781858": {
+   "directors": [
+    "Stephen Crowe"
+   ],
+   "fetched_at": "2026-11-30T09:54:54.870265+00:00",
+   "genres": [],
+   "id": 1781858,
+   "original_language": "en",
+   "original_title": "The Minotaur",
+   "overview": "The Minotaur is a retelling of the Greek myth about a half man / half bull who is imprisoned in a labyrinth by King Minos. The film is made from 35mm slides found on eBay, each with a drawing scratched into the surface. Employing 2,500 drawings, The Minotaur took 10 months to make—having gone through several early forms including as a computer game and a clumsy animation made solely from mosaics. Music written and performed by Stephen Crowe.",
+   "poster_path": null,
+   "runtime": 5,
+   "title": "The Minotaur",
+   "year": 2026
+  },
   "1799772": {
    "directors": [
     "Luís Mendonça"
@@ -2360,25 +2341,6 @@
    "title": "A Short Film About Love",
    "year": 1988
   },
-  "313297": {
-   "directors": [
-    "Travis Knight"
-   ],
-   "fetched_at": "2026-10-31T07:02:11.186923+00:00",
-   "genres": [
-    "Animation",
-    "Adventure",
-    "Family"
-   ],
-   "id": 313297,
-   "original_language": "en",
-   "original_title": "Kubo and the Two Strings",
-   "overview": "Kubo mesmerizes the people in his village with his magical gift for spinning wild tales with origami. When he accidentally summons an evil spirit seeking vengeance, Kubo is forced to go on a quest to solve the mystery of his fallen samurai father and his mystical weaponry, as well as discover his own magical powers.",
-   "poster_path": "/la6QA9tk4Foq8OBH2Dyh5dTcw6H.jpg",
-   "runtime": 102,
-   "title": "Kubo and the Two Strings",
-   "year": 2016
-  },
   "329498": {
    "directors": [
     "Youssef Chahine"
@@ -2396,26 +2358,6 @@
    "runtime": 128,
    "title": "Dawn of a New Day",
    "year": 1964
-  },
-  "339877": {
-   "directors": [
-    "DK Welchman",
-    "Hugh Welchman"
-   ],
-   "fetched_at": "2026-10-31T07:02:11.186923+00:00",
-   "genres": [
-    "Animation",
-    "Drama",
-    "History"
-   ],
-   "id": 339877,
-   "original_language": "en",
-   "original_title": "Loving Vincent",
-   "overview": "A young man arrives at the last hometown of painter Vincent van Gogh to deliver the troubled artist's final letter and ends up investigating his final days there.",
-   "poster_path": "/56sq57kDm7XgyXBYrgJLumo0Jac.jpg",
-   "runtime": 95,
-   "title": "Loving Vincent",
-   "year": 2017
   },
   "372058": {
    "directors": [
@@ -2914,7 +2856,7 @@
    "directors": [
     "Lukas Moodysson"
    ],
-   "fetched_at": "2026-10-31T07:02:11.186923+00:00",
+   "fetched_at": "2026-11-30T09:54:54.870265+00:00",
    "genres": [
     "Drama",
     "Comedy",
@@ -2987,9 +2929,9 @@
   },
   "848700": {
    "directors": [
-    "Andrey Zvyagintsev"
+    "Andrei Zvyagintsev"
    ],
-   "fetched_at": "2026-10-31T07:02:11.186923+00:00",
+   "fetched_at": "2026-11-30T09:54:54.870265+00:00",
    "genres": [
     "Drama",
     "Crime",
@@ -3000,7 +2942,7 @@
    "original_title": "Minotaure",
    "overview": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
    "poster_path": "/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
-   "runtime": 135,
+   "runtime": 142,
    "title": "Minotaur",
    "year": 2026
   },
@@ -6317,6 +6259,30 @@
     }
    ],
    "total": 66
+  },
+  "minotaur|2026": {
+   "fetched_at": "2026-11-30T09:54:54.870265+00:00",
+   "loose": [
+    {
+     "id": 1781858,
+     "original_language": "en",
+     "original_title": "The Minotaur",
+     "title": "The Minotaur",
+     "vote_count": 0,
+     "year": 2026
+    }
+   ],
+   "results": [
+    {
+     "id": 848700,
+     "original_language": "fr",
+     "original_title": "Minotaure",
+     "title": "Minotaur",
+     "vote_count": 63,
+     "year": 2026
+    }
+   ],
+   "total": 2
   },
   "morvern callar": {
    "fetched_at": "2026-11-26T09:36:14.084781+00:00",
