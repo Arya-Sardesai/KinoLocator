@@ -2946,6 +2946,25 @@
    "title": "Minotaur",
    "year": 2026
   },
+  "8836": {
+   "directors": [
+    "Chris Carter"
+   ],
+   "fetched_at": "2026-12-01T03:55:04.363624+00:00",
+   "genres": [
+    "Mystery",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "id": 8836,
+   "original_language": "en",
+   "original_title": "The X-Files: I Want to Believe",
+   "overview": "Mulder and Scully are called back to duty by the FBI when a former priest claims to be receiving psychic visions pertaining to a kidnapped agent.",
+   "poster_path": "/3zQMhutUMJP6lK49x7i2YfsOHL9.jpg",
+   "runtime": 104,
+   "title": "The X-Files: I Want to Believe",
+   "year": 2008
+  },
   "901251": {
    "directors": [
     "Niels Arden Oplev"
@@ -3432,23 +3451,8 @@
    ],
    "total": 6
   },
-  "avengers doomsday": {
-   "fetched_at": "2026-11-24T00:57:11.776467+00:00",
-   "loose": [],
-   "results": [
-    {
-     "id": 1003596,
-     "original_language": "en",
-     "original_title": "Avengers: Doomsday",
-     "title": "Avengers: Doomsday",
-     "vote_count": 0,
-     "year": 2026
-    }
-   ],
-   "total": 1
-  },
   "avengers doomsday in digital 3d": {
-   "fetched_at": "2026-11-24T00:57:11.776467+00:00",
+   "fetched_at": "2026-12-01T03:55:04.363624+00:00",
    "loose": [],
    "results": [],
    "total": 0
@@ -4431,7 +4435,7 @@
    "total": 79
   },
   "doomsday in digital 3d": {
-   "fetched_at": "2026-11-24T00:57:11.776467+00:00",
+   "fetched_at": "2026-12-01T03:55:04.363624+00:00",
    "loose": [],
    "results": [],
    "total": 0
@@ -5520,6 +5524,36 @@
     }
    ],
    "total": 26
+  },
+  "i want to believe vrach frankenshteyn": {
+   "fetched_at": "2026-12-01T03:55:04.363624+00:00",
+   "loose": [
+    {
+     "id": 8836,
+     "original_language": "en",
+     "original_title": "The X-Files: I Want to Believe",
+     "title": "The X-Files: I Want to Believe",
+     "vote_count": 1761,
+     "year": 2008
+    }
+   ],
+   "results": [],
+   "total": 1
+  },
+  "i want to believe vrach frankenshteyn|2008": {
+   "fetched_at": "2026-12-01T03:55:04.363624+00:00",
+   "loose": [
+    {
+     "id": 8836,
+     "original_language": "en",
+     "original_title": "The X-Files: I Want to Believe",
+     "title": "The X-Files: I Want to Believe",
+     "vote_count": 1761,
+     "year": 2008
+    }
+   ],
+   "results": [],
+   "total": 1
   },
   "in waves": {
    "fetched_at": "2026-11-27T22:00:53.471464+00:00",
@@ -7206,12 +7240,6 @@
    "results": [],
    "total": 1
   },
-  "sunrise on the reaping in digita": {
-   "fetched_at": "2026-11-24T00:57:11.776467+00:00",
-   "loose": [],
-   "results": [],
-   "total": 0
-  },
   "teenage sex and death at camp miasma": {
    "fetched_at": "2026-11-24T23:03:34.112015+00:00",
    "loose": [],
@@ -7577,14 +7605,14 @@
    "total": 1
   },
   "the fellowship of the rings": {
-   "fetched_at": "2026-11-24T00:57:11.776467+00:00",
+   "fetched_at": "2026-12-01T03:55:04.363624+00:00",
    "loose": [
     {
      "id": 120,
      "original_language": "en",
      "original_title": "The Lord of the Rings: The Fellowship of the Ring",
      "title": "The Lord of the Rings: The Fellowship of the Ring",
-     "vote_count": 28948,
+     "vote_count": 29002,
      "year": 2001
     },
     {
@@ -7616,14 +7644,14 @@
    "total": 4
   },
   "the fellowship of the rings|2001": {
-   "fetched_at": "2026-11-24T00:57:11.776467+00:00",
+   "fetched_at": "2026-12-01T03:55:04.363624+00:00",
    "loose": [
     {
      "id": 120,
      "original_language": "en",
      "original_title": "The Lord of the Rings: The Fellowship of the Ring",
      "title": "The Lord of the Rings: The Fellowship of the Ring",
-     "vote_count": 28948,
+     "vote_count": 28999,
      "year": 2001
     },
     {
@@ -7810,36 +7838,6 @@
     }
    ],
    "total": 211
-  },
-  "the hunger games sunrise on the reaping": {
-   "fetched_at": "2026-11-24T00:57:11.776467+00:00",
-   "loose": [],
-   "results": [
-    {
-     "id": 1300968,
-     "original_language": "en",
-     "original_title": "The Hunger Games: Sunrise on the Reaping",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "vote_count": 268,
-     "year": 2026
-    }
-   ],
-   "total": 1
-  },
-  "the hunger games sunrise on the reaping in digita": {
-   "fetched_at": "2026-11-24T00:57:11.776467+00:00",
-   "loose": [
-    {
-     "id": 1300968,
-     "original_language": "en",
-     "original_title": "The Hunger Games: Sunrise on the Reaping",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "vote_count": 268,
-     "year": 2026
-    }
-   ],
-   "results": [],
-   "total": 1
   },
   "the invite": {
    "fetched_at": "2026-11-24T23:03:34.112015+00:00",
@@ -8045,14 +8043,14 @@
    "total": 0
   },
   "the lord of the rings the fellowship of the rings": {
-   "fetched_at": "2026-11-24T00:57:11.776467+00:00",
+   "fetched_at": "2026-12-01T03:55:04.363624+00:00",
    "loose": [
     {
      "id": 120,
      "original_language": "en",
      "original_title": "The Lord of the Rings: The Fellowship of the Ring",
      "title": "The Lord of the Rings: The Fellowship of the Ring",
-     "vote_count": 28947,
+     "vote_count": 29001,
      "year": 2001
     },
     {
@@ -8076,14 +8074,14 @@
    "total": 3
   },
   "the lord of the rings the fellowship of the rings|2001": {
-   "fetched_at": "2026-11-24T00:57:11.776467+00:00",
+   "fetched_at": "2026-12-01T03:55:04.363624+00:00",
    "loose": [
     {
      "id": 120,
      "original_language": "en",
      "original_title": "The Lord of the Rings: The Fellowship of the Ring",
      "title": "The Lord of the Rings: The Fellowship of the Ring",
-     "vote_count": 28947,
+     "vote_count": 28999,
      "year": 2001
     },
     {
@@ -8099,14 +8097,14 @@
    "total": 2
   },
   "the lord of the rings the return of the king": {
-   "fetched_at": "2026-11-24T00:57:11.776467+00:00",
+   "fetched_at": "2026-12-01T03:55:04.363624+00:00",
    "loose": [
     {
      "id": 1361,
      "original_language": "en",
      "original_title": "The Return of the King",
      "title": "The Return of the King",
-     "vote_count": 230,
+     "vote_count": 231,
      "year": 1980
     },
     {
@@ -8132,14 +8130,14 @@
      "original_language": "en",
      "original_title": "The Lord of the Rings: The Return of the King",
      "title": "The Lord of the Rings: The Return of the King",
-     "vote_count": 27896,
+     "vote_count": 27947,
      "year": 2003
     }
    ],
    "total": 4
   },
   "the lord of the rings the two towers": {
-   "fetched_at": "2026-11-24T00:57:11.776467+00:00",
+   "fetched_at": "2026-12-01T03:55:04.363624+00:00",
    "loose": [
     {
      "id": 622236,
@@ -8156,7 +8154,7 @@
      "original_language": "en",
      "original_title": "The Lord of the Rings: The Two Towers",
      "title": "The Lord of the Rings: The Two Towers",
-     "vote_count": 25049,
+     "vote_count": 25099,
      "year": 2002
     }
    ],
@@ -9032,6 +9030,36 @@
     }
    ],
    "total": 20
+  },
+  "the x files i want to believe vrach frankenshteyn": {
+   "fetched_at": "2026-12-01T03:55:04.363624+00:00",
+   "loose": [
+    {
+     "id": 8836,
+     "original_language": "en",
+     "original_title": "The X-Files: I Want to Believe",
+     "title": "The X-Files: I Want to Believe",
+     "vote_count": 1761,
+     "year": 2008
+    }
+   ],
+   "results": [],
+   "total": 1
+  },
+  "the x files i want to believe vrach frankenshteyn|2008": {
+   "fetched_at": "2026-12-01T03:55:04.363624+00:00",
+   "loose": [
+    {
+     "id": 8836,
+     "original_language": "en",
+     "original_title": "The X-Files: I Want to Believe",
+     "title": "The X-Files: I Want to Believe",
+     "vote_count": 1761,
+     "year": 2008
+    }
+   ],
+   "results": [],
+   "total": 1
   },
   "the yellow tie": {
    "fetched_at": "2026-11-27T22:00:53.471464+00:00",
