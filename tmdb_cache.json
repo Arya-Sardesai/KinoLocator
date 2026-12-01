@@ -975,7 +975,7 @@
    "directors": [
     "György Pálfi"
    ],
-   "fetched_at": "2026-11-01T07:36:44.544666+00:00",
+   "fetched_at": "2026-12-01T17:27:35.328330+00:00",
    "genres": [
     "Adventure",
     "Drama"
@@ -988,23 +988,6 @@
    "runtime": 96,
    "title": "Hen",
    "year": 2026
-  },
-  "1385616": {
-   "directors": [
-    "Sinung Winahyoko"
-   ],
-   "fetched_at": "2026-11-01T07:36:44.544666+00:00",
-   "genres": [
-    "Drama"
-   ],
-   "id": 1385616,
-   "original_language": "id",
-   "original_title": "Babon",
-   "overview": "Maria receives a text message informing her husband has been jailed for a drug case. She has to find some money for ransom. But her neighbours who get involved in the drug case have a different solution to get the money and put her daughter into a traumatized situation.",
-   "poster_path": "/AbLsh3Nd6RQnH2aVrhULwOqK0My.jpg",
-   "runtime": 14,
-   "title": "Hen",
-   "year": 2024
   },
   "1390255": {
    "directors": [
@@ -1027,7 +1010,7 @@
   },
   "1390515": {
    "directors": [],
-   "fetched_at": "2026-11-01T07:36:44.544666+00:00",
+   "fetched_at": "2026-12-01T17:27:35.328330+00:00",
    "genres": [],
    "id": 1390515,
    "original_language": "id",
@@ -1488,7 +1471,7 @@
    "directors": [
     "Nico Scheepers"
    ],
-   "fetched_at": "2026-11-01T07:36:44.544666+00:00",
+   "fetched_at": "2026-12-01T17:27:35.328330+00:00",
    "genres": [
     "Horror"
    ],
@@ -3268,14 +3251,14 @@
    "total": 1
   },
   "akashi": {
-   "fetched_at": "2026-11-24T11:00:06.821781+00:00",
+   "fetched_at": "2026-12-01T17:27:35.328330+00:00",
    "loose": [
     {
      "id": 18095,
      "original_language": "ja",
      "original_title": "ドラゴンボールＧＴ 悟空外伝！ 勇気の証しは四星球",
      "title": "Dragon Ball GT: A Hero's Legacy",
-     "vote_count": 406,
+     "vote_count": 407,
      "year": 1997
     },
     {
