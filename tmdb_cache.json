@@ -255,6 +255,23 @@
    "title": "Three Colors: Red",
    "year": 1994
   },
+  "1113643": {
+   "directors": [
+    "Mitra Farahani"
+   ],
+   "fetched_at": "2026-12-02T22:47:46.922792+00:00",
+   "genres": [
+    "Documentary"
+   ],
+   "id": 1113643,
+   "original_language": "fa",
+   "original_title": "بهجت صدر: زمان معلق",
+   "overview": "Behjat Sadr is one of the pioneers and masters of modern art in Iran. This film is a journey into the life and works of a poetic and brilliant painter. Ms. Sadr guides us through her intense, find compelling canvases, order musing on her process, pharmacy her influences, and her complicated relationship with fame and mortality. Her highly abstract mind wanders into dark, mysterious beautiful spaces, and the camera follows her, providing visual access and correlatives to her imagination.",
+   "poster_path": "/mGBydBIT5qZPy2ozB2zUpKYC8M6.jpg",
+   "runtime": 46,
+   "title": "Behjat Sadr: Time Suspended",
+   "year": 2006
+  },
   "1124142": {
    "directors": [
     "Andrew Patterson"
@@ -1877,6 +1894,23 @@
    "runtime": 98,
    "title": "Black Christmas",
    "year": 1974
+  },
+  "169448": {
+   "directors": [
+    "Mitra Farahani"
+   ],
+   "fetched_at": "2026-12-02T22:47:46.922792+00:00",
+   "genres": [
+    "Documentary"
+   ],
+   "id": 169448,
+   "original_language": "fa",
+   "original_title": "فی‌فی از خوشحالی زوزه می‌کشد",
+   "overview": "Bahman Mohassess was a celebrated artist at the time of the Shah. Trained in Italy, he created sculptures and paintings in his homeland. But audiences often took offence at the pronounced phalli on his mostly naked bronze figures and his work was regularly censored. All traces of him were lost after the revolution. It was said he destroyed his remaining paintings and disappeared.",
+   "poster_path": "/6QyZtzE6hwB6hoaO0fUq149PGfy.jpg",
+   "runtime": 96,
+   "title": "Fifi Howls from Happiness",
+   "year": 2013
   },
   "1755291": {
    "directors": [
@@ -3563,6 +3597,21 @@
    ],
    "total": 5
   },
+  "behjat sadr time suspended": {
+   "fetched_at": "2026-12-02T22:47:46.922792+00:00",
+   "loose": [],
+   "results": [
+    {
+     "id": 1113643,
+     "original_language": "fa",
+     "original_title": "بهجت صدر: زمان معلق",
+     "title": "Behjat Sadr: Time Suspended",
+     "vote_count": 0,
+     "year": 2006
+    }
+   ],
+   "total": 1
+  },
   "black christmas": {
    "fetched_at": "2026-11-28T08:56:52.750603+00:00",
    "loose": [
@@ -4633,6 +4682,21 @@
     }
    ],
    "total": 46
+  },
+  "fifi howls from happiness": {
+   "fetched_at": "2026-12-02T22:47:46.922792+00:00",
+   "loose": [],
+   "results": [
+    {
+     "id": 169448,
+     "original_language": "fa",
+     "original_title": "فی‌فی از خوشحالی زوزه می‌کشد",
+     "title": "Fifi Howls from Happiness",
+     "vote_count": 15,
+     "year": 2013
+    }
+   ],
+   "total": 1
   },
   "filipinana": {
    "fetched_at": "2026-12-02T11:50:56.573685+00:00",

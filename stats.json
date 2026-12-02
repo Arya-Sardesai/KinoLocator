@@ -1,6 +1,6 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-02T11:58:25.368162+00:00",
+ "generated_at": "2026-12-02T22:55:18.012087+00:00",
  "days": 47,
  "first_day": "2026-10-12",
  "last_day": "2026-12-02",
@@ -9,8 +9,8 @@
   "last": "2027-04-01"
  },
  "totals": {
-  "screenings": 974,
-  "films": 300,
+  "screenings": 976,
+  "films": 302,
   "cinemas": 5
  },
  "decades": [
@@ -44,11 +44,11 @@
   },
   {
    "decade": 2000,
-   "films": 19
+   "films": 20
   },
   {
    "decade": 2010,
-   "films": 11
+   "films": 12
   },
   {
    "decade": 2020,
@@ -58,8 +58,8 @@
  "repertory": {
   "cutoff_year": 2025,
   "repertory": {
-   "films": 134,
-   "screenings": 261
+   "films": 136,
+   "screenings": 263
   },
   "new": {
    "films": 91,
@@ -113,7 +113,7 @@
   },
   {
    "code": "other",
-   "screenings": 89
+   "screenings": 91
   }
  ],
  "formats": [
@@ -123,7 +123,7 @@
   },
   {
    "format": "DCP",
-   "screenings": 120
+   "screenings": 122
   },
   {
    "format": "35mm",
@@ -208,14 +208,14 @@
    "screenings": 176
   },
   {
-   "venue_id": "dunbar_theatre",
-   "name": "Dunbar Theatre",
+   "venue_id": "cinematheque",
+   "name": "The Cinematheque",
    "screenings": 150
   },
   {
-   "venue_id": "cinematheque",
-   "name": "The Cinematheque",
-   "screenings": 148
+   "venue_id": "dunbar_theatre",
+   "name": "Dunbar Theatre",
+   "screenings": 150
   },
   {
    "venue_id": "rio_theatre",
