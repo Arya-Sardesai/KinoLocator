@@ -780,10 +780,15 @@ Hand-entered, not scraped. Checked on 2026-10-20:
   Theatre Special Events" (Tamil and Telugu releases, fundraisers).
 - Veezi's API needs a token issued to the cinema, so the scraper reads the
   public `/sessions/?siteToken=…` pages (allowed by robots.txt; `/purchase/`
-  isn't, and is only linked to). Each has schema.org JSON-LD, one event per
-  session with an ISO start, duration and purchase link, and a "by film" tab
-  with Veezi's film ids. The two are joined on the purchase link and must
-  agree, time included.
+  isn't, and is only linked to). Sessions come from each page's schema.org
+  JSON-LD, one event per session with a title, ISO start, duration and
+  purchase link. The HTML "by film" tab adds Veezi's film ids; when it is
+  there, it is joined to the JSON-LD on the purchase link and must agree,
+  time included. Without it, sessions still come through, keyed by title.
+- A site with nothing scheduled has no tabs, only "No shows currently
+  scheduled" and an empty JSON-LD list: that is zero sessions, not an error.
+  (The special-events site has looked like that since 2026-11-29, which the
+  scraper used to treat as a layout change, failing the whole venue.)
 - Veezi's time-zone data predates BC's permanent UTC-7: sessions from
   2026-11-01 come as `-08:00` while the page shows the same wall-clock time.
   The wall clock is kept, with Vancouver's real offset.

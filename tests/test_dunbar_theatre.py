@@ -1,10 +1,23 @@
-"""Dunbar Theatre: Veezi sessions pages, recorded 2026-10-20 02:02 UTC (19:02 in Vancouver)."""
+"""Dunbar Theatre: Veezi sessions pages.
+
+Two recordings:
+
+* dunbar_theatre_2026-10/ (2026-10-20 02:02 UTC, 19:02 in Vancouver): both
+  sites with sessions, including the Tamil and Telugu versions of a film, a
+  special-events fundraiser and sessions either side of BC's 2026-11-01
+  time change.
+* dunbar_theatre/ (2026-12-04 21:47 UTC, 13:47 in Vancouver): the main site
+  with sessions, and the special-events site with nothing scheduled ("No
+  shows currently scheduled", no tabs, an empty JSON-LD list), the page that
+  broke the scraper from 2026-11-29.
+"""
 
 from __future__ import annotations
 
 from datetime import datetime
 
 import pytest
+from bs4 import BeautifulSoup
 
 from kinolocator.overrides import Override
 from kinolocator.schema import VANCOUVER, FilmHints
@@ -16,7 +29,8 @@ from kinolocator.scrapers.dunbar_theatre import (
     title_language,
 )
 
-FIXTURES = "dunbar_theatre"
+FIXTURES = "dunbar_theatre_2026-10"
+CURRENT = "dunbar_theatre"
 MAIN = sessions_url("sap55z6c6aj6b96yshhtj7vyw4")
 SPECIAL = sessions_url("b2fkxrvna0ydd3hyn7wv85791c")
 
@@ -133,5 +147,74 @@ def test_json_ld_and_page_must_agree(replay):
 
 
 def test_layout_change_raises():
-    with pytest.raises(VeeziParseError, match="no #sessionsByFilmConent"):
+    with pytest.raises(VeeziParseError, match="layout changed"):
         parse_sessions("<html><body><p>Under maintenance</p></body></html>")
+
+
+# --- the 2026-12-04 recording ---------------------------------------------------
+
+
+@pytest.fixture
+def current(replay):
+    session = replay(CURRENT)
+    scraper = DunbarTheatre(session, now=session.recorded_at)
+    return scraper.scrape(), scraper, session
+
+
+def test_current_scrape(current):
+    showtimes, scraper, session = current
+    assert len(showtimes) == 74 and not scraper.skipped
+    assert {s.title for s in showtimes} == {
+        "The Hunger Games: Sunrise on the Reaping", "Avengers: Doomsday", "Avengers: Doomsday in Digital 3D",
+    }
+    assert session.requested == [MAIN, SPECIAL]
+
+
+def test_empty_special_events_site_is_no_sessions(current):
+    # Since 2026-11-29 the special-events site has nothing scheduled: no tabs,
+    # just a notice and an empty JSON-LD list. That is zero sessions, not an error.
+    _, _, session = current
+    html = page(session, SPECIAL)
+    soup = BeautifulSoup(html, "html.parser")
+    assert soup.select_one("p.empty").get_text(strip=True) == "No shows currently scheduled"
+    assert soup.select_one("#sessionsByFilmConent") is None
+    assert parse_sessions(html) == []
+
+
+def test_current_wall_clock_kept(current):
+    # Veezi still sends December sessions with its old -08:00 offset.
+    showtimes, _, session = current
+    assert '"startDate":"2026-12-04T15:45:00-08:00"' in page(session, MAIN)
+    [first] = [s for s in showtimes if s.start == at(2026, 12, 4, 15, 45)]
+    assert first.title == "The Hunger Games: Sunrise on the Reaping"
+    assert first.start.isoformat() == "2026-12-04T15:45:00-07:00"
+    assert first.ticket_url == "https://ticketing.uswest.veezi.com/purchase/8604?siteToken=sap55z6c6aj6b96yshhtj7vyw4"
+
+
+def test_current_film_ids_from_the_by_film_tab(current):
+    _, _, session = current
+    sessions = parse_sessions(page(session, MAIN))
+    assert all(s.film_id and s.film_id.startswith("ST") for s in sessions)
+    assert {s.film_id for s in sessions if s.title == "The Hunger Games: Sunrise on the Reaping"} == {"ST00000764"}
+
+
+def test_sessions_come_from_json_ld_without_the_tab(current, caplog):
+    # The JSON-LD is enough on its own: without the by-film tab the same
+    # sessions come through, keyed by title for overrides.
+    _, _, session = current
+    html = page(session, MAIN)
+    full = parse_sessions(html)
+    soup = BeautifulSoup(html, "html.parser")
+    soup.select_one("#sessionsByFilmConent").decompose()
+    bare = parse_sessions(str(soup))
+    assert [(s.title, s.start, s.url, s.runtime) for s in bare] == [(s.title, s.start, s.url, s.runtime) for s in full]
+    assert all(s.film_id is None for s in bare)
+    assert "keying them by title" in caplog.text
+
+
+def test_tab_without_json_ld_raises(current):
+    _, _, session = current
+    html = page(session, MAIN)
+    no_sessions = html.replace('"@type":"VisualArtsEvent"', '"@type":"SomethingElse"')
+    with pytest.raises(VeeziParseError, match="by-film tab lists 74 session"):
+        parse_sessions(no_sessions)
