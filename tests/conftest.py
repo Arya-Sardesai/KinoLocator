@@ -28,3 +28,11 @@ def _no_network(monkeypatch):
         raise AssertionError("tests must not make real HTTP requests")
 
     monkeypatch.setattr("requests.Session.request", refuse)
+
+
+@pytest.fixture(autouse=True)
+def _no_job_summary(monkeypatch):
+    """In CI, GITHUB_STEP_SUMMARY points at the real run's summary page: a test
+    that runs the CLI must not write its fake venues there. Tests that check
+    the summary set their own path."""
+    monkeypatch.delenv("GITHUB_STEP_SUMMARY", raising=False)
