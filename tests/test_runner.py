@@ -75,7 +75,7 @@ def test_run_scrapers_reports_zero_and_errors_as_failures():
 
 
 @pytest.mark.parametrize(
-    ("cls", "count"), [(Cinematheque, 40), (RioTheatre, 25), (ParkTheatre, 63), (ViffCentre, 135), (DunbarTheatre, 36)]
+    ("cls", "count"), [(Cinematheque, 40), (RioTheatre, 25), (ParkTheatre, 63), (ViffCentre, 135), (DunbarTheatre, 74)]
 )
 def test_run_scrapers_against_fixtures(replay, cls, count):
     session = replay(cls.venue_id)
