@@ -15,7 +15,8 @@
     "351212": {"film": false, "title": "The Rio Theatre Burlesque and Variety Show - THE NAUGHTY LIST", "note": "burlesque and variety show"},
     "351135": {"film": false, "title": "Outside Voices: Winter Concert 2026", "note": "concert"},
     "214635": {"film": true, "title": "The Saturday Morning All-You-Can-Eat Cereal Cartoon Party: Christmas Edition", "note": "programme of cartoons, like the Halloween edition"},
-    "351147": {"film": true, "title": "HUB Cycling Presents: The Bicycle Film Festival 2026", "note": "film festival programme"}
+    "351147": {"film": true, "title": "HUB Cycling Presents: The Bicycle Film Festival 2026", "note": "film festival programme"},
+    "212237": {"film": false, "title": "Happy Holidays! (We're Closed.)", "note": "closure notice"}
   },
   "park_theatre": {
     "53985": {"film": true, "title": "Inspire Film Fest", "note": "Inspire Cinema Fest shorts anthology screening"},
@@ -25,7 +26,9 @@
     "51352": {"film": true, "title": "Halloween Live! The Crypt Keepers + The Day of the Beast", "note": "VIFF Live: live set followed by the film The Day of the Beast"},
     "56287": {"film": true, "title": "Shrek Cabaret", "note": "VIFF Live: cabaret before a screening of Shrek"},
     "58501": {"film": true, "title": "Dean Thiessen Plays Vince Guaraldi + The Peanuts Movie", "note": "VIFF Live: live set followed by The Peanuts Movie"},
-    "58502": {"film": true, "title": "LJ & Van Django's Cool Yule + The Muppet Christmas Carol", "note": "VIFF Live: live set followed by The Muppet Christmas Carol"}
+    "58502": {"film": true, "title": "LJ & Van Django's Cool Yule + The Muppet Christmas Carol", "note": "VIFF Live: live set followed by The Muppet Christmas Carol"},
+    "58772": {"film": true, "title": "ReFrame: Nuisance Bear", "note": "documentary screening in the ReFrame series"},
+    "58500": {"film": true, "title": "The Christmas Music of Ella Fitzgerald Performed by Casey Thomas-Burns + Pete Kelly's Blues", "note": "VIFF Live: live set followed by Pete Kelly's Blues"}
   },
   "dunbar_theatre": {
     "special:ST00000108": {"film": true, "title": "Fundraiser -Kerrisdale Elementary- Ratatouille", "note": "school fundraiser screening of Ratatouille"}
