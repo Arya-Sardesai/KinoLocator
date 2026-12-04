@@ -127,24 +127,6 @@
    "title": "That Day, on the Beach",
    "year": 1983
   },
-  "1065821": {
-   "directors": [
-    "Michael Lessac"
-   ],
-   "fetched_at": "2026-11-04T07:32:34.713667+00:00",
-   "genres": [
-    "Comedy",
-    "TV Movie"
-   ],
-   "id": 1065821,
-   "original_language": "en",
-   "original_title": "Clerks.",
-   "overview": "Another day in the life of Dante and Randal, from Kevin Smith's indie film.",
-   "poster_path": "/dik0bUoAa3gczKLrzsGQiALTVQw.jpg",
-   "runtime": 22,
-   "title": "Clerks.",
-   "year": 1995
-  },
   "10719": {
    "directors": [
     "Jon Favreau"
@@ -309,21 +291,6 @@
    "runtime": 124,
    "title": "The Misfits",
    "year": 1961
-  },
-  "1165137": {
-   "directors": [
-    "Lane Michael Stanley"
-   ],
-   "fetched_at": "2026-11-04T20:27:10.309789+00:00",
-   "genres": [],
-   "id": 1165137,
-   "original_language": "en",
-   "original_title": "Rose",
-   "overview": "What happens when Kelly not-so-accidentally leaves his sissy hypno porn tab open for the world to see?",
-   "poster_path": null,
-   "runtime": null,
-   "title": "Rose",
-   "year": 2023
   },
   "1170322": {
    "directors": [
@@ -1431,26 +1398,6 @@
    "title": "The Wedding Was Beautiful, People Were Crying",
    "year": 1972
   },
-  "1517117": {
-   "directors": [
-    "Virgilio Villoresi"
-   ],
-   "fetched_at": "2026-11-04T20:27:10.309789+00:00",
-   "genres": [
-    "Drama",
-    "Romance",
-    "Fantasy",
-    "Animation"
-   ],
-   "id": 1517117,
-   "original_language": "it",
-   "original_title": "Orfeo",
-   "overview": "Since he was a child, Orpheus has imagined stories about an abandoned villa across the street from his house. A solitary and visionary pianist, during an evening at the Polypus — the club where he plays — he meets Eura’s gaze. An unconditional love blossoms between them, but she’s concealing a secret. Then she disappears. One evening, Orpheus sees her enter a small door on Via Saterna, in front of the villa. He follows her. Before the threshold, he encounters the Green Man, an enigmatic figure who seems to know the mysteries of that passageway. Once through the door, Orpheus enters a visionary afterlife...",
-   "poster_path": "/is8ESjWqjdlGXV2VzVXUezVESYe.jpg",
-   "runtime": 74,
-   "title": "Orfeo",
-   "year": 2025
-  },
   "1523820": {
    "directors": [
     "Isiah Medina"
@@ -1896,6 +1843,23 @@
    "title": "Fifi Howls from Happiness",
    "year": 2013
   },
+  "1739735": {
+   "directors": [
+    "David Bickerstaff"
+   ],
+   "fetched_at": "2026-12-04T21:30:32.134428+00:00",
+   "genres": [
+    "Documentary"
+   ],
+   "id": 1739735,
+   "original_language": "en",
+   "original_title": "James McNeill Whistler",
+   "overview": "Tate Britain is now holding the first major retrospective of Whistler in three decades. This blockbuster exhibition promises to reawaken the world to just how important Whistler is to art history, uniting world-famous masterpieces with rarely seen works. Exhibition on Screen will bring these stunning works and the incredible story behind them to cinemas around the world while the exhibition is still running, bringing this truly global artist to a global audience. This will be an unmissable chance to get to know this visually spectacular artist and the influence he has had on those who followed.",
+   "poster_path": "/wMVPRZGPL9DhyZHtSJvAkzhcp0E.jpg",
+   "runtime": 90,
+   "title": "James McNeill Whistler",
+   "year": 2026
+  },
   "1755291": {
    "directors": [
     "Yuval Abraham",
@@ -1980,23 +1944,6 @@
    "poster_path": null,
    "runtime": 5,
    "title": "The Minotaur",
-   "year": 2026
-  },
-  "1799772": {
-   "directors": [
-    "Luís Mendonça"
-   ],
-   "fetched_at": "2026-11-04T20:27:10.309789+00:00",
-   "genres": [
-    "Documentary"
-   ],
-   "id": 1799772,
-   "original_language": "pt",
-   "original_title": "Vestígios",
-   "overview": "The perspectives of seven Judicial Police experts on photographs taken during or in the gaps between their professional duties intersect with a cinephile investigation into a forgotten film noir from old Hollywood.",
-   "poster_path": "/2LHOuNulpXXCJdjqUEKtaaoU9s0.jpg",
-   "runtime": 60,
-   "title": "Traces",
    "year": 2026
   },
   "1802918": {
@@ -2159,65 +2106,11 @@
    "title": "The Wrong Man",
    "year": 1956
   },
-  "2255": {
-   "directors": [
-    "Kevin Smith"
-   ],
-   "fetched_at": "2026-11-04T07:32:34.713667+00:00",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "id": 2255,
-   "original_language": "en",
-   "original_title": "Chasing Amy",
-   "overview": "Holden and Banky are comic book artists. Everything is going good for them until they meet Alyssa, also a comic book artist. Holden falls for her, but his hopes are crushed when he finds out she's a lesbian.",
-   "poster_path": "/tqydORBcNlQxy3ijgSpPurgDHM2.jpg",
-   "runtime": 114,
-   "title": "Chasing Amy",
-   "year": 1997
-  },
-  "2292": {
-   "directors": [
-    "Kevin Smith"
-   ],
-   "fetched_at": "2026-11-04T07:32:34.713667+00:00",
-   "genres": [
-    "Comedy"
-   ],
-   "id": 2292,
-   "original_language": "en",
-   "original_title": "Clerks",
-   "overview": "Convenience and video store clerks Dante and Randal are sharp-witted, potty-mouthed and bored out of their minds. So in between needling customers, the counter jockeys play hockey on the roof, visit a funeral home and deal with their love lives.",
-   "poster_path": "/9IiSgiq4h4siTIS9H3o4nZ3h5L9.jpg",
-   "runtime": 92,
-   "title": "Clerks",
-   "year": 1994
-  },
-  "2293": {
-   "directors": [
-    "Kevin Smith"
-   ],
-   "fetched_at": "2026-11-04T07:32:34.713667+00:00",
-   "genres": [
-    "Romance",
-    "Comedy"
-   ],
-   "id": 2293,
-   "original_language": "en",
-   "original_title": "Mallrats",
-   "overview": "Both dumped by their girlfriends, two best friends seek refuge in the local mall. Eventually, they decide to try and win back their significant others and take care of their respective nemeses.",
-   "poster_path": "/2ip0sGIMPN0XEN6q3lQIoaNI6tP.jpg",
-   "runtime": 95,
-   "title": "Mallrats",
-   "year": 1995
-  },
   "2294": {
    "directors": [
     "Kevin Smith"
    ],
-   "fetched_at": "2026-11-04T07:32:34.713667+00:00",
+   "fetched_at": "2026-12-04T21:30:32.134428+00:00",
    "genres": [
     "Comedy",
     "Adventure",
@@ -3101,9 +2994,17 @@
  },
  "searches": {
   "5 centimeters per second": {
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-04T21:30:32.134428+00:00",
    "loose": [],
    "results": [
+    {
+     "id": 38142,
+     "original_language": "ja",
+     "original_title": "秒速5センチメートル",
+     "title": "5 Centimeters per Second",
+     "vote_count": 2266,
+     "year": 2007
+    },
     {
      "id": 1359916,
      "original_language": "ja",
@@ -3111,14 +3012,6 @@
      "title": "5 Centimeters per Second",
      "vote_count": 24,
      "year": 2025
-    },
-    {
-     "id": 38142,
-     "original_language": "ja",
-     "original_title": "秒速5センチメートル",
-     "title": "5 Centimeters per Second",
-     "vote_count": 2263,
-     "year": 2007
     }
    ],
    "total": 2
@@ -3423,14 +3316,14 @@
    "total": 0
   },
   "away": {
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-04T21:30:32.134428+00:00",
    "loose": [
     {
      "id": 129,
      "original_language": "ja",
      "original_title": "千と千尋の神隠し",
      "title": "Spirited Away",
-     "vote_count": 19293,
+     "vote_count": 19344,
      "year": 2001
     },
     {
@@ -3438,7 +3331,7 @@
      "original_language": "en",
      "original_title": "Cast Away",
      "title": "Cast Away",
-     "vote_count": 12784,
+     "vote_count": 12814,
      "year": 2000
     },
     {
@@ -3446,38 +3339,38 @@
      "original_language": "en",
      "original_title": "Flushed Away",
      "title": "Flushed Away",
-     "vote_count": 4255,
+     "vote_count": 4266,
      "year": 2006
-    },
-    {
-     "id": 178,
-     "original_language": "en",
-     "original_title": "Blown Away",
-     "title": "Blown Away",
-     "vote_count": 664,
-     "year": 1994
     },
     {
      "id": 11259,
      "original_language": "en",
      "original_title": "Far and Away",
      "title": "Far and Away",
-     "vote_count": 1392,
+     "vote_count": 1396,
      "year": 1992
+    },
+    {
+     "id": 178,
+     "original_language": "en",
+     "original_title": "Blown Away",
+     "title": "Blown Away",
+     "vote_count": 667,
+     "year": 1994
     }
    ],
    "results": [],
-   "total": 1372
+   "total": 1374
   },
   "away|2019": {
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-04T21:30:32.134428+00:00",
    "loose": [
     {
      "id": 129,
      "original_language": "ja",
      "original_title": "千と千尋の神隠し",
      "title": "Spirited Away",
-     "vote_count": 19293,
+     "vote_count": 19342,
      "year": 2001
     },
     {
@@ -3485,7 +3378,7 @@
      "original_language": "en",
      "original_title": "Flushed Away",
      "title": "Flushed Away",
-     "vote_count": 4255,
+     "vote_count": 4266,
      "year": 2006
     },
     {
@@ -3493,7 +3386,7 @@
      "original_language": "en",
      "original_title": "Look Away",
      "title": "Look Away",
-     "vote_count": 1014,
+     "vote_count": 1016,
      "year": 2018
     },
     {
@@ -3519,7 +3412,7 @@
      "original_language": "lv",
      "original_title": "Projām",
      "title": "Away",
-     "vote_count": 123,
+     "vote_count": 126,
      "year": 2019
     },
     {
@@ -4659,14 +4552,14 @@
    "total": 2
   },
   "flow": {
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-04T21:30:32.134428+00:00",
    "loose": [
     {
      "id": 10476,
      "original_language": "en",
      "original_title": "Hustle & Flow",
      "title": "Hustle & Flow",
-     "vote_count": 483,
+     "vote_count": 484,
      "year": 2005
     },
     {
@@ -4676,14 +4569,6 @@
      "title": "Street Flow",
      "vote_count": 380,
      "year": 2019
-    },
-    {
-     "id": 172600,
-     "original_language": "en",
-     "original_title": "Flow State",
-     "title": "Flow State",
-     "vote_count": 0,
-     "year": 2012
     }
    ],
    "results": [
@@ -4692,7 +4577,7 @@
      "original_language": "lv",
      "original_title": "Straume",
      "title": "Flow",
-     "vote_count": 3194,
+     "vote_count": 3222,
      "year": 2024
     },
     {
@@ -4822,9 +4707,17 @@
      "title": "Flow",
      "vote_count": 0,
      "year": null
+    },
+    {
+     "id": 1082423,
+     "original_language": "en",
+     "original_title": "FLOW",
+     "title": "FLOW",
+     "vote_count": 0,
+     "year": 2021
     }
    ],
-   "total": 2292
+   "total": 2294
   },
   "gangsterism": {
    "fetched_at": "2026-12-03T15:55:10.690041+00:00",
@@ -5130,7 +5023,7 @@
    "total": 2275
   },
   "high ground": {
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-04T21:30:32.134428+00:00",
    "loose": [
     {
      "id": 102091,
@@ -5534,6 +5427,30 @@
     }
    ],
    "total": 10
+  },
+  "james mcneill whistler": {
+   "fetched_at": "2026-12-04T21:30:32.134428+00:00",
+   "loose": [
+    {
+     "id": 302708,
+     "original_language": "en",
+     "original_title": "James McNeill Whistler and the Case for Beauty",
+     "title": "James McNeill Whistler and the Case for Beauty",
+     "vote_count": 1,
+     "year": 2014
+    }
+   ],
+   "results": [
+    {
+     "id": 1739735,
+     "original_language": "en",
+     "original_title": "James McNeill Whistler",
+     "title": "James McNeill Whistler",
+     "vote_count": 0,
+     "year": 2026
+    }
+   ],
+   "total": 2
   },
   "jay and silent bob strike back": {
    "fetched_at": "2026-12-02T11:50:56.573685+00:00",
@@ -6542,7 +6459,7 @@
    "total": 1
   },
   "ray gunn": {
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-04T21:30:32.134428+00:00",
    "loose": [],
    "results": [
     {
@@ -6550,11 +6467,23 @@
      "original_language": "en",
      "original_title": "Ray Gunn",
      "title": "Ray Gunn",
-     "vote_count": 1,
+     "vote_count": 5,
      "year": 2026
     }
    ],
    "total": 1
+  },
+  "reframe nuisance bear": {
+   "fetched_at": "2026-12-04T21:30:32.134428+00:00",
+   "loose": [],
+   "results": [],
+   "total": 0
+  },
+  "reframe nuisance bear|2026": {
+   "fetched_at": "2026-12-04T21:30:32.134428+00:00",
+   "loose": [],
+   "results": [],
+   "total": 0
   },
   "rex a dinosaur s story": {
    "fetched_at": "2026-12-03T15:55:10.690041+00:00",
@@ -6786,6 +6715,18 @@
    ],
    "results": [],
    "total": 1
+  },
+  "swan lake from the paris ballet": {
+   "fetched_at": "2026-12-04T21:30:32.134428+00:00",
+   "loose": [],
+   "results": [],
+   "total": 0
+  },
+  "swan lake from the paris ballet|2026": {
+   "fetched_at": "2026-12-04T21:30:32.134428+00:00",
+   "loose": [],
+   "results": [],
+   "total": 0
   },
   "teenage sex and death at camp miasma": {
    "fetched_at": "2026-12-02T11:50:56.573685+00:00",
@@ -7127,7 +7068,7 @@
    "total": 2
   },
   "the friend s house is here": {
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-04T21:30:32.134428+00:00",
    "loose": [],
    "results": [
     {
@@ -8209,78 +8150,6 @@
    ],
    "total": 15
   },
-  "the theft": {
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
-   "loose": [
-    {
-     "id": 1488110,
-     "original_language": "en",
-     "original_title": "The Theft of the Caravaggio",
-     "title": "The Theft of the Caravaggio",
-     "vote_count": 1,
-     "year": 2025
-    },
-    {
-     "id": 175657,
-     "original_language": "en",
-     "original_title": "The Grand Theft",
-     "title": "The Grand Theft",
-     "vote_count": 1,
-     "year": 2011
-    },
-    {
-     "id": 104342,
-     "original_language": "cs",
-     "original_title": "Poslední lup",
-     "title": "The Last Theft",
-     "vote_count": 25,
-     "year": 1987
-    },
-    {
-     "id": 92929,
-     "original_language": "en",
-     "original_title": "Identity Theft: The Michelle Brown Story",
-     "title": "Identity Theft: The Michelle Brown Story",
-     "vote_count": 14,
-     "year": 2004
-    },
-    {
-     "id": 1517094,
-     "original_language": "pt",
-     "original_title": "O Roubo do Trator",
-     "title": "The Tractor Theft",
-     "vote_count": 0,
-     "year": 2024
-    }
-   ],
-   "results": [
-    {
-     "id": 1468442,
-     "original_language": "en",
-     "original_title": "The Theft",
-     "title": "The Theft",
-     "vote_count": 0,
-     "year": 2026
-    },
-    {
-     "id": 131196,
-     "original_language": "ru",
-     "original_title": "Кража",
-     "title": "The Theft",
-     "vote_count": 6,
-     "year": 1970
-    },
-    {
-     "id": 705226,
-     "original_language": "nl",
-     "original_title": "De diefstal",
-     "title": "The Theft",
-     "vote_count": 0,
-     "year": 1968
-    }
-   ],
-   "total": 34
-  },
   "the wedding": {
    "fetched_at": "2026-12-03T15:55:10.690041+00:00",
    "loose": [
@@ -8472,7 +8341,7 @@
    "total": 1
   },
   "to hold a mountain": {
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-04T21:30:32.134428+00:00",
    "loose": [
     {
      "id": 196395,
