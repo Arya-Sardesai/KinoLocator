@@ -655,10 +655,11 @@
    "directors": [
     "Alejandro G. Iñárritu"
    ],
-   "fetched_at": "2026-11-03T20:09:05.098591+00:00",
+   "fetched_at": "2026-12-04T02:02:08.401280+00:00",
    "genres": [
     "Comedy",
-    "Drama"
+    "Drama",
+    "Science Fiction"
    ],
    "id": 1248832,
    "original_language": "en",
@@ -1823,23 +1824,6 @@
    "runtime": 74,
    "title": "Wild at Heart",
    "year": 1991
-  },
-  "1625883": {
-   "directors": [
-    "Josias Tschanz"
-   ],
-   "fetched_at": "2026-11-03T20:09:05.098591+00:00",
-   "genres": [
-    "Documentary"
-   ],
-   "id": 1625883,
-   "original_language": "en",
-   "original_title": "The Fire in Our Hearts",
-   "overview": "On British Columbia’s remote Southside, wildfire is not an abstract threat—it is a lived reality. As flames close in on a frontier community, the Cheslatta Carrier Nation and their neighbours face an impossible choice: evacuate, or stay to protect the land that defines them.  With limited access and little outside support, the community responds collectively, drawing on Indigenous leadership, cooperation, and generations of knowledge to confront the fire in near isolation. In the aftermath, the burn reveals a long-erased Cheslatta village site, resurfacing a suppressed history just as their response gains wider attention as a model for resilience.  But when the flames recede, new constraints emerge—raising questions about the limits of community-led action, and the fragile balance between survival, autonomy, and authority.",
-   "poster_path": "/zuYSseYiotQvdH6EL1Gci0FlI0m.jpg",
-   "runtime": 93,
-   "title": "The Fire in Our Hearts",
-   "year": null
   },
   "1660000": {
    "directors": [
@@ -3140,7 +3124,7 @@
    "total": 2
   },
   "9to5 the story of a movement special screening": {
-   "fetched_at": "2026-11-26T22:23:45.585601+00:00",
+   "fetched_at": "2026-12-04T02:02:08.401280+00:00",
    "loose": [],
    "results": [],
    "total": 0
@@ -8140,7 +8124,7 @@
    "total": 583
   },
   "the story of a movement special screening": {
-   "fetched_at": "2026-11-26T22:23:45.585601+00:00",
+   "fetched_at": "2026-12-04T02:02:08.401280+00:00",
    "loose": [],
    "results": [],
    "total": 0
