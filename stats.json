@@ -1,15 +1,15 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-04T21:37:53.576104+00:00",
- "days": 49,
+ "generated_at": "2026-12-05T09:16:32.672133+00:00",
+ "days": 50,
  "first_day": "2026-10-12",
- "last_day": "2026-12-04",
+ "last_day": "2026-12-05",
  "screening_dates": {
   "first": "2026-10-12",
   "last": "2027-04-01"
  },
  "totals": {
-  "screenings": 986,
+  "screenings": 1041,
   "films": 305,
   "cinemas": 5
  },
@@ -63,21 +63,21 @@
   },
   "new": {
    "films": 92,
-   "screenings": 577
+   "screenings": 619
   },
   "unknown_year": {
    "films": 77,
-   "screenings": 144
+   "screenings": 157
   }
  },
  "languages": [
   {
    "code": "en",
-   "screenings": 534
+   "screenings": 576
   },
   {
    "code": "unknown",
-   "screenings": 79
+   "screenings": 92
   },
   {
    "code": "ja",
@@ -119,7 +119,7 @@
  "formats": [
   {
    "format": "unlisted",
-   "screenings": 780
+   "screenings": 835
   },
   {
    "format": "DCP",
@@ -135,6 +135,18 @@
   }
  ],
  "top_films": [
+  {
+   "title": "Avengers: Doomsday",
+   "year": 2026,
+   "tmdb_id": 1003596,
+   "screenings": 51
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "year": 2026,
+   "tmdb_id": 1300968,
+   "screenings": 47
+  },
   {
    "title": "Wicker",
    "year": 2026,
@@ -154,10 +166,10 @@
    "screenings": 33
   },
   {
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "year": 2026,
-   "tmdb_id": 1300968,
-   "screenings": 33
+   "title": "Avengers: Doomsday in Digital 3D",
+   "year": null,
+   "tmdb_id": null,
+   "screenings": 31
   },
   {
    "title": "Wildwood",
@@ -172,12 +184,6 @@
    "screenings": 26
   },
   {
-   "title": "Avengers: Doomsday",
-   "year": 2026,
-   "tmdb_id": 1003596,
-   "screenings": 23
-  },
-  {
    "title": "Club Kid",
    "year": 2026,
    "tmdb_id": 1585239,
@@ -188,12 +194,6 @@
    "year": 2026,
    "tmdb_id": 1476614,
    "screenings": 22
-  },
-  {
-   "title": "Fatherland",
-   "year": 2026,
-   "tmdb_id": 1437696,
-   "screenings": 20
   }
  ],
  "cinemas": [
@@ -203,6 +203,11 @@
    "screenings": 416
   },
   {
+   "venue_id": "dunbar_theatre",
+   "name": "Dunbar Theatre",
+   "screenings": 205
+  },
+  {
    "venue_id": "park_theatre",
    "name": "The Park Theatre",
    "screenings": 176
@@ -210,11 +215,6 @@
   {
    "venue_id": "cinematheque",
    "name": "The Cinematheque",
-   "screenings": 150
-  },
-  {
-   "venue_id": "dunbar_theatre",
-   "name": "Dunbar Theatre",
    "screenings": 150
   },
   {
