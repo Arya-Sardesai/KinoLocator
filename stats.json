@@ -1,9 +1,9 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-05T21:26:00.435354+00:00",
- "days": 50,
+ "generated_at": "2026-12-06T09:02:57.732364+00:00",
+ "days": 51,
  "first_day": "2026-10-12",
- "last_day": "2026-12-05",
+ "last_day": "2026-12-06",
  "screening_dates": {
   "first": "2026-10-12",
   "last": "2027-04-01"
