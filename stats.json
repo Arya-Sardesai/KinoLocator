@@ -1,16 +1,16 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-08T03:06:56.270737+00:00",
- "days": 52,
+ "generated_at": "2026-12-08T12:00:53.830161+00:00",
+ "days": 53,
  "first_day": "2026-10-12",
- "last_day": "2026-12-07",
+ "last_day": "2026-12-08",
  "screening_dates": {
   "first": "2026-10-12",
   "last": "2027-04-01"
  },
  "totals": {
-  "screenings": 1052,
-  "films": 306,
+  "screenings": 1068,
+  "films": 307,
   "cinemas": 5
  },
  "decades": [
@@ -52,7 +52,7 @@
   },
   {
    "decade": 2020,
-   "films": 106
+   "films": 107
   }
  ],
  "repertory": {
@@ -62,8 +62,8 @@
    "screenings": 265
   },
   "new": {
-   "films": 92,
-   "screenings": 628
+   "films": 93,
+   "screenings": 644
   },
   "unknown_year": {
    "films": 78,
@@ -73,7 +73,7 @@
  "languages": [
   {
    "code": "en",
-   "screenings": 583
+   "screenings": 599
   },
   {
    "code": "unknown",
@@ -119,7 +119,7 @@
  "formats": [
   {
    "format": "unlisted",
-   "screenings": 845
+   "screenings": 861
   },
   {
    "format": "DCP",
@@ -205,7 +205,7 @@
   {
    "venue_id": "dunbar_theatre",
    "name": "Dunbar Theatre",
-   "screenings": 204
+   "screenings": 220
   },
   {
    "venue_id": "park_theatre",
