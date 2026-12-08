@@ -1,6 +1,6 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-07T10:00:19.899387+00:00",
+ "generated_at": "2026-12-08T03:06:56.270737+00:00",
  "days": 52,
  "first_day": "2026-10-12",
  "last_day": "2026-12-07",
@@ -9,8 +9,8 @@
   "last": "2027-04-01"
  },
  "totals": {
-  "screenings": 1040,
-  "films": 305,
+  "screenings": 1052,
+  "films": 306,
   "cinemas": 5
  },
  "decades": [
@@ -63,17 +63,17 @@
   },
   "new": {
    "films": 92,
-   "screenings": 618
+   "screenings": 628
   },
   "unknown_year": {
-   "films": 77,
-   "screenings": 157
+   "films": 78,
+   "screenings": 159
   }
  },
  "languages": [
   {
    "code": "en",
-   "screenings": 575
+   "screenings": 583
   },
   {
    "code": "unknown",
@@ -81,11 +81,11 @@
   },
   {
    "code": "ja",
-   "screenings": 76
+   "screenings": 78
   },
   {
    "code": "pl",
-   "screenings": 74
+   "screenings": 76
   },
   {
    "code": "es",
@@ -119,7 +119,7 @@
  "formats": [
   {
    "format": "unlisted",
-   "screenings": 834
+   "screenings": 845
   },
   {
    "format": "DCP",
@@ -131,7 +131,7 @@
   },
   {
    "format": "70mm",
-   "screenings": 39
+   "screenings": 40
   }
  ],
  "top_films": [
@@ -151,7 +151,7 @@
    "title": "Wicker",
    "year": 2026,
    "tmdb_id": 1195803,
-   "screenings": 41
+   "screenings": 42
   },
   {
    "title": "LA BOLA NEGRA",
@@ -163,7 +163,7 @@
    "title": "The History of Concrete",
    "year": 2026,
    "tmdb_id": 1596296,
-   "screenings": 33
+   "screenings": 34
   },
   {
    "title": "Avengers: Doomsday in Digital 3D",
@@ -187,7 +187,7 @@
    "title": "Club Kid",
    "year": 2026,
    "tmdb_id": 1585239,
-   "screenings": 23
+   "screenings": 24
   },
   {
    "title": "All of a Sudden",
@@ -210,7 +210,7 @@
   {
    "venue_id": "park_theatre",
    "name": "The Park Theatre",
-   "screenings": 176
+   "screenings": 182
   },
   {
    "venue_id": "cinematheque",
@@ -220,7 +220,7 @@
   {
    "venue_id": "rio_theatre",
    "name": "The Rio Theatre",
-   "screenings": 94
+   "screenings": 100
   }
  ]
 }
