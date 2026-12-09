@@ -92,6 +92,27 @@
    "title": "Raise the Red Lantern",
    "year": 1991
   },
+  "10437": {
+   "directors": [
+    "Brian Henson"
+   ],
+   "fetched_at": "2026-12-09T00:08:39.520384+00:00",
+   "genres": [
+    "Music",
+    "Comedy",
+    "Family",
+    "Fantasy",
+    "Drama"
+   ],
+   "id": 10437,
+   "original_language": "en",
+   "original_title": "The Muppet Christmas Carol",
+   "overview": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale of Ebenezer Scrooge, miser extraordinaire. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, these Spirits open Scrooge's eyes --- and his heart --- to the true meaning of Christmas.",
+   "poster_path": "/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
+   "runtime": 86,
+   "title": "The Muppet Christmas Carol",
+   "year": 1992
+  },
   "1044736": {
    "directors": [
     "Samuel Theis"
@@ -1258,6 +1279,25 @@
    "runtime": null,
    "title": "Fatherland",
    "year": 2025
+  },
+  "1457866": {
+   "directors": [
+    "David Fincher"
+   ],
+   "fetched_at": "2026-12-09T00:08:39.520384+00:00",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Comedy"
+   ],
+   "id": 1457866,
+   "original_language": "en",
+   "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+   "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+   "runtime": 141,
+   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "year": 2026
   },
   "1458300": {
    "directors": [
@@ -2603,6 +2643,24 @@
    "title": "A World Away",
    "year": 2019
   },
+  "562": {
+   "directors": [
+    "John McTiernan"
+   ],
+   "fetched_at": "2026-12-09T00:08:39.520384+00:00",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "id": 562,
+   "original_language": "en",
+   "original_title": "Die Hard",
+   "overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chance anyone has got.",
+   "poster_path": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+   "runtime": 132,
+   "title": "Die Hard",
+   "year": 1988
+  },
   "571": {
    "directors": [
     "Alfred Hitchcock"
@@ -3127,14 +3185,14 @@
    "total": 1
   },
   "akashi": {
-   "fetched_at": "2026-12-01T17:27:35.328330+00:00",
+   "fetched_at": "2026-12-09T00:08:39.520384+00:00",
    "loose": [
     {
      "id": 18095,
      "original_language": "ja",
      "original_title": "ドラゴンボールＧＴ 悟空外伝！ 勇気の証しは四星球",
      "title": "Dragon Ball GT: A Hero's Legacy",
-     "vote_count": 407,
+     "vote_count": 408,
      "year": 1997
     },
     {
@@ -4019,6 +4077,78 @@
    ],
    "results": [],
    "total": 10
+  },
+  "die hard": {
+   "fetched_at": "2026-12-09T00:08:39.520384+00:00",
+   "loose": [
+    {
+     "id": 1573,
+     "original_language": "en",
+     "original_title": "Die Hard 2",
+     "title": "Die Hard 2",
+     "vote_count": 6760,
+     "year": 1990
+    },
+    {
+     "id": 1572,
+     "original_language": "en",
+     "original_title": "Die Hard: With a Vengeance",
+     "title": "Die Hard: With a Vengeance",
+     "vote_count": 7008,
+     "year": 1995
+    },
+    {
+     "id": 1571,
+     "original_language": "en",
+     "original_title": "Live Free or Die Hard",
+     "title": "Live Free or Die Hard",
+     "vote_count": 6672,
+     "year": 2007
+    },
+    {
+     "id": 28339,
+     "original_language": "en",
+     "original_title": "Hard to Die",
+     "title": "Hard to Die",
+     "vote_count": 77,
+     "year": 1990
+    },
+    {
+     "id": 47964,
+     "original_language": "en",
+     "original_title": "A Good Day to Die Hard",
+     "title": "A Good Day to Die Hard",
+     "vote_count": 6966,
+     "year": 2013
+    }
+   ],
+   "results": [
+    {
+     "id": 562,
+     "original_language": "en",
+     "original_title": "Die Hard",
+     "title": "Die Hard",
+     "vote_count": 12961,
+     "year": 1988
+    },
+    {
+     "id": 721037,
+     "original_language": "ru",
+     "original_title": "Крепкий орешек",
+     "title": "Die Hard",
+     "vote_count": 5,
+     "year": 1996
+    },
+    {
+     "id": 1774905,
+     "original_language": "fa",
+     "original_title": "جان سخت",
+     "title": "Die Hard",
+     "vote_count": 0,
+     "year": 1971
+    }
+   ],
+   "total": 124
   },
   "digger": {
    "fetched_at": "2026-12-02T11:50:56.573685+00:00",
@@ -6970,6 +7100,21 @@
    ],
    "total": 1
   },
+  "the further mis adventures of cliff booth": {
+   "fetched_at": "2026-12-09T00:08:39.520384+00:00",
+   "loose": [],
+   "results": [
+    {
+     "id": 1457866,
+     "original_language": "en",
+     "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+     "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+     "vote_count": 47,
+     "year": 2026
+    }
+   ],
+   "total": 1
+  },
   "the history of concrete": {
    "fetched_at": "2026-12-03T15:55:10.690041+00:00",
    "loose": [],
@@ -7547,6 +7692,21 @@
     }
    ],
    "total": 27
+  },
+  "the muppet christmas carol": {
+   "fetched_at": "2026-12-09T00:08:39.520384+00:00",
+   "loose": [],
+   "results": [
+    {
+     "id": 10437,
+     "original_language": "en",
+     "original_title": "The Muppet Christmas Carol",
+     "title": "The Muppet Christmas Carol",
+     "vote_count": 1255,
+     "year": 1992
+    }
+   ],
+   "total": 1
   },
   "the nightmare before christmas": {
    "fetched_at": "2026-12-05T09:09:26.139547+00:00",

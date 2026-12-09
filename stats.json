@@ -1,6 +1,6 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-08T12:00:53.830161+00:00",
+ "generated_at": "2026-12-09T00:15:03.229879+00:00",
  "days": 53,
  "first_day": "2026-10-12",
  "last_day": "2026-12-08",
@@ -9,8 +9,8 @@
   "last": "2027-04-01"
  },
  "totals": {
-  "screenings": 1068,
-  "films": 307,
+  "screenings": 1079,
+  "films": 310,
   "cinemas": 5
  },
  "decades": [
@@ -36,11 +36,11 @@
   },
   {
    "decade": 1980,
-   "films": 22
+   "films": 23
   },
   {
    "decade": 1990,
-   "films": 21
+   "films": 22
   },
   {
    "decade": 2000,
@@ -52,18 +52,18 @@
   },
   {
    "decade": 2020,
-   "films": 107
+   "films": 108
   }
  ],
  "repertory": {
   "cutoff_year": 2025,
   "repertory": {
-   "films": 136,
-   "screenings": 265
+   "films": 138,
+   "screenings": 270
   },
   "new": {
-   "films": 93,
-   "screenings": 644
+   "films": 94,
+   "screenings": 650
   },
   "unknown_year": {
    "films": 78,
@@ -73,7 +73,7 @@
  "languages": [
   {
    "code": "en",
-   "screenings": 599
+   "screenings": 609
   },
   {
    "code": "unknown",
@@ -85,7 +85,7 @@
   },
   {
    "code": "pl",
-   "screenings": 76
+   "screenings": 77
   },
   {
    "code": "es",
@@ -119,7 +119,7 @@
  "formats": [
   {
    "format": "unlisted",
-   "screenings": 861
+   "screenings": 871
   },
   {
    "format": "DCP",
@@ -131,7 +131,7 @@
   },
   {
    "format": "70mm",
-   "screenings": 40
+   "screenings": 41
   }
  ],
  "top_films": [
@@ -181,19 +181,19 @@
    "title": "Dune: Part Three",
    "year": 2026,
    "tmdb_id": 1170608,
-   "screenings": 26
+   "screenings": 27
   },
   {
    "title": "Club Kid",
    "year": 2026,
    "tmdb_id": 1585239,
-   "screenings": 24
+   "screenings": 25
   },
   {
-   "title": "All of a Sudden",
+   "title": "Fatherland",
    "year": 2026,
-   "tmdb_id": 1476614,
-   "screenings": 22
+   "tmdb_id": 1437696,
+   "screenings": 23
   }
  ],
  "cinemas": [
@@ -210,7 +210,7 @@
   {
    "venue_id": "park_theatre",
    "name": "The Park Theatre",
-   "screenings": 182
+   "screenings": 185
   },
   {
    "venue_id": "cinematheque",
@@ -220,7 +220,7 @@
   {
    "venue_id": "rio_theatre",
    "name": "The Rio Theatre",
-   "screenings": 100
+   "screenings": 108
   }
  ]
 }
