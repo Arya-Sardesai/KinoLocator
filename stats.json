@@ -1,6 +1,6 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-09T12:58:45.459778+00:00",
+ "generated_at": "2026-12-10T04:21:57.670457+00:00",
  "days": 54,
  "first_day": "2026-10-12",
  "last_day": "2026-12-09",
@@ -9,8 +9,8 @@
   "last": "2027-04-01"
  },
  "totals": {
-  "screenings": 1079,
-  "films": 310,
+  "screenings": 1109,
+  "films": 327,
   "cinemas": 5
  },
  "decades": [
@@ -44,40 +44,40 @@
   },
   {
    "decade": 2000,
-   "films": 20
+   "films": 21
   },
   {
    "decade": 2010,
-   "films": 12
+   "films": 13
   },
   {
    "decade": 2020,
-   "films": 108
+   "films": 120
   }
  ],
  "repertory": {
   "cutoff_year": 2025,
   "repertory": {
-   "films": 138,
-   "screenings": 270
+   "films": 141,
+   "screenings": 276
   },
   "new": {
-   "films": 94,
-   "screenings": 650
+   "films": 105,
+   "screenings": 671
   },
   "unknown_year": {
-   "films": 78,
-   "screenings": 159
+   "films": 81,
+   "screenings": 162
   }
  },
  "languages": [
   {
    "code": "en",
-   "screenings": 609
+   "screenings": 617
   },
   {
    "code": "unknown",
-   "screenings": 92
+   "screenings": 93
   },
   {
    "code": "ja",
@@ -89,7 +89,7 @@
   },
   {
    "code": "es",
-   "screenings": 37
+   "screenings": 56
   },
   {
    "code": "fr",
@@ -113,13 +113,13 @@
   },
   {
    "code": "other",
-   "screenings": 91
+   "screenings": 93
   }
  ],
  "formats": [
   {
    "format": "unlisted",
-   "screenings": 871
+   "screenings": 900
   },
   {
    "format": "DCP",
@@ -127,7 +127,7 @@
   },
   {
    "format": "35mm",
-   "screenings": 45
+   "screenings": 46
   },
   {
    "format": "70mm",
@@ -157,7 +157,7 @@
    "title": "LA BOLA NEGRA",
    "year": 2026,
    "tmdb_id": 1422041,
-   "screenings": 34
+   "screenings": 35
   },
   {
    "title": "The History of Concrete",
@@ -200,7 +200,7 @@
   {
    "venue_id": "viff_centre",
    "name": "VIFF Centre",
-   "screenings": 416
+   "screenings": 443
   },
   {
    "venue_id": "dunbar_theatre",
@@ -220,7 +220,7 @@
   {
    "venue_id": "rio_theatre",
    "name": "The Rio Theatre",
-   "screenings": 108
+   "screenings": 111
   }
  ]
 }
