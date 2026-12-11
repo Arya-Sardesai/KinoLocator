@@ -207,7 +207,7 @@
    "directors": [
     "Jon Favreau"
    ],
-   "fetched_at": "2026-11-11T07:47:00.398893+00:00",
+   "fetched_at": "2026-12-11T16:28:36.647857+00:00",
    "genres": [
     "Comedy",
     "Family",
@@ -1698,25 +1698,6 @@
    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
    "year": 2026
   },
-  "1458300": {
-   "directors": [
-    "Peter Berg"
-   ],
-   "fetched_at": "2026-11-11T07:47:00.398893+00:00",
-   "genres": [
-    "History",
-    "Drama",
-    "War"
-   ],
-   "id": 1458300,
-   "original_language": "en",
-   "original_title": "The Mosquito Bowl",
-   "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
-   "poster_path": "/zbT4sxoCEeFWlQG4SC5X9Q8v6PC.jpg",
-   "runtime": 128,
-   "title": "The Mosquito Bowl",
-   "year": 2026
-  },
   "1464374": {
    "directors": [
     "Alberto Rodríguez"
@@ -2111,7 +2092,7 @@
    "directors": [
     "Jordan Firstman"
    ],
-   "fetched_at": "2026-11-11T07:47:00.398893+00:00",
+   "fetched_at": "2026-12-11T16:28:36.647857+00:00",
    "genres": [
     "Comedy",
     "Drama"
@@ -2978,7 +2959,7 @@
    "directors": [
     "Todd Haynes"
    ],
-   "fetched_at": "2026-11-11T07:47:00.398893+00:00",
+   "fetched_at": "2026-12-11T16:28:36.647857+00:00",
    "genres": [
     "Romance",
     "Drama"
