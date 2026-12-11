@@ -1,6 +1,6 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-10T15:33:30.329718+00:00",
+ "generated_at": "2026-12-11T06:49:35.026783+00:00",
  "days": 55,
  "first_day": "2026-10-12",
  "last_day": "2026-12-10",
@@ -9,8 +9,8 @@
   "last": "2027-04-01"
  },
  "totals": {
-  "screenings": 1109,
-  "films": 327,
+  "screenings": 1249,
+  "films": 380,
   "cinemas": 5
  },
  "decades": [
@@ -32,56 +32,56 @@
   },
   {
    "decade": 1970,
-   "films": 17
-  },
-  {
-   "decade": 1980,
-   "films": 23
-  },
-  {
-   "decade": 1990,
-   "films": 22
-  },
-  {
-   "decade": 2000,
    "films": 21
   },
   {
+   "decade": 1980,
+   "films": 34
+  },
+  {
+   "decade": 1990,
+   "films": 32
+  },
+  {
+   "decade": 2000,
+   "films": 28
+  },
+  {
    "decade": 2010,
-   "films": 13
+   "films": 16
   },
   {
    "decade": 2020,
-   "films": 120
+   "films": 129
   }
  ],
  "repertory": {
   "cutoff_year": 2025,
   "repertory": {
-   "films": 141,
-   "screenings": 276
+   "films": 178,
+   "screenings": 354
   },
   "new": {
-   "films": 105,
-   "screenings": 671
+   "films": 112,
+   "screenings": 718
   },
   "unknown_year": {
-   "films": 81,
-   "screenings": 162
+   "films": 90,
+   "screenings": 177
   }
  },
  "languages": [
   {
    "code": "en",
-   "screenings": 617
+   "screenings": 676
   },
   {
    "code": "unknown",
-   "screenings": 93
+   "screenings": 101
   },
   {
    "code": "ja",
-   "screenings": 78
+   "screenings": 96
   },
   {
    "code": "pl",
@@ -89,11 +89,19 @@
   },
   {
    "code": "es",
-   "screenings": 56
+   "screenings": 60
   },
   {
    "code": "fr",
-   "screenings": 23
+   "screenings": 41
+  },
+  {
+   "code": "de",
+   "screenings": 22
+  },
+  {
+   "code": "zh",
+   "screenings": 20
   },
   {
    "code": "xx",
@@ -104,34 +112,30 @@
    "screenings": 19
   },
   {
-   "code": "ko",
-   "screenings": 18
-  },
-  {
-   "code": "zh",
-   "screenings": 16
-  },
-  {
    "code": "other",
-   "screenings": 93
+   "screenings": 118
   }
  ],
  "formats": [
   {
    "format": "unlisted",
-   "screenings": 900
+   "screenings": 937
   },
   {
    "format": "DCP",
-   "screenings": 122
-  },
-  {
-   "format": "35mm",
-   "screenings": 46
+   "screenings": 201
   },
   {
    "format": "70mm",
-   "screenings": 41
+   "screenings": 60
+  },
+  {
+   "format": "35mm",
+   "screenings": 49
+  },
+  {
+   "format": "BluRay",
+   "screenings": 2
   }
  ],
  "top_films": [
@@ -140,6 +144,12 @@
    "year": 2026,
    "tmdb_id": 1003596,
    "screenings": 51
+  },
+  {
+   "title": "Dune: Part Three",
+   "year": 2026,
+   "tmdb_id": 1170608,
+   "screenings": 46
   },
   {
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -151,7 +161,7 @@
    "title": "Wicker",
    "year": 2026,
    "tmdb_id": 1195803,
-   "screenings": 42
+   "screenings": 46
   },
   {
    "title": "LA BOLA NEGRA",
@@ -178,16 +188,10 @@
    "screenings": 31
   },
   {
-   "title": "Dune: Part Three",
-   "year": 2026,
-   "tmdb_id": 1170608,
-   "screenings": 27
-  },
-  {
    "title": "Club Kid",
    "year": 2026,
    "tmdb_id": 1585239,
-   "screenings": 25
+   "screenings": 29
   },
   {
    "title": "Fatherland",
@@ -200,7 +204,12 @@
   {
    "venue_id": "viff_centre",
    "name": "VIFF Centre",
-   "screenings": 443
+   "screenings": 468
+  },
+  {
+   "venue_id": "cinematheque",
+   "name": "The Cinematheque",
+   "screenings": 237
   },
   {
    "venue_id": "dunbar_theatre",
@@ -210,17 +219,12 @@
   {
    "venue_id": "park_theatre",
    "name": "The Park Theatre",
-   "screenings": 185
-  },
-  {
-   "venue_id": "cinematheque",
-   "name": "The Cinematheque",
-   "screenings": 150
+   "screenings": 205
   },
   {
    "venue_id": "rio_theatre",
    "name": "The Rio Theatre",
-   "screenings": 111
+   "screenings": 119
   }
  ]
 }
