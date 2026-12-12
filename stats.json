@@ -1,16 +1,16 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-11T16:38:56.007844+00:00",
+ "generated_at": "2026-12-12T06:47:03.899776+00:00",
  "days": 56,
  "first_day": "2026-10-12",
  "last_day": "2026-12-11",
  "screening_dates": {
   "first": "2026-10-12",
-  "last": "2027-04-01"
+  "last": "2027-12-21"
  },
  "totals": {
-  "screenings": 1249,
-  "films": 380,
+  "screenings": 1287,
+  "films": 395,
   "cinemas": 5
  },
  "decades": [
@@ -20,15 +20,15 @@
   },
   {
    "decade": 1940,
-   "films": 8
-  },
-  {
-   "decade": 1950,
    "films": 9
   },
   {
+   "decade": 1950,
+   "films": 12
+  },
+  {
    "decade": 1960,
-   "films": 10
+   "films": 13
   },
   {
    "decade": 1970,
@@ -36,44 +36,44 @@
   },
   {
    "decade": 1980,
-   "films": 34
+   "films": 36
   },
   {
    "decade": 1990,
-   "films": 32
+   "films": 33
   },
   {
    "decade": 2000,
-   "films": 28
+   "films": 29
   },
   {
    "decade": 2010,
-   "films": 16
+   "films": 17
   },
   {
    "decade": 2020,
-   "films": 129
+   "films": 131
   }
  ],
  "repertory": {
   "cutoff_year": 2025,
   "repertory": {
-   "films": 178,
-   "screenings": 354
+   "films": 190,
+   "screenings": 379
   },
   "new": {
-   "films": 112,
-   "screenings": 718
+   "films": 114,
+   "screenings": 729
   },
   "unknown_year": {
-   "films": 90,
-   "screenings": 177
+   "films": 91,
+   "screenings": 179
   }
  },
  "languages": [
   {
    "code": "en",
-   "screenings": 676
+   "screenings": 691
   },
   {
    "code": "unknown",
@@ -89,23 +89,23 @@
   },
   {
    "code": "es",
-   "screenings": 60
+   "screenings": 62
   },
   {
    "code": "fr",
-   "screenings": 41
+   "screenings": 54
+  },
+  {
+   "code": "zh",
+   "screenings": 22
   },
   {
    "code": "de",
    "screenings": 22
   },
   {
-   "code": "zh",
-   "screenings": 20
-  },
-  {
    "code": "xx",
-   "screenings": 19
+   "screenings": 21
   },
   {
    "code": "ru",
@@ -113,13 +113,13 @@
   },
   {
    "code": "other",
-   "screenings": 118
+   "screenings": 122
   }
  ],
  "formats": [
   {
    "format": "unlisted",
-   "screenings": 937
+   "screenings": 969
   },
   {
    "format": "DCP",
@@ -131,7 +131,7 @@
   },
   {
    "format": "35mm",
-   "screenings": 49
+   "screenings": 55
   },
   {
    "format": "BluRay",
@@ -204,7 +204,7 @@
   {
    "venue_id": "viff_centre",
    "name": "VIFF Centre",
-   "screenings": 468
+   "screenings": 506
   },
   {
    "venue_id": "cinematheque",
