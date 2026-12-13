@@ -1551,6 +1551,178 @@
     return marker;
   }
 
+  // --- seasonal snow ----------------------------------------------------------------
+  //
+  // While a collection with "snow": true is active, soft flakes fall over the
+  // map only: a canvas in its own Leaflet pane, above the tiles (200) and
+  // below the dots (markerPane, 600) and their labels (650), so it never
+  // crosses a venue. pointer-events: none, so the map pans and clicks as
+  // before. Anyone who prefers reduced motion gets no snow and no toggle;
+  // everyone else gets a "Snow" toggle, remembered in localStorage. The loop
+  // stops while the tab is hidden, and the canvas runs at 1 CSS px per pixel
+  // (soft flakes don't need more), with fewer flakes on phones.
+
+  var SNOW_KEY = "kinolocator.snow";
+  var snow = { pane: null, canvas: null, ctx: null, sprite: null, flakes: [], raf: null, last: 0, control: null, button: null, w: 0, h: 0 };
+  var reducedMotion = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+
+  function snowCollection() {
+    return state.now ? activeCollections().filter(function (c) { return c.snow; })[0] || null : null;
+  }
+
+  function snowWanted() {
+    try { return window.localStorage.getItem(SNOW_KEY) !== "off"; } catch (e) { return true; }
+  }
+
+  function setSnowWanted(on) {
+    try { window.localStorage.setItem(SNOW_KEY, on ? "on" : "off"); } catch (e) { /* storage blocked: the choice lasts this visit */ }
+  }
+
+  // Starts, stops, adds or removes the snow and its toggle to match the
+  // season, the viewer's choice, their motion setting and the tab's visibility.
+  function updateSnow() {
+    if (!map) return;
+    var allowed = !!snowCollection() && !(reducedMotion && reducedMotion.matches);
+    if (allowed && !snow.control) addSnowControl();
+    if (!allowed && snow.control) { snow.control.remove(); snow.control = null; snow.button = null; }
+    var wanted = allowed && snowWanted();
+    if (snow.button) {
+      snow.button.setAttribute("aria-pressed", wanted ? "true" : "false");
+      snow.button.title = wanted ? "Turn the snow off" : "Turn the snow on";
+    }
+    if (wanted && !document.hidden) startSnow();
+    else stopSnow(!wanted);
+  }
+
+  function addSnowControl() {
+    var SnowControl = L.Control.extend({
+      options: { position: "topright" },
+      onAdd: function () {
+        var box = L.DomUtil.create("div", "leaflet-bar snow-toggle");
+        var b = L.DomUtil.create("button", "", box);
+        b.type = "button";
+        b.innerHTML = iconSVG("snowflake", "snow-icon") + "<span>Snow</span>";
+        L.DomEvent.disableClickPropagation(box);
+        L.DomEvent.on(b, "click", function () {
+          setSnowWanted(b.getAttribute("aria-pressed") !== "true");
+          updateSnow();
+        });
+        snow.button = b;
+        return box;
+      },
+    });
+    snow.control = new SnowControl().addTo(map);
+  }
+
+  function startSnow() {
+    if (!snow.canvas) {
+      snow.pane = map.createPane("snow");
+      snow.pane.style.zIndex = 250;
+      snow.pane.style.pointerEvents = "none";
+      snow.canvas = L.DomUtil.create("canvas", "snow", snow.pane);
+      snow.canvas.setAttribute("aria-hidden", "true");
+      snow.ctx = snow.canvas.getContext("2d");
+      snow.sprite = snowSprite();
+      // The pane moves with the map; the canvas is put back over the frame on
+      // every step of a pan, so the snow stays put while the streets slide.
+      map.on("move", placeSnow);
+      map.on("resize", sizeSnow);
+      sizeSnow();
+    }
+    snow.canvas.style.display = "";
+    placeSnow();
+    if (snow.raf == null) {
+      snow.last = 0;
+      snow.raf = window.requestAnimationFrame(snowFrame);
+    }
+  }
+
+  function stopSnow(hide) {
+    if (snow.raf != null) window.cancelAnimationFrame(snow.raf);
+    snow.raf = null;
+    if (hide && snow.canvas) {
+      snow.ctx.clearRect(0, 0, snow.w, snow.h);
+      snow.canvas.style.display = "none";
+    }
+  }
+
+  function placeSnow() {
+    if (snow.canvas) L.DomUtil.setPosition(snow.canvas, map.containerPointToLayerPoint([0, 0]));
+  }
+
+  // One soft round flake, drawn once and stamped at each flake's size.
+  function snowSprite() {
+    var c = document.createElement("canvas");
+    c.width = c.height = 32;
+    var g = c.getContext("2d");
+    var grad = g.createRadialGradient(16, 16, 0, 16, 16, 16);
+    grad.addColorStop(0, "rgba(244, 247, 250, 1)");
+    grad.addColorStop(0.45, "rgba(244, 247, 250, 0.75)");
+    grad.addColorStop(1, "rgba(244, 247, 250, 0)");
+    g.fillStyle = grad;
+    g.fillRect(0, 0, 32, 32);
+    return c;
+  }
+
+  function newFlake(anywhere) {
+    var r = 0.8 + Math.pow(Math.random(), 2) * 2.2; // mostly small, a few larger
+    return {
+      x: Math.random() * snow.w,
+      y: anywhere ? Math.random() * snow.h : -r * 2,
+      r: r,
+      vy: 9 + r * 7 + Math.random() * 5, // px a second: larger flakes fall a little faster
+      sway: 4 + Math.random() * 8,
+      phase: Math.random() * Math.PI * 2,
+      freq: 0.4 + Math.random() * 0.6,
+      a: 0.3 + Math.random() * 0.45,
+    };
+  }
+
+  function sizeSnow() {
+    var size = map.getSize();
+    snow.w = snow.canvas.width = size.x;
+    snow.h = snow.canvas.height = size.y;
+    snow.canvas.style.width = size.x + "px";
+    snow.canvas.style.height = size.y + "px";
+    var phone = isPhone();
+    var n = Math.min(phone ? 45 : 120, Math.round((size.x * size.y) / (phone ? 9000 : 8000)));
+    while (snow.flakes.length > n) snow.flakes.pop();
+    while (snow.flakes.length < n) snow.flakes.push(newFlake(true));
+    snow.flakes.forEach(function (f) { if (f.x > snow.w) f.x = Math.random() * snow.w; if (f.y > snow.h) f.y = Math.random() * snow.h; });
+  }
+
+  function snowFrame(now) {
+    var dt = snow.last ? Math.min(0.05, (now - snow.last) / 1000) : 0;
+    snow.last = now;
+    var ctx = snow.ctx, w = snow.w, h = snow.h;
+    ctx.clearRect(0, 0, w, h);
+    for (var i = 0; i < snow.flakes.length; i++) {
+      var f = snow.flakes[i];
+      f.phase += f.freq * dt;
+      f.y += f.vy * dt;
+      f.x += (3 + Math.sin(f.phase) * f.sway) * dt; // a light breeze, with a sway
+      if (f.y > h + 4) { snow.flakes[i] = f = newFlake(false); }
+      if (f.x > w + 4) f.x -= w + 8;
+      else if (f.x < -4) f.x += w + 8;
+      var d = f.r * 4;
+      ctx.globalAlpha = f.a;
+      ctx.drawImage(snow.sprite, f.x - d / 2, f.y - d / 2, d, d);
+    }
+    ctx.globalAlpha = 1;
+    snow.raf = window.requestAnimationFrame(snowFrame);
+  }
+
+  // --- icons -----------------------------------------------------------------------
+  // Line icons on a 16-unit grid, stroked at 1.6 like the shelf's chevrons.
+
+  var ICONS = {
+    snowflake: '<path d="M8 1.5v13M2.37 4.75l11.26 6.5M2.37 11.25l11.26-6.5M6.4 2.3 8 3.9l1.6-1.6M6.4 13.7 8 12.1l1.6 1.6M2.1 6.9l2.18-.58-.58-2.18M13.9 9.1l-2.18.58.58 2.18M2.1 9.1l2.18.58-.58 2.18M13.9 6.9l-2.18-.58.58-2.18"/>',
+  };
+
+  function iconSVG(name, cls) {
+    return '<svg class="icon ' + (cls || "") + '" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + ICONS[name] + "</svg>";
+  }
+
   // A venue whose times we don't carry: a hollow dot, its name on hover, and
   // on click a card that sends you to the venue's own showtimes page.
   function linkOutMarker(venue) {
@@ -1599,6 +1771,7 @@
 
   function render() {
     var v = view();
+    updateSnow(); // the season can end while the page is open
     renderStrip();
     renderHead(v);
     renderDays(v);
@@ -1886,6 +2059,12 @@
     els.shelfToggle.addEventListener("click", function () {
       setCollapsed(!els.stage.classList.contains("is-collapsed"));
     });
+
+    document.addEventListener("visibilitychange", updateSnow);
+    if (reducedMotion) {
+      if (reducedMotion.addEventListener) reducedMotion.addEventListener("change", updateSnow);
+      else if (reducedMotion.addListener) reducedMotion.addListener(updateSnow);
+    }
 
     var resizeTimer = null;
     window.addEventListener("resize", function () {

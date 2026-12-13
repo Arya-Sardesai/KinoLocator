@@ -31,6 +31,11 @@ end, between them; default end), headed by strip.heading (default "<name> at
 Vancouver's independent cinemas"). Tapping the heading ticks the collection.
 strip is optional.
 
+snow (optional, a boolean) draws gently falling snow over the map while the
+collection is active: on a canvas above the tiles and below the venue dots and
+labels, never over the shelf. The map has a "Snow" toggle, remembered in the
+browser; anyone who prefers reduced motion gets no snow and no toggle.
+
 A listing belongs to a collection when it is dated (Vancouver) within this
 year's start..end and any rule matches. The date comes first, so a title
 word alone doesn't pull in a screening from outside the season ("Bitter
@@ -55,7 +60,7 @@ from pathlib import Path
 from typing import Any
 
 DEFAULT_PATH = Path("web") / "collections.json"
-_FIELDS = {"id", "name", "start", "end", "accent", "rules", "note", "strip"}
+_FIELDS = {"id", "name", "start", "end", "accent", "rules", "note", "strip", "snow"}
 _STRIP = {"heading", "until"}
 _RULES = {"genres", "title_keywords", "late_from_hour", "tmdb_ids"}
 _DATE = re.compile(r"^(?:(\d{4})-)?(\d{2})-(\d{2})$")
@@ -126,6 +131,8 @@ def parse_collections(data: Any) -> list[dict[str, Any]]:
                 key = lambda d: (d[0] or 0, d[1], d[2])
                 if not key(start) <= key(until) <= key(end):
                     raise CollectionsError(f"{where} strip until: must fall between start and end")
+        if "snow" in c and not isinstance(c["snow"], bool):
+            raise CollectionsError(f"{where} snow: expected true or false")
         rules = c.get("rules")
         if not isinstance(rules, dict) or not rules:
             raise CollectionsError(f"{where}: \"rules\" must be an object with at least one rule")

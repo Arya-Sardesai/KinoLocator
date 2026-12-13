@@ -34,6 +34,7 @@ def test_repo_collections_file_is_valid():
     ({"strip": {"until": "2026-10-31"}}, "year only if"),
     ({"strip": {"heading": ""}}, "non-empty string"),
     ({"strip": {"title": "X"}}, "strip: unknown field"),
+    ({"snow": "yes"}, "true or false"),
 ])
 def test_rejects_bad_entries(change, message):
     with pytest.raises(CollectionsError, match=message):
