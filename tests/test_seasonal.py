@@ -35,6 +35,8 @@ def test_repo_collections_file_is_valid():
     ({"strip": {"heading": ""}}, "non-empty string"),
     ({"strip": {"title": "X"}}, "strip: unknown field"),
     ({"snow": "yes"}, "true or false"),
+    ({"icons": {"chip": "tree"}}, "expected one of"),
+    ({"icons": {"dot": "star"}}, "icons: unknown field"),
 ])
 def test_rejects_bad_entries(change, message):
     with pytest.raises(CollectionsError, match=message):

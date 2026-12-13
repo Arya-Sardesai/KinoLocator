@@ -335,8 +335,9 @@
   function renderCollections() {
     els.collections.innerHTML = activeCollections().map(function (c) {
       var on = state.collection === c.id;
-      return '<button type="button" class="collection-chip" data-collection="' + esc(c.id) + '" aria-pressed="' + on + '" style="--chip-accent:' + esc(c.accent) + '"' +
-        (c.note ? ' title="' + esc(c.note) + '"' : "") + ">" + esc(c.name) + "</button>";
+      var icon = c.icons && ICONS[c.icons.chip];
+      return '<button type="button" class="collection-chip' + (icon ? " has-icon" : "") + '" data-collection="' + esc(c.id) + '" aria-pressed="' + on + '" style="--chip-accent:' + esc(c.accent) + '"' +
+        (c.note ? ' title="' + esc(c.note) + '"' : "") + ">" + (icon ? iconSVG(c.icons.chip) : "") + esc(c.name) + "</button>";
     }).join("");
   }
 
@@ -352,6 +353,7 @@
     var open = state.stripOpen[c.id] || shows.length <= STRIP_ROWS + 1;
     var on = state.collection === c.id;
     var heading = (c.strip && c.strip.heading) || c.name + " at Vancouver's independent cinemas";
+    var chipIcon = c.icons && ICONS[c.icons.chip];
     var count = shows.length + (shows.length === 1 ? " screening" : " screenings") + " to " + dayLabel(until).replace(/^\S+ /, "");
     var rows = (open ? shows : shows.slice(0, STRIP_ROWS)).map(function (s) {
       var v = state.venues[s.venue_id];
@@ -369,9 +371,9 @@
         "</li>";
     }).join("");
     return '<section class="season" style="--season:' + esc(c.accent) + '" aria-label="' + esc(heading) + '">' +
-      '<h2 class="season-head"><button type="button" data-collection="' + esc(c.id) + '" aria-pressed="' + on + '" title="' +
+      '<h2 class="season-head"><button type="button"' + (chipIcon ? ' class="has-icon"' : "") + ' data-collection="' + esc(c.id) + '" aria-pressed="' + on + '" title="' +
         esc(on ? "Showing only the " + c.name + " collection. Tap to show everything." : "Show only the " + c.name + " collection") + '">' +
-        "<span>" + esc(heading) + "</span><small>" + esc(count) + "</small></button></h2>" +
+        (chipIcon ? iconSVG(c.icons.chip) : "") + "<span>" + esc(heading) + "</span><small>" + esc(count) + "</small></button></h2>" +
       '<ol class="season-list">' + rows + "</ol>" +
       (open ? "" : '<button type="button" class="season-more" data-strip-more="' + esc(c.id) + '">All ' + shows.length + " screenings</button>") +
       "</section>";
@@ -379,6 +381,21 @@
 
   function renderStrip() {
     els.season.innerHTML = activeCollections().map(stripHTML).join("");
+  }
+
+  // The active collection with a badge that a listing belongs to, if any.
+  function badgeOf(s) {
+    var cs = activeCollections();
+    for (var i = 0; i < cs.length; i++) {
+      if (cs[i].icons && ICONS[cs[i].icons.badge] && inCollection(s, cs[i])) return cs[i];
+    }
+    return null;
+  }
+
+  // A collection's badge, in its accent; the label is for screen readers.
+  function badgeHTML(c, cls) {
+    return '<span class="season-badge ' + (cls || "") + '" style="color:' + esc(c.accent) + '" title="' + esc(c.name) + '">' +
+      iconSVG(c.icons.badge) + '<span class="visually-hidden"> (' + esc(c.name) + ")</span></span>";
   }
 
   function filterCount() { return Object.keys(state.langs).length + Object.keys(state.formats).length; }
@@ -606,8 +623,11 @@
     });
     var next = nextDate ? pool.filter(function (s) { return s.date === nextDate && byVenue(s); }) : [];
 
-    var counts = {};
-    remaining.forEach(function (s) { counts[s.venue_id] = (counts[s.venue_id] || 0) + 1; });
+    var counts = {}, badges = {};
+    remaining.forEach(function (s) {
+      counts[s.venue_id] = (counts[s.venue_id] || 0) + 1;
+      if (!badges[s.venue_id]) badges[s.venue_id] = badgeOf(s);
+    });
     var nextFirst = {};
     pool.forEach(function (s) {
       if (s.date > day && !nextFirst[s.venue_id]) nextFirst[s.venue_id] = s;
@@ -617,7 +637,7 @@
       today: today, day: day, isToday: isToday, start: start, from: from, range: range, dayAll: dayAll,
       remaining: remaining, listed: listed, nextDate: nextDate, next: next,
       // Carrying on into tomorrow is for a thin evening only, not for a picked day.
-      carryOn: isToday && listed.length < CARRY_ON_BELOW, counts: counts, nextFirst: nextFirst,
+      carryOn: isToday && listed.length < CARRY_ON_BELOW, counts: counts, badges: badges, nextFirst: nextFirst,
     };
   }
 
@@ -799,12 +819,14 @@
     // rest of the card gets the full width.
     var price = '<div class="show-price">' + priceHTML(s) + "</div>";
     var title;
+    var season = badgeOf(s);
+    var badge = season ? "\u00a0" + badgeHTML(season) : ""; // inside the title's button, kept with its last word
     if (s.original_title && s.original_title !== s.title) {
       var lang = s.original_language && s.original_language !== "xx" ? ' lang="' + esc(s.original_language) + '"' : "";
-      title = '<div class="show-head"><h3 class="show-title"' + lang + ">" + open + esc(s.original_title) + "</button></h3>" + price + "</div>" +
+      title = '<div class="show-head"><h3 class="show-title"' + lang + ">" + open + esc(s.original_title) + badge + "</button></h3>" + price + "</div>" +
         '<p class="show-latin">' + esc(s.title) + "</p>";
     } else {
-      title = '<div class="show-head"><h3 class="show-title">' + open + esc(s.title) + "</button></h3>" + price + "</div>";
+      title = '<div class="show-head"><h3 class="show-title">' + open + esc(s.title) + badge + "</button></h3>" + price + "</div>";
     }
     var film = filmOf(s);
     var poster = posterHTML(film, POSTER_WIDTH, "show-poster");
@@ -1314,12 +1336,24 @@
       el.classList.toggle("is-hot", hot);
       el.classList.toggle("is-selected", selected);
       el.classList.toggle("is-merged", merged);
-      el.querySelector(".dot").style.setProperty("--size", dotSize(n) + "px");
+      el.style.setProperty("--size", dotSize(n) + "px");
+      // A collection's badge, for a cinema with one of its screenings still to come that day.
+      var season = ids.map(function (id) { return v.badges[id]; }).filter(Boolean)[0] || null;
+      var badgeEl = el.querySelector(".dot-badge");
+      if (badgeEl) {
+        badgeEl.hidden = !season;
+        if (season && badgeEl.getAttribute("data-collection") !== season.id) {
+          badgeEl.setAttribute("data-collection", season.id);
+          badgeEl.style.color = season.accent;
+          badgeEl.innerHTML = iconSVG(season.icons.badge);
+        }
+      }
       // Keep the label's plate clear of the dot, its glow ring and, for a
       // group, the outline around it.
       m.labelGap = dotSize(n) / 2 + (ids.length > 1 ? 10 : 6);
       var films = v.isToday ? (n ? n + (n === 1 ? " film" : " films") + " still to start" : "done for tonight")
         : n ? n + (n === 1 ? " film" : " films") + " on " + dayLong(v.day) : "no films on " + dayLong(v.day);
+      if (season) films += ", in the " + season.name + " collection";
       if (ids.length === 1) {
         el.setAttribute("aria-label", state.venues[ids[0]].name + ": " + films);
         el.setAttribute("aria-pressed", selected ? "true" : "false");
@@ -1538,7 +1572,7 @@
 
   function venueMarker(latlng, title, extraClass) {
     var marker = L.marker(latlng, {
-      icon: L.divIcon({ className: "venue-marker " + extraClass, html: '<span class="dot"></span>', iconSize: [32, 32], iconAnchor: [16, 16] }),
+      icon: L.divIcon({ className: "venue-marker " + extraClass, html: '<span class="dot"></span><span class="dot-badge" hidden></span>', iconSize: [32, 32], iconAnchor: [16, 16] }),
       keyboard: true,
       title: title,
       riseOnHover: true,
@@ -1716,6 +1750,7 @@
   // Line icons on a 16-unit grid, stroked at 1.6 like the shelf's chevrons.
 
   var ICONS = {
+    star: '<path d="M8 2l1.62 4.38 4.66.18-3.66 2.89 1.26 4.49L8 11.35l-3.88 2.59 1.26-4.49-3.66-2.89 4.66-.18z"/>',
     snowflake: '<path d="M8 1.5v13M2.37 4.75l11.26 6.5M2.37 11.25l11.26-6.5M6.4 2.3 8 3.9l1.6-1.6M6.4 13.7 8 12.1l1.6 1.6M2.1 6.9l2.18-.58-.58-2.18M13.9 9.1l-2.18.58.58 2.18M2.1 9.1l2.18.58-.58 2.18M13.9 6.9l-2.18-.58.58-2.18"/>',
   };
 

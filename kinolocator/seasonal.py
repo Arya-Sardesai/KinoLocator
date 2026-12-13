@@ -36,6 +36,11 @@ collection is active: on a canvas above the tiles and below the venue dots and
 labels, never over the shelf. The map has a "Snow" toggle, remembered in the
 browser; anyone who prefers reduced motion gets no snow and no toggle.
 
+icons (optional) names small line icons drawn in the collection's accent:
+chip, on its chip; badge, on map dots for cinemas with one of its screenings
+still to come on the picked day, and beside its films on the shelf. Each is
+"snowflake" or "star".
+
 A listing belongs to a collection when it is dated (Vancouver) within this
 year's start..end and any rule matches. The date comes first, so a title
 word alone doesn't pull in a screening from outside the season ("Bitter
@@ -60,7 +65,9 @@ from pathlib import Path
 from typing import Any
 
 DEFAULT_PATH = Path("web") / "collections.json"
-_FIELDS = {"id", "name", "start", "end", "accent", "rules", "note", "strip", "snow"}
+_FIELDS = {"id", "name", "start", "end", "accent", "rules", "note", "strip", "snow", "icons"}
+_ICON_SLOTS = {"chip", "badge"}
+_ICONS = {"snowflake", "star"}  # drawn by web/app.js (ICONS)
 _STRIP = {"heading", "until"}
 _RULES = {"genres", "title_keywords", "late_from_hour", "tmdb_ids"}
 _DATE = re.compile(r"^(?:(\d{4})-)?(\d{2})-(\d{2})$")
@@ -133,6 +140,15 @@ def parse_collections(data: Any) -> list[dict[str, Any]]:
                     raise CollectionsError(f"{where} strip until: must fall between start and end")
         if "snow" in c and not isinstance(c["snow"], bool):
             raise CollectionsError(f"{where} snow: expected true or false")
+        if "icons" in c:
+            icons = c["icons"]
+            if not isinstance(icons, dict) or not icons:
+                raise CollectionsError(f"{where} icons: expected an object with chip and/or badge")
+            if extra := set(icons) - _ICON_SLOTS:
+                raise CollectionsError(f"{where} icons: unknown field(s) {sorted(extra)}; allowed: {sorted(_ICON_SLOTS)}")
+            for slot, name in icons.items():
+                if name not in _ICONS:
+                    raise CollectionsError(f"{where} icons {slot}: expected one of {sorted(_ICONS)}, got {name!r}")
         rules = c.get("rules")
         if not isinstance(rules, dict) or not rules:
             raise CollectionsError(f"{where}: \"rules\" must be an object with at least one rule")

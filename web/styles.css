@@ -10,7 +10,7 @@
   --text-2: #9EACBA;
   --text-3: #7D8B98;
   /* Amber: times, lit venues and format tags only, in every season (a
-     collection's accent is for its own chip and strip). Ice: language tags only. */
+     collection's accent is for its own chip, strip and badges). Ice: language tags only. */
   --amber: #E8A33D;
   --ice: #7FB8D9;
   --done: #46535F;
@@ -309,6 +309,23 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
   background: var(--text-3);
   box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--text-3);
 }
+
+/* The badge sits on the dot's upper right edge, on a dark plate so it reads
+   against the amber glow; it never takes a pointer. */
+.venue-marker .dot-badge {
+  position: absolute;
+  left: calc(50% + var(--size, 8px) * 0.4);
+  top: calc(50% - var(--size, 8px) * 0.4);
+  width: 15px;
+  height: 15px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: var(--bg);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+}
+.venue-marker .dot-badge[hidden] { display: none; }
+.venue-marker .dot-badge .icon { position: absolute; left: 2px; top: 2px; width: 11px; height: 11px; stroke-width: 1.8; fill: currentColor; }
 
 /* Dots merged because they'd overlap at this zoom: hidden while the group's
    dot stands in for them. The group's dot gets a thin ring. */
@@ -647,6 +664,15 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
   cursor: pointer;
 }
 .collection-chip::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--chip-accent); }
+.collection-chip.has-icon::before { display: none; }
+.collection-chip .icon { width: 13px; height: 13px; color: var(--chip-accent); }
+.collection-chip.has-icon { gap: 6px; padding-left: 9px; }
+
+/* A collection's badge (collections.json icons.badge), in its accent: beside
+   its films on the shelf, and on map dots (below) with one of its screenings
+   still to come on the picked day. */
+.season-badge { display: inline-flex; vertical-align: -1px; }
+.season-badge .icon { width: 13px; height: 13px; fill: color-mix(in srgb, currentColor 22%, transparent); }
 .collection-chip[aria-pressed="true"] { background: color-mix(in srgb, var(--chip-accent) 22%, transparent); }
 .collection-chip[aria-pressed="true"]::after { content: "×"; margin-left: 1px; color: var(--text-2); }
 
@@ -675,6 +701,8 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
   cursor: pointer;
 }
 .season-head button::before { content: ""; align-self: start; margin-top: 7px; width: 7px; height: 7px; border-radius: 50%; background: var(--season); }
+.season-head button.has-icon::before { display: none; }
+.season-head .icon { align-self: start; width: 13px; height: 13px; margin-top: 4px; color: var(--season); }
 .season-head small { grid-column: 2; color: var(--text-3); font-family: var(--font-body); font-size: 12px; font-weight: 400; }
 .season-head button:hover, .season-head button:focus-visible { background: var(--raised); outline: none; }
 .season-head button[aria-pressed="true"] { background: color-mix(in srgb, var(--season) 18%, transparent); }
