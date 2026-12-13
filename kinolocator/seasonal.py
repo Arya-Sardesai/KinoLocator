@@ -47,7 +47,7 @@ from __future__ import annotations
 
 import json
 import re
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -155,3 +155,83 @@ def load_collections(path: Path = DEFAULT_PATH) -> list[dict[str, Any]]:
         return parse_collections(data)
     except CollectionsError as e:
         raise CollectionsError(f"{path}: {e}") from e
+
+
+# --- link preview ---------------------------------------------------------------
+#
+# The page's og:image and twitter:image are static HTML, so the deploy picks
+# them by date: while a collection is active and web/og-image-<id>.jpg exists,
+# `python -m kinolocator.seasonal web` points both tags (and their alt text)
+# at it; otherwise they stay on og-image.jpg. Run on the copy being deployed,
+# after the data files are copied in (.github/workflows/pages.yml, scrape.yml).
+
+# BC has kept UTC-7 all year since 2026-11-01. A fixed offset, because a
+# runner's time-zone data may predate the change.
+_VANCOUVER = timezone(timedelta(hours=-7))
+_DEFAULT_IMAGE = "og-image.jpg"
+# og-image.jpg's alt text, as web/index.html has it (a test keeps them equal).
+DEFAULT_ALT = "A dark map of Metro Vancouver with lit dots at the cinemas showing films, beside a list of tonight's screenings."
+_META = re.compile(r'(<meta (?:property="og|name="twitter):image(:alt)?" content=")([^"]*)(")')
+
+
+def _on(value: str, year: int) -> str:
+    return value if len(value) == 10 else f"{year}-{value}"
+
+
+def active_collections(collections: list[dict[str, Any]], today: date) -> list[dict[str, Any]]:
+    """Collections whose start..end (inclusive) holds today, as the page decides."""
+    t = today.isoformat()
+    return [c for c in collections if _on(c["start"], today.year) <= t <= _on(c["end"], today.year)]
+
+
+def preview_image(collections: list[dict[str, Any]], today: date, available: set[str]) -> tuple[str, str | None]:
+    """The link-preview image for today and, for a seasonal one, its alt text."""
+    for c in active_collections(collections, today):
+        name = f"og-image-{c['id']}.jpg"
+        if name in available:
+            heading = (c.get("strip") or {}).get("heading") or f"{c['name']} at Vancouver's independent cinemas"
+            return name, ("A dark map of Metro Vancouver with lit dots at the cinemas showing films, beside the day's "
+                          f"listings, headed by “{heading}”.")
+    return _DEFAULT_IMAGE, None
+
+
+def set_preview_image(html: str, image: str, alt: str | None) -> str:
+    """Point index.html's og:image and twitter:image at image, with alt (default: og-image.jpg's) as their alt text."""
+    found = {"image": 0, "alt": 0}
+
+    def swap(m: re.Match[str]) -> str:
+        if m[2]:
+            found["alt"] += 1
+            return m[1] + _escape(alt or DEFAULT_ALT) + m[4]
+        found["image"] += 1
+        return m[1] + m[3].rsplit("/", 1)[0] + "/" + image + m[4]
+
+    out = _META.sub(swap, html)
+    if found["image"] != 2 or found["alt"] != 2:
+        raise CollectionsError("index.html: expected og:image, og:image:alt, twitter:image and twitter:image:alt meta tags")
+    return out
+
+
+def _escape(text: str) -> str:
+    return text.replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;")
+
+
+def main(argv: list[str] | None = None) -> int:
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Pick the link-preview image for today's season in a web/ copy.")
+    parser.add_argument("web", type=Path, help="the site directory to deploy (its index.html is rewritten)")
+    parser.add_argument("--today", type=date.fromisoformat, help="Vancouver date, YYYY-MM-DD (default: now)")
+    args = parser.parse_args(argv)
+    today = args.today or datetime.now(_VANCOUVER).date()
+    collections = load_collections(args.web / "collections.json")
+    available = {p.name for p in args.web.glob("og-image-*.jpg")}
+    image, alt = preview_image(collections, today, available)
+    index = args.web / "index.html"
+    index.write_text(set_preview_image(index.read_text("utf-8"), image, alt), "utf-8")
+    print(f"{today}: link preview {image}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
