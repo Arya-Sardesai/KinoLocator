@@ -32,6 +32,13 @@ jobs:
       - name: Copy data into web/
         run: cp showtimes.json manual_listings.json stats.json web/
 
+      # The link preview is static HTML: while a collection is active and
+      # web/og-image-<id>.jpg exists, point og:image and twitter:image at it
+      # (else og-image.jpg), by today's Vancouver date. Stdlib only. Same step
+      # in both workflows; see kinolocator/seasonal.py.
+      - name: Pick the seasonal link preview
+        run: python3 -m kinolocator.seasonal web
+
       # A per-attempt name, so re-running a failed deploy doesn't leave two
       # artifacts with the same name in one run.
       - uses: actions/upload-pages-artifact@v3

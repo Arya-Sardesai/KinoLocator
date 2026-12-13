@@ -7,6 +7,7 @@
           "name": "Halloween",
           "start": "10-01", "end": "11-01",
           "accent": "#F07A2E",
+          "strip": {"heading": "Halloween at Vancouver's independent cinemas", "until": "10-31"},
           "rules": {
             "genres": ["Horror"],
             "title_keywords": ["live score"],
@@ -20,10 +21,30 @@
 start and end are inclusive Vancouver dates, either "MM-DD" (every year) or
 "YYYY-MM-DD" (that year only); start must not come after end. While today
 falls in that range the page shows the collection as a chip on the shelf;
-ticking it filters the shelf and the map to its listings and swaps the page's
-accent colour (accent, a #RRGGBB hex) for the collection's.
+ticking it filters the shelf and the map to its listings. Its accent (a
+#RRGGBB hex) colours only its own chip and strip; times and lit map dots stay
+amber.
 
-A listing belongs to a collection when any rule matches:
+While a collection is active the shelf also opens with its strip: its
+screenings from now to strip.until (inclusive, same date form as start and
+end, between them; default end), headed by strip.heading (default "<name> at
+Vancouver's independent cinemas"). Tapping the heading ticks the collection.
+strip is optional.
+
+snow (optional, a boolean) draws gently falling snow over the map while the
+collection is active: on a canvas above the tiles and below the venue dots and
+labels, never over the shelf. The map has a "Snow" toggle, remembered in the
+browser; anyone who prefers reduced motion gets no snow and no toggle.
+
+icons (optional) names small line icons drawn in the collection's accent:
+chip, on its chip; badge, on map dots for cinemas with one of its screenings
+still to come on the picked day, and beside its films on the shelf. Each is
+"snowflake" or "star".
+
+A listing belongs to a collection when it is dated (Vancouver) within this
+year's start..end and any rule matches. The date comes first, so a title
+word alone doesn't pull in a screening from outside the season ("Bitter
+Christmas" on 2 January is not in Holidays, 12-01 to 12-31). The rules:
 
 * genres: a TMDB genre of its film, by name ("Horror", "Family");
 * title_keywords: a word or phrase in its listed or TMDB title, ignoring case
@@ -39,12 +60,15 @@ from __future__ import annotations
 
 import json
 import re
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
 DEFAULT_PATH = Path("web") / "collections.json"
-_FIELDS = {"id", "name", "start", "end", "accent", "rules", "note"}
+_FIELDS = {"id", "name", "start", "end", "accent", "rules", "note", "strip", "snow", "icons"}
+_ICON_SLOTS = {"chip", "badge"}
+_ICONS = {"snowflake", "star"}  # drawn by web/app.js (ICONS)
+_STRIP = {"heading", "until"}
 _RULES = {"genres", "title_keywords", "late_from_hour", "tmdb_ids"}
 _DATE = re.compile(r"^(?:(\d{4})-)?(\d{2})-(\d{2})$")
 _HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
@@ -99,6 +123,32 @@ def parse_collections(data: Any) -> list[dict[str, Any]]:
             raise CollectionsError(f"{where}: start comes after end")
         if not isinstance(c.get("accent"), str) or not _HEX.match(c["accent"]):
             raise CollectionsError(f"{where}: \"accent\" must be a #RRGGBB colour")
+        if "strip" in c:
+            strip = c["strip"]
+            if not isinstance(strip, dict):
+                raise CollectionsError(f"{where} strip: expected an object")
+            if extra := set(strip) - _STRIP:
+                raise CollectionsError(f"{where} strip: unknown field(s) {sorted(extra)}; allowed: {sorted(_STRIP)}")
+            if "heading" in strip and (not isinstance(strip["heading"], str) or not strip["heading"].strip()):
+                raise CollectionsError(f"{where} strip heading: must be a non-empty string")
+            if "until" in strip:
+                until = _date_key(strip["until"], f"{where} strip until")
+                if (until[0] is None) != (start[0] is None):
+                    raise CollectionsError(f"{where} strip until: give a year only if start and end do")
+                key = lambda d: (d[0] or 0, d[1], d[2])
+                if not key(start) <= key(until) <= key(end):
+                    raise CollectionsError(f"{where} strip until: must fall between start and end")
+        if "snow" in c and not isinstance(c["snow"], bool):
+            raise CollectionsError(f"{where} snow: expected true or false")
+        if "icons" in c:
+            icons = c["icons"]
+            if not isinstance(icons, dict) or not icons:
+                raise CollectionsError(f"{where} icons: expected an object with chip and/or badge")
+            if extra := set(icons) - _ICON_SLOTS:
+                raise CollectionsError(f"{where} icons: unknown field(s) {sorted(extra)}; allowed: {sorted(_ICON_SLOTS)}")
+            for slot, name in icons.items():
+                if name not in _ICONS:
+                    raise CollectionsError(f"{where} icons {slot}: expected one of {sorted(_ICONS)}, got {name!r}")
         rules = c.get("rules")
         if not isinstance(rules, dict) or not rules:
             raise CollectionsError(f"{where}: \"rules\" must be an object with at least one rule")
@@ -131,3 +181,83 @@ def load_collections(path: Path = DEFAULT_PATH) -> list[dict[str, Any]]:
         return parse_collections(data)
     except CollectionsError as e:
         raise CollectionsError(f"{path}: {e}") from e
+
+
+# --- link preview ---------------------------------------------------------------
+#
+# The page's og:image and twitter:image are static HTML, so the deploy picks
+# them by date: while a collection is active and web/og-image-<id>.jpg exists,
+# `python -m kinolocator.seasonal web` points both tags (and their alt text)
+# at it; otherwise they stay on og-image.jpg. Run on the copy being deployed,
+# after the data files are copied in (.github/workflows/pages.yml, scrape.yml).
+
+# BC has kept UTC-7 all year since 2026-11-01. A fixed offset, because a
+# runner's time-zone data may predate the change.
+_VANCOUVER = timezone(timedelta(hours=-7))
+_DEFAULT_IMAGE = "og-image.jpg"
+# og-image.jpg's alt text, as web/index.html has it (a test keeps them equal).
+DEFAULT_ALT = "A dark map of Metro Vancouver with lit dots at the cinemas showing films, beside a list of tonight's screenings."
+_META = re.compile(r'(<meta (?:property="og|name="twitter):image(:alt)?" content=")([^"]*)(")')
+
+
+def _on(value: str, year: int) -> str:
+    return value if len(value) == 10 else f"{year}-{value}"
+
+
+def active_collections(collections: list[dict[str, Any]], today: date) -> list[dict[str, Any]]:
+    """Collections whose start..end (inclusive) holds today, as the page decides."""
+    t = today.isoformat()
+    return [c for c in collections if _on(c["start"], today.year) <= t <= _on(c["end"], today.year)]
+
+
+def preview_image(collections: list[dict[str, Any]], today: date, available: set[str]) -> tuple[str, str | None]:
+    """The link-preview image for today and, for a seasonal one, its alt text."""
+    for c in active_collections(collections, today):
+        name = f"og-image-{c['id']}.jpg"
+        if name in available:
+            heading = (c.get("strip") or {}).get("heading") or f"{c['name']} at Vancouver's independent cinemas"
+            return name, ("A dark map of Metro Vancouver with lit dots at the cinemas showing films, beside the day's "
+                          f"listings, headed by “{heading}”.")
+    return _DEFAULT_IMAGE, None
+
+
+def set_preview_image(html: str, image: str, alt: str | None) -> str:
+    """Point index.html's og:image and twitter:image at image, with alt (default: og-image.jpg's) as their alt text."""
+    found = {"image": 0, "alt": 0}
+
+    def swap(m: re.Match[str]) -> str:
+        if m[2]:
+            found["alt"] += 1
+            return m[1] + _escape(alt or DEFAULT_ALT) + m[4]
+        found["image"] += 1
+        return m[1] + m[3].rsplit("/", 1)[0] + "/" + image + m[4]
+
+    out = _META.sub(swap, html)
+    if found["image"] != 2 or found["alt"] != 2:
+        raise CollectionsError("index.html: expected og:image, og:image:alt, twitter:image and twitter:image:alt meta tags")
+    return out
+
+
+def _escape(text: str) -> str:
+    return text.replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;")
+
+
+def main(argv: list[str] | None = None) -> int:
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Pick the link-preview image for today's season in a web/ copy.")
+    parser.add_argument("web", type=Path, help="the site directory to deploy (its index.html is rewritten)")
+    parser.add_argument("--today", type=date.fromisoformat, help="Vancouver date, YYYY-MM-DD (default: now)")
+    args = parser.parse_args(argv)
+    today = args.today or datetime.now(_VANCOUVER).date()
+    collections = load_collections(args.web / "collections.json")
+    available = {p.name for p in args.web.glob("og-image-*.jpg")}
+    image, alt = preview_image(collections, today, available)
+    index = args.web / "index.html"
+    index.write_text(set_preview_image(index.read_text("utf-8"), image, alt), "utf-8")
+    print(f"{today}: link preview {image}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

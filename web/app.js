@@ -61,6 +61,7 @@
     formats: {}, // "35mm" / "70mm" -> true: show only these formats (none = all)
     collections: [], // collections.json, all of them; active() picks today's
     collection: null, // id of the ticked collection, if any
+    stripOpen: {}, // collection id -> true: its strip shows every screening
     hotVenue: null,
     day: null, // the day picked in the day row, "YYYY-MM-DD"; null = today
     scrub: null, // minutes after midnight chosen on the scrubber; null = now (today) or the day's first film
@@ -283,12 +284,19 @@
 
   // --- seasonal collections ------------------------------------------------------
 
+  // A collection's dates as this year's "YYYY-MM-DD": "MM-DD" dates recur
+  // every year, "YYYY-MM-DD" ones are that year only. until is the last day
+  // its strip lists (strip.until, else end).
+  function windowOf(c) {
+    var year = state.now.date.slice(0, 5);
+    var on = function (d) { return d.length === 5 ? year + d : d; };
+    return { start: on(c.start), end: on(c.end), until: on((c.strip && c.strip.until) || c.end) };
+  }
+
   // Whether today (Vancouver) falls in a collection's inclusive start..end.
-  // "MM-DD" dates recur every year; "YYYY-MM-DD" ones are that year only.
   function isActive(c) {
-    var today = state.now.date;
-    var on = function (d) { return d.length === 5 ? today.slice(0, 5) + d : d; };
-    return on(c.start) <= today && today <= on(c.end);
+    var w = windowOf(c), today = state.now.date;
+    return w.start <= today && today <= w.end;
   }
 
   function activeCollections() { return state.collections.filter(isActive); }
@@ -303,9 +311,13 @@
     return t.indexOf(p) >= 0;
   }
 
-  // Any rule matching puts a listing in the collection (see kinolocator/seasonal.py).
+  // A listing dated within the collection's start..end (this year's) is in it
+  // when any rule matches (see kinolocator/seasonal.py). The date comes first:
+  // "Bitter Christmas" on 2 January matches "christmas" but isn't a holiday film.
   function inCollection(s, c) {
     if (!c) return true;
+    var w = windowOf(c);
+    if (s.date < w.start || s.date > w.end) return false;
     var r = c.rules || {};
     var film = filmOf(s);
     if (r.tmdb_ids && s.tmdb_id != null && r.tmdb_ids.indexOf(Number(s.tmdb_id)) >= 0) return true;
@@ -318,19 +330,72 @@
     return false;
   }
 
-  // A ticked collection's accent replaces amber, for that collection only.
-  function applyAccent() {
-    var c = state.collection && collectionById(state.collection);
-    if (c) document.documentElement.style.setProperty("--amber", c.accent);
-    else document.documentElement.style.removeProperty("--amber");
-  }
-
+  // A collection's accent colours only its own chip and strip (--chip-accent,
+  // --season); times, lit dots and the rest of the page stay amber.
   function renderCollections() {
     els.collections.innerHTML = activeCollections().map(function (c) {
       var on = state.collection === c.id;
-      return '<button type="button" class="collection-chip" data-collection="' + esc(c.id) + '" aria-pressed="' + on + '" style="--chip-accent:' + esc(c.accent) + '"' +
-        (c.note ? ' title="' + esc(c.note) + '"' : "") + ">" + esc(c.name) + "</button>";
+      var icon = c.icons && ICONS[c.icons.chip];
+      return '<button type="button" class="collection-chip' + (icon ? " has-icon" : "") + '" data-collection="' + esc(c.id) + '" aria-pressed="' + on + '" style="--chip-accent:' + esc(c.accent) + '"' +
+        (c.note ? ' title="' + esc(c.note) + '"' : "") + ">" + (icon ? iconSVG(c.icons.chip) : "") + esc(c.name) + "</button>";
     }).join("");
+  }
+
+  // The strip at the top of the shelf, one per active collection: its
+  // screenings from now to strip.until, in date order, whatever the day,
+  // venue or filters picked. The first few show; the rest behind a button.
+  var STRIP_ROWS = 4;
+
+  function stripHTML(c) {
+    var until = windowOf(c).until;
+    var shows = state.shows.filter(function (s) { return s.ms >= state.now.ms && s.date <= until && inCollection(s, c); });
+    if (!shows.length) return "";
+    var open = state.stripOpen[c.id] || shows.length <= STRIP_ROWS + 1;
+    var on = state.collection === c.id;
+    var heading = (c.strip && c.strip.heading) || c.name + " at Vancouver's independent cinemas";
+    var chipIcon = c.icons && ICONS[c.icons.chip];
+    var count = shows.length + (shows.length === 1 ? " screening" : " screenings") + " to " + dayLabel(until).replace(/^\S+ /, "");
+    var rows = (open ? shows : shows.slice(0, STRIP_ROWS)).map(function (s) {
+      var v = state.venues[s.venue_id];
+      var film = filmOf(s);
+      var title = film ? film.title : s.title;
+      var venue = v.short_name || v.name;
+      var url = s.hand_entered ? (/^https?:\/\//i.test(s.source_url || "") ? s.source_url : null) : s.ticket_url || v.url;
+      var when = s.date === state.now.date ? "Today" : s.date === addDays(state.now.date, 1) ? "Tomorrow" : dayLabel(s.date);
+      return '<li class="season-row">' +
+        '<span class="season-when">' + esc(when) + '<time datetime="' + esc(s.start) + '">' + esc(clock(s.minutes)) + "</time></span>" +
+        '<span class="season-what"><button type="button" class="season-title" data-film="' + esc(filmKey(s)) + '" title="' + esc(s.title) + '">' + esc(title) + "</button>" +
+          "<small>" + esc(venue) + "</small></span>" +
+        (url ? '<a class="season-book" href="' + esc(url) + '" target="_blank" rel="noopener" aria-label="' +
+          esc((s.hand_entered ? "Details for " : "Book ") + title + " at " + venue) + '">' + (s.hand_entered ? "Details" : "Book") + " ↗</a>" : "<span></span>") +
+        "</li>";
+    }).join("");
+    return '<section class="season" style="--season:' + esc(c.accent) + '" aria-label="' + esc(heading) + '">' +
+      '<h2 class="season-head"><button type="button"' + (chipIcon ? ' class="has-icon"' : "") + ' data-collection="' + esc(c.id) + '" aria-pressed="' + on + '" title="' +
+        esc(on ? "Showing only the " + c.name + " collection. Tap to show everything." : "Show only the " + c.name + " collection") + '">' +
+        (chipIcon ? iconSVG(c.icons.chip) : "") + "<span>" + esc(heading) + "</span><small>" + esc(count) + "</small></button></h2>" +
+      '<ol class="season-list">' + rows + "</ol>" +
+      (open ? "" : '<button type="button" class="season-more" data-strip-more="' + esc(c.id) + '">All ' + shows.length + " screenings</button>") +
+      "</section>";
+  }
+
+  function renderStrip() {
+    els.season.innerHTML = activeCollections().map(stripHTML).join("");
+  }
+
+  // The active collection with a badge that a listing belongs to, if any.
+  function badgeOf(s) {
+    var cs = activeCollections();
+    for (var i = 0; i < cs.length; i++) {
+      if (cs[i].icons && ICONS[cs[i].icons.badge] && inCollection(s, cs[i])) return cs[i];
+    }
+    return null;
+  }
+
+  // A collection's badge, in its accent; the label is for screen readers.
+  function badgeHTML(c, cls) {
+    return '<span class="season-badge ' + (cls || "") + '" style="color:' + esc(c.accent) + '" title="' + esc(c.name) + '">' +
+      iconSVG(c.icons.badge) + '<span class="visually-hidden"> (' + esc(c.name) + ")</span></span>";
   }
 
   function filterCount() { return Object.keys(state.langs).length + Object.keys(state.formats).length; }
@@ -558,8 +623,11 @@
     });
     var next = nextDate ? pool.filter(function (s) { return s.date === nextDate && byVenue(s); }) : [];
 
-    var counts = {};
-    remaining.forEach(function (s) { counts[s.venue_id] = (counts[s.venue_id] || 0) + 1; });
+    var counts = {}, badges = {};
+    remaining.forEach(function (s) {
+      counts[s.venue_id] = (counts[s.venue_id] || 0) + 1;
+      if (!badges[s.venue_id]) badges[s.venue_id] = badgeOf(s);
+    });
     var nextFirst = {};
     pool.forEach(function (s) {
       if (s.date > day && !nextFirst[s.venue_id]) nextFirst[s.venue_id] = s;
@@ -569,7 +637,7 @@
       today: today, day: day, isToday: isToday, start: start, from: from, range: range, dayAll: dayAll,
       remaining: remaining, listed: listed, nextDate: nextDate, next: next,
       // Carrying on into tomorrow is for a thin evening only, not for a picked day.
-      carryOn: isToday && listed.length < CARRY_ON_BELOW, counts: counts, nextFirst: nextFirst,
+      carryOn: isToday && listed.length < CARRY_ON_BELOW, counts: counts, badges: badges, nextFirst: nextFirst,
     };
   }
 
@@ -751,12 +819,14 @@
     // rest of the card gets the full width.
     var price = '<div class="show-price">' + priceHTML(s) + "</div>";
     var title;
+    var season = badgeOf(s);
+    var badge = season ? "\u00a0" + badgeHTML(season) : ""; // inside the title's button, kept with its last word
     if (s.original_title && s.original_title !== s.title) {
       var lang = s.original_language && s.original_language !== "xx" ? ' lang="' + esc(s.original_language) + '"' : "";
-      title = '<div class="show-head"><h3 class="show-title"' + lang + ">" + open + esc(s.original_title) + "</button></h3>" + price + "</div>" +
+      title = '<div class="show-head"><h3 class="show-title"' + lang + ">" + open + esc(s.original_title) + badge + "</button></h3>" + price + "</div>" +
         '<p class="show-latin">' + esc(s.title) + "</p>";
     } else {
-      title = '<div class="show-head"><h3 class="show-title">' + open + esc(s.title) + "</button></h3>" + price + "</div>";
+      title = '<div class="show-head"><h3 class="show-title">' + open + esc(s.title) + badge + "</button></h3>" + price + "</div>";
     }
     var film = filmOf(s);
     var poster = posterHTML(film, POSTER_WIDTH, "show-poster");
@@ -1266,12 +1336,24 @@
       el.classList.toggle("is-hot", hot);
       el.classList.toggle("is-selected", selected);
       el.classList.toggle("is-merged", merged);
-      el.querySelector(".dot").style.setProperty("--size", dotSize(n) + "px");
+      el.style.setProperty("--size", dotSize(n) + "px");
+      // A collection's badge, for a cinema with one of its screenings still to come that day.
+      var season = ids.map(function (id) { return v.badges[id]; }).filter(Boolean)[0] || null;
+      var badgeEl = el.querySelector(".dot-badge");
+      if (badgeEl) {
+        badgeEl.hidden = !season;
+        if (season && badgeEl.getAttribute("data-collection") !== season.id) {
+          badgeEl.setAttribute("data-collection", season.id);
+          badgeEl.style.color = season.accent;
+          badgeEl.innerHTML = iconSVG(season.icons.badge);
+        }
+      }
       // Keep the label's plate clear of the dot, its glow ring and, for a
       // group, the outline around it.
       m.labelGap = dotSize(n) / 2 + (ids.length > 1 ? 10 : 6);
       var films = v.isToday ? (n ? n + (n === 1 ? " film" : " films") + " still to start" : "done for tonight")
         : n ? n + (n === 1 ? " film" : " films") + " on " + dayLong(v.day) : "no films on " + dayLong(v.day);
+      if (season) films += ", in the " + season.name + " collection";
       if (ids.length === 1) {
         el.setAttribute("aria-label", state.venues[ids[0]].name + ": " + films);
         el.setAttribute("aria-pressed", selected ? "true" : "false");
@@ -1490,7 +1572,7 @@
 
   function venueMarker(latlng, title, extraClass) {
     var marker = L.marker(latlng, {
-      icon: L.divIcon({ className: "venue-marker " + extraClass, html: '<span class="dot"></span>', iconSize: [32, 32], iconAnchor: [16, 16] }),
+      icon: L.divIcon({ className: "venue-marker " + extraClass, html: '<span class="dot"></span><span class="dot-badge" hidden></span>', iconSize: [32, 32], iconAnchor: [16, 16] }),
       keyboard: true,
       title: title,
       riseOnHover: true,
@@ -1501,6 +1583,179 @@
     // keyboard: true makes the dot focusable; Leaflet turns Enter into a click.
     if (marker.getElement()) marker.getElement().setAttribute("role", "button");
     return marker;
+  }
+
+  // --- seasonal snow ----------------------------------------------------------------
+  //
+  // While a collection with "snow": true is active, soft flakes fall over the
+  // map only: a canvas in its own Leaflet pane, above the tiles (200) and
+  // below the dots (markerPane, 600) and their labels (650), so it never
+  // crosses a venue. pointer-events: none, so the map pans and clicks as
+  // before. Anyone who prefers reduced motion gets no snow and no toggle;
+  // everyone else gets a "Snow" toggle, remembered in localStorage. The loop
+  // stops while the tab is hidden, and the canvas runs at 1 CSS px per pixel
+  // (soft flakes don't need more), with fewer flakes on phones.
+
+  var SNOW_KEY = "kinolocator.snow";
+  var snow = { pane: null, canvas: null, ctx: null, sprite: null, flakes: [], raf: null, last: 0, control: null, button: null, w: 0, h: 0 };
+  var reducedMotion = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+
+  function snowCollection() {
+    return state.now ? activeCollections().filter(function (c) { return c.snow; })[0] || null : null;
+  }
+
+  function snowWanted() {
+    try { return window.localStorage.getItem(SNOW_KEY) !== "off"; } catch (e) { return true; }
+  }
+
+  function setSnowWanted(on) {
+    try { window.localStorage.setItem(SNOW_KEY, on ? "on" : "off"); } catch (e) { /* storage blocked: the choice lasts this visit */ }
+  }
+
+  // Starts, stops, adds or removes the snow and its toggle to match the
+  // season, the viewer's choice, their motion setting and the tab's visibility.
+  function updateSnow() {
+    if (!map) return;
+    var allowed = !!snowCollection() && !(reducedMotion && reducedMotion.matches);
+    if (allowed && !snow.control) addSnowControl();
+    if (!allowed && snow.control) { snow.control.remove(); snow.control = null; snow.button = null; }
+    var wanted = allowed && snowWanted();
+    if (snow.button) {
+      snow.button.setAttribute("aria-pressed", wanted ? "true" : "false");
+      snow.button.title = wanted ? "Turn the snow off" : "Turn the snow on";
+    }
+    if (wanted && !document.hidden) startSnow();
+    else stopSnow(!wanted);
+  }
+
+  function addSnowControl() {
+    var SnowControl = L.Control.extend({
+      options: { position: "topright" },
+      onAdd: function () {
+        var box = L.DomUtil.create("div", "leaflet-bar snow-toggle");
+        var b = L.DomUtil.create("button", "", box);
+        b.type = "button";
+        b.innerHTML = iconSVG("snowflake", "snow-icon") + "<span>Snow</span>";
+        L.DomEvent.disableClickPropagation(box);
+        L.DomEvent.on(b, "click", function () {
+          setSnowWanted(b.getAttribute("aria-pressed") !== "true");
+          updateSnow();
+        });
+        snow.button = b;
+        return box;
+      },
+    });
+    snow.control = new SnowControl().addTo(map);
+  }
+
+  function startSnow() {
+    if (!snow.canvas) {
+      snow.pane = map.createPane("snow");
+      snow.pane.style.zIndex = 250;
+      snow.pane.style.pointerEvents = "none";
+      snow.canvas = L.DomUtil.create("canvas", "snow", snow.pane);
+      snow.canvas.setAttribute("aria-hidden", "true");
+      snow.ctx = snow.canvas.getContext("2d");
+      snow.sprite = snowSprite();
+      // The pane moves with the map; the canvas is put back over the frame on
+      // every step of a pan, so the snow stays put while the streets slide.
+      map.on("move", placeSnow);
+      map.on("resize", sizeSnow);
+      sizeSnow();
+    }
+    snow.canvas.style.display = "";
+    placeSnow();
+    if (snow.raf == null) {
+      snow.last = 0;
+      snow.raf = window.requestAnimationFrame(snowFrame);
+    }
+  }
+
+  function stopSnow(hide) {
+    if (snow.raf != null) window.cancelAnimationFrame(snow.raf);
+    snow.raf = null;
+    if (hide && snow.canvas) {
+      snow.ctx.clearRect(0, 0, snow.w, snow.h);
+      snow.canvas.style.display = "none";
+    }
+  }
+
+  function placeSnow() {
+    if (snow.canvas) L.DomUtil.setPosition(snow.canvas, map.containerPointToLayerPoint([0, 0]));
+  }
+
+  // One soft round flake, drawn once and stamped at each flake's size.
+  function snowSprite() {
+    var c = document.createElement("canvas");
+    c.width = c.height = 32;
+    var g = c.getContext("2d");
+    var grad = g.createRadialGradient(16, 16, 0, 16, 16, 16);
+    grad.addColorStop(0, "rgba(244, 247, 250, 1)");
+    grad.addColorStop(0.45, "rgba(244, 247, 250, 0.75)");
+    grad.addColorStop(1, "rgba(244, 247, 250, 0)");
+    g.fillStyle = grad;
+    g.fillRect(0, 0, 32, 32);
+    return c;
+  }
+
+  function newFlake(anywhere) {
+    var r = 0.8 + Math.pow(Math.random(), 2) * 2.2; // mostly small, a few larger
+    return {
+      x: Math.random() * snow.w,
+      y: anywhere ? Math.random() * snow.h : -r * 2,
+      r: r,
+      vy: 9 + r * 7 + Math.random() * 5, // px a second: larger flakes fall a little faster
+      sway: 4 + Math.random() * 8,
+      phase: Math.random() * Math.PI * 2,
+      freq: 0.4 + Math.random() * 0.6,
+      a: 0.3 + Math.random() * 0.45,
+    };
+  }
+
+  function sizeSnow() {
+    var size = map.getSize();
+    snow.w = snow.canvas.width = size.x;
+    snow.h = snow.canvas.height = size.y;
+    snow.canvas.style.width = size.x + "px";
+    snow.canvas.style.height = size.y + "px";
+    var phone = isPhone();
+    var n = Math.min(phone ? 45 : 120, Math.round((size.x * size.y) / (phone ? 9000 : 8000)));
+    while (snow.flakes.length > n) snow.flakes.pop();
+    while (snow.flakes.length < n) snow.flakes.push(newFlake(true));
+    snow.flakes.forEach(function (f) { if (f.x > snow.w) f.x = Math.random() * snow.w; if (f.y > snow.h) f.y = Math.random() * snow.h; });
+  }
+
+  function snowFrame(now) {
+    var dt = snow.last ? Math.min(0.05, (now - snow.last) / 1000) : 0;
+    snow.last = now;
+    var ctx = snow.ctx, w = snow.w, h = snow.h;
+    ctx.clearRect(0, 0, w, h);
+    for (var i = 0; i < snow.flakes.length; i++) {
+      var f = snow.flakes[i];
+      f.phase += f.freq * dt;
+      f.y += f.vy * dt;
+      f.x += (3 + Math.sin(f.phase) * f.sway) * dt; // a light breeze, with a sway
+      if (f.y > h + 4) { snow.flakes[i] = f = newFlake(false); }
+      if (f.x > w + 4) f.x -= w + 8;
+      else if (f.x < -4) f.x += w + 8;
+      var d = f.r * 4;
+      ctx.globalAlpha = f.a;
+      ctx.drawImage(snow.sprite, f.x - d / 2, f.y - d / 2, d, d);
+    }
+    ctx.globalAlpha = 1;
+    snow.raf = window.requestAnimationFrame(snowFrame);
+  }
+
+  // --- icons -----------------------------------------------------------------------
+  // Line icons on a 16-unit grid, stroked at 1.6 like the shelf's chevrons.
+
+  var ICONS = {
+    star: '<path d="M8 2l1.62 4.38 4.66.18-3.66 2.89 1.26 4.49L8 11.35l-3.88 2.59 1.26-4.49-3.66-2.89 4.66-.18z"/>',
+    snowflake: '<path d="M8 1.5v13M2.37 4.75l11.26 6.5M2.37 11.25l11.26-6.5M6.4 2.3 8 3.9l1.6-1.6M6.4 13.7 8 12.1l1.6 1.6M2.1 6.9l2.18-.58-.58-2.18M13.9 9.1l-2.18.58.58 2.18M2.1 9.1l2.18.58-.58 2.18M13.9 6.9l-2.18-.58.58-2.18"/>',
+  };
+
+  function iconSVG(name, cls) {
+    return '<svg class="icon ' + (cls || "") + '" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + ICONS[name] + "</svg>";
   }
 
   // A venue whose times we don't carry: a hollow dot, its name on hover, and
@@ -1551,6 +1806,8 @@
 
   function render() {
     var v = view();
+    updateSnow(); // the season can end while the page is open
+    renderStrip();
     renderHead(v);
     renderDays(v);
     renderListings(v);
@@ -1792,17 +2049,31 @@
       renderFilters();
       render();
     });
-    els.collections.addEventListener("click", function (e) {
+    // The chip and the strip's heading both toggle the collection.
+    var toggleCollection = function (e) {
       var b = e.target.closest("[data-collection]");
-      if (!b) return;
+      if (!b) return false;
       var id = b.getAttribute("data-collection");
       state.collection = state.collection === id ? null : id;
       state.scrub = null;
       syncURL();
-      applyAccent();
       renderCollections();
       render();
-      els.shelfBody.scrollTop = 0;
+      return true;
+    };
+    els.collections.addEventListener("click", function (e) {
+      if (toggleCollection(e)) els.shelfBody.scrollTop = 0;
+    });
+    els.season.addEventListener("click", function (e) {
+      if (toggleCollection(e)) return;
+      var more = e.target.closest("[data-strip-more]");
+      if (more) {
+        state.stripOpen[more.getAttribute("data-strip-more")] = true;
+        renderStrip();
+        return;
+      }
+      var title = e.target.closest(".season-title");
+      if (title) openDetail(title.getAttribute("data-film"), title);
     });
     els.filterClear.addEventListener("click", function () {
       state.langs = {};
@@ -1823,6 +2094,12 @@
     els.shelfToggle.addEventListener("click", function () {
       setCollapsed(!els.stage.classList.contains("is-collapsed"));
     });
+
+    document.addEventListener("visibilitychange", updateSnow);
+    if (reducedMotion) {
+      if (reducedMotion.addEventListener) reducedMotion.addEventListener("change", updateSnow);
+      else if (reducedMotion.addListener) reducedMotion.addListener(updateSnow);
+    }
 
     var resizeTimer = null;
     window.addEventListener("resize", function () {
@@ -1857,7 +2134,7 @@
   function init() {
     ["stage", "map", "mapNote", "scrubber", "scrub", "scrubPast", "scrubTicks", "scrubLabel", "scrubScale", "shelf", "shelfBody",
       "shelfTitle", "shelfMeta", "shelfToggle", "sheetHandle", "venueFilter", "notices", "listings", "venueStatus",
-      "membershipMenu", "membershipList", "membershipCount", "filterMenu", "filterList", "filterCount", "filterClear", "collections", "filmSearch", "searchResults", "sortNote", "days", "legendLit", "legendDone", "detail", "detailBody"].forEach(function (k) {
+      "membershipMenu", "membershipList", "membershipCount", "filterMenu", "filterList", "filterCount", "filterClear", "collections", "season", "filmSearch", "searchResults", "sortNote", "days", "legendLit", "legendDone", "detail", "detailBody"].forEach(function (k) {
       els[k] = $(k.replace(/[A-Z]/g, function (c) { return "-" + c.toLowerCase(); }));
     });
     els.rail = $("shelf-rail");
@@ -1888,7 +2165,6 @@
       state.day = validDay(params.get("date"));
       readFilters(params);
       state.collection = collectionById(params.get("collection")) ? params.get("collection") : null;
-      applyAccent();
       renderCollections();
       renderMemberships();
       renderFilters();

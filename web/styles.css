@@ -9,7 +9,8 @@
   --text: #E8EDF2;
   --text-2: #9EACBA;
   --text-3: #7D8B98;
-  /* Amber: times, lit venues and format tags only. Ice: language tags only. */
+  /* Amber: times, lit venues and format tags only, in every season (a
+     collection's accent is for its own chip, strip and badges). Ice: language tags only. */
   --amber: #E8A33D;
   --ice: #7FB8D9;
   --done: #46535F;
@@ -252,6 +253,29 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
 .legend-dot.is-lit { width: 10px; height: 10px; background: var(--amber); box-shadow: 0 0 8px 2px color-mix(in srgb, var(--amber) 40%, transparent); }
 .legend-dot.is-hollow { width: 11px; height: 11px; background: rgba(111, 147, 173, 0.14); border: 2px solid var(--linkout); }
 
+/* Seasonal snow (collections.json "snow"): a canvas in its own map pane, over
+   the tiles and under the dots and labels; it never takes a pointer. */
+.leaflet-pane > canvas.snow { pointer-events: none; }
+
+/* Its toggle, under the zoom buttons (alone on phones, which have none). */
+.snow-toggle button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 10px 0 8px;
+  border: 0;
+  border-radius: 3px;
+  background: var(--panel);
+  color: var(--text-3);
+  font: 500 12.5px var(--font-body);
+  cursor: pointer;
+}
+.snow-toggle button:hover, .snow-toggle button:focus-visible { background: var(--raised); color: var(--text); }
+.snow-toggle button[aria-pressed="true"] { color: var(--text); }
+.snow-toggle .icon { width: 13px; height: 13px; }
+.snow-toggle button[aria-pressed="true"] .icon { color: #F4F7FA; }
+
 /* --- map markers and labels ----------------------------------------------- */
 
 .leaflet-container { background: var(--bg); font-family: var(--font-body); }
@@ -285,6 +309,23 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
   background: var(--text-3);
   box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--text-3);
 }
+
+/* The badge sits on the dot's upper right edge, on a dark plate so it reads
+   against the amber glow; it never takes a pointer. */
+.venue-marker .dot-badge {
+  position: absolute;
+  left: calc(50% + var(--size, 8px) * 0.4);
+  top: calc(50% - var(--size, 8px) * 0.4);
+  width: 15px;
+  height: 15px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: var(--bg);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+}
+.venue-marker .dot-badge[hidden] { display: none; }
+.venue-marker .dot-badge .icon { position: absolute; left: 2px; top: 2px; width: 11px; height: 11px; stroke-width: 1.8; fill: currentColor; }
 
 /* Dots merged because they'd overlap at this zoom: hidden while the group's
    dot stands in for them. The group's dot gets a thin ring. */
@@ -607,7 +648,8 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
 .filter-chip::after { content: "×"; margin-left: 8px; color: var(--text-3); }
 
 /* Seasonal collections (web/collections.json): a chip in the collection's own
-   accent. Ticked, it filters the listings and its accent replaces amber. */
+   accent. Ticked, it filters the listings; the accent stays on the chip and
+   the strip, and times and lit dots stay amber. */
 .collection-chip {
   display: inline-flex;
   align-items: center;
@@ -622,8 +664,92 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
   cursor: pointer;
 }
 .collection-chip::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--chip-accent); }
+.collection-chip.has-icon::before { display: none; }
+.collection-chip .icon { width: 13px; height: 13px; color: var(--chip-accent); }
+.collection-chip.has-icon { gap: 6px; padding-left: 9px; }
+
+/* A collection's badge (collections.json icons.badge), in its accent: beside
+   its films on the shelf, and on map dots (below) with one of its screenings
+   still to come on the picked day. */
+.season-badge { display: inline-flex; vertical-align: -1px; }
+.season-badge .icon { width: 13px; height: 13px; fill: color-mix(in srgb, currentColor 22%, transparent); }
 .collection-chip[aria-pressed="true"] { background: color-mix(in srgb, var(--chip-accent) 22%, transparent); }
 .collection-chip[aria-pressed="true"]::after { content: "×"; margin-left: 1px; color: var(--text-2); }
+
+/* The season's strip (web/collections.json "strip"): an active collection's
+   screenings to strip.until, at the top of the listings. Its rule, dot and
+   pressed heading take the collection's accent (--season); times stay amber. */
+.season-strips:empty { display: none; }
+.season { padding: 12px 22px 10px; border-bottom: 1px solid var(--border); border-left: 3px solid var(--season); }
+.season-head { margin: 0 0 4px; }
+.season-head button {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  column-gap: 9px;
+  width: 100%;
+  margin: 0 -8px;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+.season-head button::before { content: ""; align-self: start; margin-top: 7px; width: 7px; height: 7px; border-radius: 50%; background: var(--season); }
+.season-head button.has-icon::before { display: none; }
+.season-head .icon { align-self: start; width: 13px; height: 13px; margin-top: 4px; color: var(--season); }
+.season-head small { grid-column: 2; color: var(--text-3); font-family: var(--font-body); font-size: 12px; font-weight: 400; }
+.season-head button:hover, .season-head button:focus-visible { background: var(--raised); outline: none; }
+.season-head button[aria-pressed="true"] { background: color-mix(in srgb, var(--season) 18%, transparent); }
+.season-list { list-style: none; margin: 0; padding: 0; }
+.season-row {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr) auto;
+  align-items: baseline;
+  column-gap: 12px;
+  padding: 5px 0;
+}
+.season-row + .season-row { border-top: 1px solid var(--border); }
+.season-when { color: var(--text-2); font-size: 12px; white-space: nowrap; }
+.season-when time { display: block; color: var(--amber); font-family: var(--font-display); font-size: 13.5px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.season-what { min-width: 0; }
+.season-title {
+  display: block;
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.season-title:hover { text-decoration: underline; text-underline-offset: 3px; }
+.season-what small { display: block; color: var(--text-3); font-size: 12px; }
+.season-book { color: var(--text-2); font-size: 12.5px; font-weight: 500; text-decoration: none; white-space: nowrap; }
+.season-book:hover { color: var(--text); }
+.season-more {
+  margin-top: 4px;
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: var(--text-2);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.season-more:hover { color: var(--text); }
 
 .notices:empty { display: none; }
 
@@ -970,6 +1096,8 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
 
   .shelf-head { padding: 4px 16px 12px; touch-action: none; }
   .shelf-head h1 { font-size: 19px; }
+  .season { padding: 10px 16px 8px; }
+  .season-row { grid-template-columns: 84px minmax(0, 1fr) auto; column-gap: 10px; }
   .show { grid-template-columns: 52px minmax(0, 1fr); padding: 14px 16px; }
   .show.has-poster { grid-template-columns: 48px 44px minmax(0, 1fr); gap: 4px 10px; }
   .show-poster { width: 44px; height: 66px; }
