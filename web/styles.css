@@ -300,6 +300,19 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
   .decor-lights .bulb { animation: none; }
 }
 
+/* Santa and the snowman, in the shelf header between the day's title and the
+   collapse button. Hidden while the title or its line would reach them. */
+.decor-sleigh {
+  position: absolute;
+  top: 0;
+  right: 60px;
+  width: 104px;
+  height: 54px;
+  pointer-events: none;
+}
+.decor-sleigh svg { display: block; }
+.decor-sleigh.is-cramped { visibility: hidden; }
+
 /* --- map markers and labels ----------------------------------------------- */
 
 .leaflet-container { background: var(--bg); font-family: var(--font-body); }
@@ -589,7 +602,7 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
 
 .sheet-handle { display: none; }
 
-.shelf-head { padding: 22px 64px 14px 22px; border-bottom: 1px solid var(--border); }
+.shelf-head { position: relative; padding: 22px 64px 14px 22px; border-bottom: 1px solid var(--border); }
 
 .shelf-head h1 { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 22px; }
 
@@ -1120,6 +1133,7 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
 
   .shelf-head { padding: 4px 16px 12px; touch-action: none; }
   .shelf-head h1 { font-size: 19px; }
+  .decor-sleigh { top: -2px; right: 16px; }
   .season { padding: 10px 16px 8px; }
   .season-row { grid-template-columns: 84px minmax(0, 1fr) auto; column-gap: 10px; }
   .show { grid-template-columns: 52px minmax(0, 1fr); padding: 14px 16px; }

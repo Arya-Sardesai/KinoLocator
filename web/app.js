@@ -1098,6 +1098,7 @@
 
     var count = Object.keys(state.selected).length;
     els.membershipCount.textContent = count ? String(count) : "";
+    fitSleigh();
   }
 
   // The day row: Today, Tomorrow, Thu 22 ... Each says how many films it has,
@@ -1760,6 +1761,29 @@
 
   var DECOR = { cream: "#efe6d2", pine: "#7fc79b", berry: "#e05a55", amber: "#e8a33d" };
   var lights = { el: null, key: "" };
+  // Santa in a red sleigh with a green gift sack, reins reaching towards a
+  // snowman in a top hat, red scarf and orange nose: 104 x 54 px, drawn 1:1.
+  var SLEIGH_SVG = '<svg viewBox="0 0 104 54" width="104" height="54" focusable="false" fill="none" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">' +
+    // the gift sack, behind the seat
+    '<g stroke="' + DECOR.pine + '"><path d="M9 33C6.5 26 9.5 20 14.5 17.5 19.5 20 22.5 26 20 33M12.6 17.8l1.9 1.4 1.9-1.4"/><path d="M11 26.5q3.5 1.6 7 0" stroke-opacity=".6"/></g>' +
+    // Santa: coat and arm, hat and bobble, face and beard
+    '<path d="M27 33C27 26 30 22.5 35 22.5S43 26 43 33M40.5 26.5l7 2.5M30.6 12.6C31.5 7 36 4.5 40 5.5c2.5.8 3.6 3.1 3.4 5.5" stroke="' + DECOR.berry + '"/>' +
+    '<g stroke="' + DECOR.cream + '"><circle cx="35" cy="15.5" r="4"/><path d="M31.3 16.8c.7 4.7 6.7 4.7 7.4 0M30.4 12.6h9.2"/></g>' +
+    '<circle cx="43.4" cy="12.6" r="1.4" fill="' + DECOR.cream + '"/>' +
+    // the reins, from Santa's hand towards the snowman
+    '<path d="M47.5 29c12.5 4 24.5-1 41 5.5" stroke="' + DECOR.cream + '" stroke-opacity=".85"/>' +
+    // the sleigh, its amber trim, and its runner curling up at the front
+    '<path d="M5.5 31c-.5 0-.9.6-.7 1.3l2.6 9.2c.9 3.1 3.2 4.5 6.4 4.5H51c5.5 0 8.5-3.5 9-8.5.3-3-1.8-4.5-3.6-3.3-1.4 1-.8 3.2.9 3M5.5 31c2.5 1.5 4.5 2 6.5 2h36c4 0 7 1 8.4 1.2" stroke="' + DECOR.berry + '"/>' +
+    '<path d="M10.5 38.5c9.5 3 22.5 3 39.5-1.5" stroke="' + DECOR.amber + '"/>' +
+    '<path d="M15 46v4M45 46v4M6 50.5h50c5 0 8-2.5 8-5.9 0-2.1-2.4-2.4-2.8-.6" stroke="' + DECOR.cream + '"/>' +
+    // the snowman: body, head, hat, stick arms; eyes and buttons; scarf; nose
+    '<g stroke="' + DECOR.cream + '"><circle cx="92" cy="45.5" r="7"/><circle cx="92" cy="33.5" r="5"/><path d="M86 28.4h12M88.5 28.4v-6.9h7v6.9M85.4 42 80 37.6m1.6 1.3-.8-2.3M98.6 42l4.4-3.6"/></g>' +
+    '<g fill="' + DECOR.cream + '"><circle cx="90.2" cy="32.6" r=".75"/><circle cx="93.8" cy="32.6" r=".75"/><circle cx="92" cy="43.2" r=".7"/><circle cx="92" cy="47" r=".7"/></g>' +
+    '<path d="M87.4 38.4c2.6 1.4 6.6 1.4 9.2 0M95 39.3l1.4 4.7" stroke="' + DECOR.berry + '"/>' +
+    '<path d="M92 34.4l3.6.9" stroke="' + DECOR.amber + '" stroke-width="1.3"/>' +
+    "</svg>";
+  var sleigh = null;
+
 
   function decorCollection() {
     return state.now ? activeCollections().filter(function (c) { return c.decorations; })[0] || null : null;
@@ -1775,6 +1799,41 @@
     if (name) document.documentElement.setAttribute("data-decor", name);
     else document.documentElement.removeAttribute("data-decor");
     updateLights(name === "holidays");
+    updateSleigh(name === "holidays");
+  }
+
+  // Santa and the snowman sit in the shelf header, right of the day's title,
+  // left of the collapse button. Hidden (but still laid out, so they can be
+  // measured) whenever the title or the line under it would run into them:
+  // checked after every header render and on resize.
+  function updateSleigh(on) {
+    if (!on) {
+      if (sleigh) { sleigh.remove(); sleigh = null; }
+      return;
+    }
+    if (!sleigh) {
+      sleigh = document.createElement("div");
+      sleigh.className = "decor-sleigh";
+      sleigh.setAttribute("aria-hidden", "true");
+      sleigh.innerHTML = SLEIGH_SVG;
+      els.shelfHead.appendChild(sleigh);
+    }
+    fitSleigh();
+  }
+
+  function fitSleigh() {
+    if (!sleigh) return;
+    var box = sleigh.getBoundingClientRect();
+    if (!box.width) return; // the shelf is collapsed
+    var clash = [els.shelfTitle, els.shelfMeta].some(function (el) {
+      var range = document.createRange();
+      range.selectNodeContents(el);
+      return Array.prototype.some.call(range.getClientRects(), function (r) {
+        // The line box less a little leading above and below the letters.
+        return r.width && r.right + 12 > box.left && r.left < box.right && r.bottom - 3 > box.top && r.top + 3 < box.bottom;
+      });
+    });
+    sleigh.classList.toggle("is-cramped", clash);
   }
 
   // String lights: a cream wire in three shallow swoops across the top of the
@@ -1944,7 +2003,7 @@
     els.stage.classList.toggle("is-collapsed", collapsed);
     els.shelfToggle.setAttribute("aria-expanded", collapsed ? "false" : "true");
     els.shelfToggle.setAttribute("aria-label", collapsed ? "Show listings" : "Hide listings");
-    setTimeout(function () { if (map) map.invalidateSize(); }, 260);
+    setTimeout(function () { if (map) map.invalidateSize(); fitSleigh(); }, 260);
   }
 
   // Phone bottom sheet ---------------------------------------------------------------
@@ -2198,6 +2257,7 @@
       resizeTimer = setTimeout(function () {
         if (isPhone()) setSheet(sheetHeight() || snaps()[1]);
         if (map) map.invalidateSize();
+        fitSleigh();
       }, 150);
     });
 
