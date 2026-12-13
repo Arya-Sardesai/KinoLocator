@@ -276,6 +276,30 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
 .snow-toggle .icon { width: 13px; height: 13px; }
 .snow-toggle button[aria-pressed="true"] .icon { color: #F4F7FA; }
 
+/* Seasonal decorations (collections.json "decorations"), drawn by app.js
+   only while their collection is active. String lights along the top of the
+   map: over the tiles, snow and dots, under the controls; never a pointer.
+   A slow twinkle, staggered bulb by bulb; none for reduced motion. */
+.decor-lights {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  z-index: 450;
+  pointer-events: none;
+}
+.decor-lights svg { display: block; overflow: visible; }
+.decor-lights .bulb { animation: decor-twinkle 5.2s ease-in-out infinite; animation-delay: calc(var(--i) * -1.7s); }
+.decor-lights .bulb:nth-child(3n) { animation-duration: 6.4s; }
+.decor-lights .bulb:nth-child(4n+1) { animation-duration: 4.6s; }
+@keyframes decor-twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .decor-lights .bulb { animation: none; }
+}
+
 /* --- map markers and labels ----------------------------------------------- */
 
 .leaflet-container { background: var(--bg); font-family: var(--font-body); }

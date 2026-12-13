@@ -37,6 +37,8 @@ def test_repo_collections_file_is_valid():
     ({"snow": "yes"}, "true or false"),
     ({"icons": {"chip": "tree"}}, "expected one of"),
     ({"icons": {"dot": "star"}}, "icons: unknown field"),
+    ({"decorations": "easter"}, "decorations: expected one of"),
+    ({"decorations": True}, "decorations: expected one of"),
 ])
 def test_rejects_bad_entries(change, message):
     with pytest.raises(CollectionsError, match=message):

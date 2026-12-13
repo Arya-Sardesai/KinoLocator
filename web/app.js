@@ -1568,6 +1568,7 @@
     });
     fitMap(bounds);
     map.on("zoomend", function () { renderMap(view()); });
+    map.on("resize", drawLights);
   }
 
   function venueMarker(latlng, title, extraClass) {
@@ -1746,6 +1747,95 @@
     snow.raf = window.requestAnimationFrame(snowFrame);
   }
 
+  // --- seasonal decorations ---------------------------------------------------------
+  //
+  // collections.json "decorations" names a set of line-art pieces drawn while
+  // that collection is active and never otherwise, so they come down by
+  // themselves when its dates end (render() runs every minute). "holidays":
+  // string lights along the top of the map, Santa and a snowman in the shelf
+  // header, pine trees for the timeline's marks, a garland and holly on the
+  // strip. All inline SVG in four colours, stroked at about 1.2 px; the
+  // document carries data-decor="<name>" for the CSS. Decorative only:
+  // aria-hidden, and never in the way of a pointer.
+
+  var DECOR = { cream: "#efe6d2", pine: "#7fc79b", berry: "#e05a55", amber: "#e8a33d" };
+  var lights = { el: null, key: "" };
+
+  function decorCollection() {
+    return state.now ? activeCollections().filter(function (c) { return c.decorations; })[0] || null : null;
+  }
+
+  function decorName() {
+    var c = decorCollection();
+    return c ? c.decorations : null;
+  }
+
+  function updateDecor() {
+    var name = decorName();
+    if (name) document.documentElement.setAttribute("data-decor", name);
+    else document.documentElement.removeAttribute("data-decor");
+    updateLights(name === "holidays");
+  }
+
+  // String lights: a cream wire in three shallow swoops across the top of the
+  // map, from its left edge to just short of the controls in its top right
+  // corner, with a small bulb in red, green or amber every so often, each in
+  // a soft glow. In the map's container, over the tiles, snow and dots
+  // (z-index 450) and under the controls (1000); redrawn when the map resizes.
+  function updateLights(on) {
+    if (!map) return;
+    if (!on) {
+      if (lights.el) { lights.el.remove(); lights.el = null; lights.key = ""; }
+      return;
+    }
+    if (!lights.el) {
+      lights.el = L.DomUtil.create("div", "decor-lights", map.getContainer());
+      lights.el.setAttribute("aria-hidden", "true");
+    }
+    drawLights();
+  }
+
+  function drawLights() {
+    if (!lights.el) return;
+    var box = map.getContainer().getBoundingClientRect();
+    var w = Math.round(box.width);
+    // Stop short of any control in the top right corner that the wire would reach.
+    var end = w - 12;
+    Array.prototype.forEach.call(map.getContainer().querySelectorAll(".leaflet-top.leaflet-right .leaflet-control"), function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.width && r.top - box.top < 36) end = Math.min(end, Math.round(r.left - box.left) - 10);
+    });
+    var key = w + ":" + end;
+    if (key === lights.key) return;
+    lights.key = key;
+    var top = 3, sag = 19, swoops = 3, per = 4;
+    var span = end / swoops;
+    var colours = [DECOR.berry, DECOR.pine, DECOR.amber];
+    var wire = "M0 " + top, bulbs = "", n = 0;
+    for (var i = 0; i < swoops; i++) {
+      var x0 = i * span, x1 = x0 + span, cx = x0 + span / 2, cy = top + sag * 2; // a quadratic's middle sits halfway to its control point
+      wire += " Q" + cx.toFixed(1) + " " + cy + " " + x1.toFixed(1) + " " + top;
+      for (var j = 0; j < per; j++) {
+        var t = (j + 0.5) / per * 0.84 + 0.08;
+        var x = (1 - t) * (1 - t) * x0 + 2 * (1 - t) * t * cx + t * t * x1;
+        var y = (1 - t) * (1 - t) * top + 2 * (1 - t) * t * cy + t * t * top;
+        // Hang square to the wire: the tangent's angle, from the derivative.
+        var angle = Math.atan2(2 * (1 - t) * (cy - top) + 2 * t * (top - cy), 2 * (1 - t) * (cx - x0) + 2 * t * (x1 - cx)) * 180 / Math.PI;
+        var c = colours[n % 3];
+        bulbs += '<g class="bulb" style="--i:' + n + '" transform="translate(' + x.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + angle.toFixed(1) + ')">' +
+          '<circle class="bulb-glow" cy="5.6" r="9" fill="url(#decor-glow-' + n % 3 + ')"/>' +
+          '<path d="M0 0v2.4" stroke="' + DECOR.cream + '" stroke-width="2.2"/>' +
+          '<ellipse cy="5.6" rx="2.1" ry="3.1" fill="' + c + '"/></g>';
+        n++;
+      }
+    }
+    var glows = colours.map(function (c, k) {
+      return '<radialGradient id="decor-glow-' + k + '"><stop offset="0" stop-color="' + c + '" stop-opacity=".7"/><stop offset="1" stop-color="' + c + '" stop-opacity="0"/></radialGradient>';
+    }).join("");
+    lights.el.innerHTML = '<svg width="' + w + '" height="' + (top + sag + 16) + '" focusable="false"><defs>' + glows + "</defs>" +
+      '<path d="' + wire + '" fill="none" stroke="' + DECOR.cream + '" stroke-width="1.2" stroke-opacity=".8" stroke-linecap="round"/>' + bulbs + "</svg>";
+  }
+
   // --- icons -----------------------------------------------------------------------
   // Line icons on a 16-unit grid, stroked at 1.6 like the shelf's chevrons.
 
@@ -1807,6 +1897,7 @@
   function render() {
     var v = view();
     updateSnow(); // the season can end while the page is open
+    updateDecor();
     renderStrip();
     renderHead(v);
     renderDays(v);
