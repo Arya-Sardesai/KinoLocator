@@ -326,13 +326,8 @@
     return false;
   }
 
-  // A ticked collection's accent replaces amber, for that collection only.
-  function applyAccent() {
-    var c = state.collection && collectionById(state.collection);
-    if (c) document.documentElement.style.setProperty("--amber", c.accent);
-    else document.documentElement.style.removeProperty("--amber");
-  }
-
+  // A collection's accent colours only its own chip and strip (--chip-accent,
+  // --season); times, lit dots and the rest of the page stay amber.
   function renderCollections() {
     els.collections.innerHTML = activeCollections().map(function (c) {
       var on = state.collection === c.id;
@@ -1850,7 +1845,6 @@
       state.collection = state.collection === id ? null : id;
       state.scrub = null;
       syncURL();
-      applyAccent();
       renderCollections();
       render();
       return true;
@@ -1953,7 +1947,6 @@
       state.day = validDay(params.get("date"));
       readFilters(params);
       state.collection = collectionById(params.get("collection")) ? params.get("collection") : null;
-      applyAccent();
       renderCollections();
       renderMemberships();
       renderFilters();

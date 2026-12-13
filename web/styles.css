@@ -9,7 +9,8 @@
   --text: #E8EDF2;
   --text-2: #9EACBA;
   --text-3: #7D8B98;
-  /* Amber: times, lit venues and format tags only. Ice: language tags only. */
+  /* Amber: times, lit venues and format tags only, in every season (a
+     collection's accent is for its own chip and strip). Ice: language tags only. */
   --amber: #E8A33D;
   --ice: #7FB8D9;
   --done: #46535F;
@@ -607,7 +608,8 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
 .filter-chip::after { content: "×"; margin-left: 8px; color: var(--text-3); }
 
 /* Seasonal collections (web/collections.json): a chip in the collection's own
-   accent. Ticked, it filters the listings and its accent replaces amber. */
+   accent. Ticked, it filters the listings; the accent stays on the chip and
+   the strip, and times and lit dots stay amber. */
 .collection-chip {
   display: inline-flex;
   align-items: center;

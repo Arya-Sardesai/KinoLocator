@@ -21,8 +21,9 @@
 start and end are inclusive Vancouver dates, either "MM-DD" (every year) or
 "YYYY-MM-DD" (that year only); start must not come after end. While today
 falls in that range the page shows the collection as a chip on the shelf;
-ticking it filters the shelf and the map to its listings and swaps the page's
-accent colour (accent, a #RRGGBB hex) for the collection's.
+ticking it filters the shelf and the map to its listings. Its accent (a
+#RRGGBB hex) colours only its own chip and strip; times and lit map dots stay
+amber.
 
 While a collection is active the shelf also opens with its strip: its
 screenings from now to strip.until (inclusive, same date form as start and
