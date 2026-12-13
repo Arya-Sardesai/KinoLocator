@@ -371,7 +371,7 @@
     return '<section class="season" style="--season:' + esc(c.accent) + '" aria-label="' + esc(heading) + '">' +
       '<h2 class="season-head"><button type="button" data-collection="' + esc(c.id) + '" aria-pressed="' + on + '" title="' +
         esc(on ? "Showing only the " + c.name + " collection. Tap to show everything." : "Show only the " + c.name + " collection") + '">' +
-        esc(heading) + "<small>" + esc(count) + "</small></button></h2>" +
+        "<span>" + esc(heading) + "</span><small>" + esc(count) + "</small></button></h2>" +
       '<ol class="season-list">' + rows + "</ol>" +
       (open ? "" : '<button type="button" class="season-more" data-strip-more="' + esc(c.id) + '">All ' + shows.length + " screenings</button>") +
       "</section>";

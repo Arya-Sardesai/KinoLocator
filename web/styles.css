@@ -634,10 +634,10 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
 .season { padding: 12px 22px 10px; border-bottom: 1px solid var(--border); border-left: 3px solid var(--season); }
 .season-head { margin: 0 0 4px; }
 .season-head button {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
   align-items: baseline;
-  column-gap: 10px;
+  column-gap: 9px;
   width: 100%;
   margin: 0 -8px;
   padding: 4px 8px;
@@ -651,8 +651,8 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
   text-align: left;
   cursor: pointer;
 }
-.season-head button::before { content: ""; align-self: center; width: 7px; height: 7px; border-radius: 50%; background: var(--season); }
-.season-head small { color: var(--text-3); font-family: var(--font-body); font-size: 12px; font-weight: 400; }
+.season-head button::before { content: ""; align-self: start; margin-top: 7px; width: 7px; height: 7px; border-radius: 50%; background: var(--season); }
+.season-head small { grid-column: 2; color: var(--text-3); font-family: var(--font-body); font-size: 12px; font-weight: 400; }
 .season-head button:hover, .season-head button:focus-visible { background: var(--raised); outline: none; }
 .season-head button[aria-pressed="true"] { background: color-mix(in srgb, var(--season) 18%, transparent); }
 .season-list { list-style: none; margin: 0; padding: 0; }
