@@ -31,7 +31,10 @@ end, between them; default end), headed by strip.heading (default "<name> at
 Vancouver's independent cinemas"). Tapping the heading ticks the collection.
 strip is optional.
 
-A listing belongs to a collection when any rule matches:
+A listing belongs to a collection when it is dated (Vancouver) within this
+year's start..end and any rule matches. The date comes first, so a title
+word alone doesn't pull in a screening from outside the season ("Bitter
+Christmas" on 2 January is not in Holidays, 12-01 to 12-31). The rules:
 
 * genres: a TMDB genre of its film, by name ("Horror", "Family");
 * title_keywords: a word or phrase in its listed or TMDB title, ignoring case

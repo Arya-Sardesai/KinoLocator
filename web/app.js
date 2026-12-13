@@ -311,9 +311,13 @@
     return t.indexOf(p) >= 0;
   }
 
-  // Any rule matching puts a listing in the collection (see kinolocator/seasonal.py).
+  // A listing dated within the collection's start..end (this year's) is in it
+  // when any rule matches (see kinolocator/seasonal.py). The date comes first:
+  // "Bitter Christmas" on 2 January matches "christmas" but isn't a holiday film.
   function inCollection(s, c) {
     if (!c) return true;
+    var w = windowOf(c);
+    if (s.date < w.start || s.date > w.end) return false;
     var r = c.rules || {};
     var film = filmOf(s);
     if (r.tmdb_ids && s.tmdb_id != null && r.tmdb_ids.indexOf(Number(s.tmdb_id)) >= 0) return true;
