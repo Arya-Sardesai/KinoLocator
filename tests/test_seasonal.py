@@ -28,6 +28,10 @@ def test_repo_collections_file_is_valid():
     ({"rules": {"late_from_hour": 24}}, "0 to 23"),
     ({"rules": {"tmdb_ids": ["948"]}}, "TMDB ids"),
     ({"colour": "#000000"}, "unknown field"),
+    ({"strip": {"until": "11-02"}}, "between start and end"),
+    ({"strip": {"until": "2026-10-31"}}, "year only if"),
+    ({"strip": {"heading": ""}}, "non-empty string"),
+    ({"strip": {"title": "X"}}, "strip: unknown field"),
 ])
 def test_rejects_bad_entries(change, message):
     with pytest.raises(CollectionsError, match=message):

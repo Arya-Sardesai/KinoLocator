@@ -625,6 +625,79 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
 .collection-chip[aria-pressed="true"] { background: color-mix(in srgb, var(--chip-accent) 22%, transparent); }
 .collection-chip[aria-pressed="true"]::after { content: "×"; margin-left: 1px; color: var(--text-2); }
 
+/* The season's strip (web/collections.json "strip"): an active collection's
+   screenings to strip.until, at the top of the listings. Its rule, dot and
+   pressed heading take the collection's accent (--season); times stay amber. */
+.season-strips:empty { display: none; }
+.season { padding: 12px 22px 10px; border-bottom: 1px solid var(--border); border-left: 3px solid var(--season); }
+.season-head { margin: 0 0 4px; }
+.season-head button {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 10px;
+  width: 100%;
+  margin: 0 -8px;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+.season-head button::before { content: ""; align-self: center; width: 7px; height: 7px; border-radius: 50%; background: var(--season); }
+.season-head small { color: var(--text-3); font-family: var(--font-body); font-size: 12px; font-weight: 400; }
+.season-head button:hover, .season-head button:focus-visible { background: var(--raised); outline: none; }
+.season-head button[aria-pressed="true"] { background: color-mix(in srgb, var(--season) 18%, transparent); }
+.season-list { list-style: none; margin: 0; padding: 0; }
+.season-row {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr) auto;
+  align-items: baseline;
+  column-gap: 12px;
+  padding: 5px 0;
+}
+.season-row + .season-row { border-top: 1px solid var(--border); }
+.season-when { color: var(--text-2); font-size: 12px; white-space: nowrap; }
+.season-when time { display: block; color: var(--amber); font-family: var(--font-display); font-size: 13.5px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.season-what { min-width: 0; }
+.season-title {
+  display: block;
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.season-title:hover { text-decoration: underline; text-underline-offset: 3px; }
+.season-what small { display: block; color: var(--text-3); font-size: 12px; }
+.season-book { color: var(--text-2); font-size: 12.5px; font-weight: 500; text-decoration: none; white-space: nowrap; }
+.season-book:hover { color: var(--text); }
+.season-more {
+  margin-top: 4px;
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: var(--text-2);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.season-more:hover { color: var(--text); }
+
 .notices:empty { display: none; }
 
 .notice {
@@ -970,6 +1043,8 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
 
   .shelf-head { padding: 4px 16px 12px; touch-action: none; }
   .shelf-head h1 { font-size: 19px; }
+  .season { padding: 10px 16px 8px; }
+  .season-row { grid-template-columns: 84px minmax(0, 1fr) auto; column-gap: 10px; }
   .show { grid-template-columns: 52px minmax(0, 1fr); padding: 14px 16px; }
   .show.has-poster { grid-template-columns: 48px 44px minmax(0, 1fr); gap: 4px 10px; }
   .show-poster { width: 44px; height: 66px; }

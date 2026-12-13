@@ -7,6 +7,7 @@
           "name": "Halloween",
           "start": "10-01", "end": "11-01",
           "accent": "#F07A2E",
+          "strip": {"heading": "Halloween at Vancouver's independent cinemas", "until": "10-31"},
           "rules": {
             "genres": ["Horror"],
             "title_keywords": ["live score"],
@@ -22,6 +23,12 @@ start and end are inclusive Vancouver dates, either "MM-DD" (every year) or
 falls in that range the page shows the collection as a chip on the shelf;
 ticking it filters the shelf and the map to its listings and swaps the page's
 accent colour (accent, a #RRGGBB hex) for the collection's.
+
+While a collection is active the shelf also opens with its strip: its
+screenings from now to strip.until (inclusive, same date form as start and
+end, between them; default end), headed by strip.heading (default "<name> at
+Vancouver's independent cinemas"). Tapping the heading ticks the collection.
+strip is optional.
 
 A listing belongs to a collection when any rule matches:
 
@@ -44,7 +51,8 @@ from pathlib import Path
 from typing import Any
 
 DEFAULT_PATH = Path("web") / "collections.json"
-_FIELDS = {"id", "name", "start", "end", "accent", "rules", "note"}
+_FIELDS = {"id", "name", "start", "end", "accent", "rules", "note", "strip"}
+_STRIP = {"heading", "until"}
 _RULES = {"genres", "title_keywords", "late_from_hour", "tmdb_ids"}
 _DATE = re.compile(r"^(?:(\d{4})-)?(\d{2})-(\d{2})$")
 _HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
@@ -99,6 +107,21 @@ def parse_collections(data: Any) -> list[dict[str, Any]]:
             raise CollectionsError(f"{where}: start comes after end")
         if not isinstance(c.get("accent"), str) or not _HEX.match(c["accent"]):
             raise CollectionsError(f"{where}: \"accent\" must be a #RRGGBB colour")
+        if "strip" in c:
+            strip = c["strip"]
+            if not isinstance(strip, dict):
+                raise CollectionsError(f"{where} strip: expected an object")
+            if extra := set(strip) - _STRIP:
+                raise CollectionsError(f"{where} strip: unknown field(s) {sorted(extra)}; allowed: {sorted(_STRIP)}")
+            if "heading" in strip and (not isinstance(strip["heading"], str) or not strip["heading"].strip()):
+                raise CollectionsError(f"{where} strip heading: must be a non-empty string")
+            if "until" in strip:
+                until = _date_key(strip["until"], f"{where} strip until")
+                if (until[0] is None) != (start[0] is None):
+                    raise CollectionsError(f"{where} strip until: give a year only if start and end do")
+                key = lambda d: (d[0] or 0, d[1], d[2])
+                if not key(start) <= key(until) <= key(end):
+                    raise CollectionsError(f"{where} strip until: must fall between start and end")
         rules = c.get("rules")
         if not isinstance(rules, dict) or not rules:
             raise CollectionsError(f"{where}: \"rules\" must be an object with at least one rule")

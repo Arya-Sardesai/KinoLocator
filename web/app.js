@@ -61,6 +61,7 @@
     formats: {}, // "35mm" / "70mm" -> true: show only these formats (none = all)
     collections: [], // collections.json, all of them; active() picks today's
     collection: null, // id of the ticked collection, if any
+    stripOpen: {}, // collection id -> true: its strip shows every screening
     hotVenue: null,
     day: null, // the day picked in the day row, "YYYY-MM-DD"; null = today
     scrub: null, // minutes after midnight chosen on the scrubber; null = now (today) or the day's first film
@@ -283,12 +284,19 @@
 
   // --- seasonal collections ------------------------------------------------------
 
+  // A collection's dates as this year's "YYYY-MM-DD": "MM-DD" dates recur
+  // every year, "YYYY-MM-DD" ones are that year only. until is the last day
+  // its strip lists (strip.until, else end).
+  function windowOf(c) {
+    var year = state.now.date.slice(0, 5);
+    var on = function (d) { return d.length === 5 ? year + d : d; };
+    return { start: on(c.start), end: on(c.end), until: on((c.strip && c.strip.until) || c.end) };
+  }
+
   // Whether today (Vancouver) falls in a collection's inclusive start..end.
-  // "MM-DD" dates recur every year; "YYYY-MM-DD" ones are that year only.
   function isActive(c) {
-    var today = state.now.date;
-    var on = function (d) { return d.length === 5 ? today.slice(0, 5) + d : d; };
-    return on(c.start) <= today && today <= on(c.end);
+    var w = windowOf(c), today = state.now.date;
+    return w.start <= today && today <= w.end;
   }
 
   function activeCollections() { return state.collections.filter(isActive); }
@@ -331,6 +339,47 @@
       return '<button type="button" class="collection-chip" data-collection="' + esc(c.id) + '" aria-pressed="' + on + '" style="--chip-accent:' + esc(c.accent) + '"' +
         (c.note ? ' title="' + esc(c.note) + '"' : "") + ">" + esc(c.name) + "</button>";
     }).join("");
+  }
+
+  // The strip at the top of the shelf, one per active collection: its
+  // screenings from now to strip.until, in date order, whatever the day,
+  // venue or filters picked. The first few show; the rest behind a button.
+  var STRIP_ROWS = 4;
+
+  function stripHTML(c) {
+    var until = windowOf(c).until;
+    var shows = state.shows.filter(function (s) { return s.ms >= state.now.ms && s.date <= until && inCollection(s, c); });
+    if (!shows.length) return "";
+    var open = state.stripOpen[c.id] || shows.length <= STRIP_ROWS + 1;
+    var on = state.collection === c.id;
+    var heading = (c.strip && c.strip.heading) || c.name + " at Vancouver's independent cinemas";
+    var count = shows.length + (shows.length === 1 ? " screening" : " screenings") + " to " + dayLabel(until).replace(/^\S+ /, "");
+    var rows = (open ? shows : shows.slice(0, STRIP_ROWS)).map(function (s) {
+      var v = state.venues[s.venue_id];
+      var film = filmOf(s);
+      var title = film ? film.title : s.title;
+      var venue = v.short_name || v.name;
+      var url = s.hand_entered ? (/^https?:\/\//i.test(s.source_url || "") ? s.source_url : null) : s.ticket_url || v.url;
+      var when = s.date === state.now.date ? "Today" : s.date === addDays(state.now.date, 1) ? "Tomorrow" : dayLabel(s.date);
+      return '<li class="season-row">' +
+        '<span class="season-when">' + esc(when) + '<time datetime="' + esc(s.start) + '">' + esc(clock(s.minutes)) + "</time></span>" +
+        '<span class="season-what"><button type="button" class="season-title" data-film="' + esc(filmKey(s)) + '" title="' + esc(s.title) + '">' + esc(title) + "</button>" +
+          "<small>" + esc(venue) + "</small></span>" +
+        (url ? '<a class="season-book" href="' + esc(url) + '" target="_blank" rel="noopener" aria-label="' +
+          esc((s.hand_entered ? "Details for " : "Book ") + title + " at " + venue) + '">' + (s.hand_entered ? "Details" : "Book") + " ↗</a>" : "<span></span>") +
+        "</li>";
+    }).join("");
+    return '<section class="season" style="--season:' + esc(c.accent) + '" aria-label="' + esc(heading) + '">' +
+      '<h2 class="season-head"><button type="button" data-collection="' + esc(c.id) + '" aria-pressed="' + on + '" title="' +
+        esc(on ? "Showing only the " + c.name + " collection. Tap to show everything." : "Show only the " + c.name + " collection") + '">' +
+        esc(heading) + "<small>" + esc(count) + "</small></button></h2>" +
+      '<ol class="season-list">' + rows + "</ol>" +
+      (open ? "" : '<button type="button" class="season-more" data-strip-more="' + esc(c.id) + '">All ' + shows.length + " screenings</button>") +
+      "</section>";
+  }
+
+  function renderStrip() {
+    els.season.innerHTML = activeCollections().map(stripHTML).join("");
   }
 
   function filterCount() { return Object.keys(state.langs).length + Object.keys(state.formats).length; }
@@ -1551,6 +1600,7 @@
 
   function render() {
     var v = view();
+    renderStrip();
     renderHead(v);
     renderDays(v);
     renderListings(v);
@@ -1792,9 +1842,10 @@
       renderFilters();
       render();
     });
-    els.collections.addEventListener("click", function (e) {
+    // The chip and the strip's heading both toggle the collection.
+    var toggleCollection = function (e) {
       var b = e.target.closest("[data-collection]");
-      if (!b) return;
+      if (!b) return false;
       var id = b.getAttribute("data-collection");
       state.collection = state.collection === id ? null : id;
       state.scrub = null;
@@ -1802,7 +1853,21 @@
       applyAccent();
       renderCollections();
       render();
-      els.shelfBody.scrollTop = 0;
+      return true;
+    };
+    els.collections.addEventListener("click", function (e) {
+      if (toggleCollection(e)) els.shelfBody.scrollTop = 0;
+    });
+    els.season.addEventListener("click", function (e) {
+      if (toggleCollection(e)) return;
+      var more = e.target.closest("[data-strip-more]");
+      if (more) {
+        state.stripOpen[more.getAttribute("data-strip-more")] = true;
+        renderStrip();
+        return;
+      }
+      var title = e.target.closest(".season-title");
+      if (title) openDetail(title.getAttribute("data-film"), title);
     });
     els.filterClear.addEventListener("click", function () {
       state.langs = {};
@@ -1857,7 +1922,7 @@
   function init() {
     ["stage", "map", "mapNote", "scrubber", "scrub", "scrubPast", "scrubTicks", "scrubLabel", "scrubScale", "shelf", "shelfBody",
       "shelfTitle", "shelfMeta", "shelfToggle", "sheetHandle", "venueFilter", "notices", "listings", "venueStatus",
-      "membershipMenu", "membershipList", "membershipCount", "filterMenu", "filterList", "filterCount", "filterClear", "collections", "filmSearch", "searchResults", "sortNote", "days", "legendLit", "legendDone", "detail", "detailBody"].forEach(function (k) {
+      "membershipMenu", "membershipList", "membershipCount", "filterMenu", "filterList", "filterCount", "filterClear", "collections", "season", "filmSearch", "searchResults", "sortNote", "days", "legendLit", "legendDone", "detail", "detailBody"].forEach(function (k) {
       els[k] = $(k.replace(/[A-Z]/g, function (c) { return "-" + c.toLowerCase(); }));
     });
     els.rail = $("shelf-rail");
