@@ -1692,15 +1692,16 @@
     if (snow.canvas) L.DomUtil.setPosition(snow.canvas, map.containerPointToLayerPoint([0, 0]));
   }
 
-  // One soft round flake, drawn once and stamped at each flake's size.
+  // One soft round flake, a warm off-white beside the lights' cream wire,
+  // drawn once and stamped at each flake's size.
   function snowSprite() {
     var c = document.createElement("canvas");
     c.width = c.height = 32;
     var g = c.getContext("2d");
     var grad = g.createRadialGradient(16, 16, 0, 16, 16, 16);
-    grad.addColorStop(0, "rgba(244, 247, 250, 1)");
-    grad.addColorStop(0.45, "rgba(244, 247, 250, 0.75)");
-    grad.addColorStop(1, "rgba(244, 247, 250, 0)");
+    grad.addColorStop(0, "rgba(245, 241, 232, 1)");
+    grad.addColorStop(0.45, "rgba(245, 241, 232, 0.75)");
+    grad.addColorStop(1, "rgba(245, 241, 232, 0)");
     g.fillStyle = grad;
     g.fillRect(0, 0, 32, 32);
     return c;

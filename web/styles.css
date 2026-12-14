@@ -273,8 +273,8 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
 }
 .snow-toggle button:hover, .snow-toggle button:focus-visible { background: var(--raised); color: var(--text); }
 .snow-toggle button[aria-pressed="true"] { color: var(--text); }
-.snow-toggle .icon { width: 13px; height: 13px; }
-.snow-toggle button[aria-pressed="true"] .icon { color: #F4F7FA; }
+.snow-toggle .icon { width: 13px; height: 13px; stroke-width: 1.2; }
+.snow-toggle button[aria-pressed="true"] .icon { color: #EFE6D2; }
 
 /* Seasonal decorations (collections.json "decorations"), drawn by app.js
    only while their collection is active. String lights along the top of the
