@@ -225,8 +225,12 @@ def preview_image(collections: list[dict[str, Any]], today: date, available: set
         name = f"og-image-{c['id']}.jpg"
         if name in available:
             heading = (c.get("strip") or {}).get("heading") or f"{c['name']} at Vancouver's independent cinemas"
-            return name, ("A dark map of Metro Vancouver with lit dots at the cinemas showing films, beside the day's "
-                          f"listings, headed by “{heading}”.")
+            # Said of the picture as taken: web/og-image-<id>.jpg is a
+            # screenshot of the site with the collection's decorations up.
+            strung = " strung with holiday lights" if c.get("decorations") == "holidays" else ""
+            santa = " and Santa's sleigh" if c.get("decorations") == "holidays" else ""
+            return name, (f"A dark map of Metro Vancouver{strung}, with lit dots at the cinemas showing films, beside the day's "
+                          f"listings{santa}, headed by “{heading}”.")
     return _DEFAULT_IMAGE, None
 
 

@@ -84,6 +84,7 @@ def test_set_preview_image_rewrites_both_tags_and_is_reversible():
     assert seasonal.count("/KinoLocator/og-image-holidays.jpg\"") == 2
     assert "og-image.jpg" not in seasonal
     assert seasonal.count("Christmas at Vancouver's independent cinemas") == 2
+    assert seasonal.count("strung with holiday lights") == 2
     assert set_preview_image(seasonal, image, alt) == seasonal
     assert set_preview_image(seasonal, "og-image.jpg", None) == html
 
