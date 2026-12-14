@@ -354,6 +354,7 @@
     var on = state.collection === c.id;
     var heading = (c.strip && c.strip.heading) || c.name + " at Vancouver's independent cinemas";
     var chipIcon = c.icons && ICONS[c.icons.chip];
+    var holly = c.decorations === "holidays"; // its strip gets a garland, and holly for the icon
     var count = shows.length + (shows.length === 1 ? " screening" : " screenings") + " to " + dayLabel(until).replace(/^\S+ /, "");
     var rows = (open ? shows : shows.slice(0, STRIP_ROWS)).map(function (s) {
       var v = state.venues[s.venue_id];
@@ -370,10 +371,11 @@
           esc((s.hand_entered ? "Details for " : "Book ") + title + " at " + venue) + '">' + (s.hand_entered ? "Details" : "Book") + " ↗</a>" : "<span></span>") +
         "</li>";
     }).join("");
-    return '<section class="season" style="--season:' + esc(c.accent) + '" aria-label="' + esc(heading) + '">' +
-      '<h2 class="season-head"><button type="button"' + (chipIcon ? ' class="has-icon"' : "") + ' data-collection="' + esc(c.id) + '" aria-pressed="' + on + '" title="' +
+    return '<section class="season' + (holly ? " has-garland" : "") + '" style="--season:' + esc(c.accent) + '" aria-label="' + esc(heading) + '">' +
+      (holly ? garlandSVG(c.id) : "") +
+      '<h2 class="season-head"><button type="button"' + (chipIcon || holly ? ' class="has-icon"' : "") + ' data-collection="' + esc(c.id) + '" aria-pressed="' + on + '" title="' +
         esc(on ? "Showing only the " + c.name + " collection. Tap to show everything." : "Show only the " + c.name + " collection") + '">' +
-        (chipIcon ? iconSVG(c.icons.chip) : "") + "<span>" + esc(heading) + "</span><small>" + esc(count) + "</small></button></h2>" +
+        (holly ? HOLLY_SVG : chipIcon ? iconSVG(c.icons.chip) : "") + "<span>" + esc(heading) + "</span><small>" + esc(count) + "</small></button></h2>" +
       '<ol class="season-list">' + rows + "</ol>" +
       (open ? "" : '<button type="button" class="season-more" data-strip-more="' + esc(c.id) + '">All ' + shows.length + " screenings</button>") +
       "</section>";
@@ -1098,6 +1100,7 @@
 
     var count = Object.keys(state.selected).length;
     els.membershipCount.textContent = count ? String(count) : "";
+    fitSleigh();
   }
 
   // The day row: Today, Tomorrow, Thu 22 ... Each says how many films it has,
@@ -1195,10 +1198,14 @@
 
     var byMinute = {};
     v.dayAll.forEach(function (s) { byMinute[s.minutes] = (byMinute[s.minutes] || 0) + 1; });
+    // For the holidays each mark is a small pine, the same height and place;
+    // a mark already passed is a dim pine without its amber dot.
+    var tree = decorName() === "holidays";
     els.scrubTicks.innerHTML = Object.keys(byMinute).map(function (m) {
       var x = (at(Number(m)) / span) * 100;
       var h = Math.min(18, 7 + byMinute[m] * 4);
-      return '<i class="' + (m < v.from ? "is-past" : "") + '" style="left:' + x + "%;--h:" + h + 'px"></i>';
+      var past = m < v.from;
+      return '<i class="' + (past ? "is-past" : "") + (tree ? " is-tree" : "") + '" style="left:' + x + "%;--h:" + h + 'px">' + (tree ? treeSVG(past) : "") + "</i>";
     }).join("");
 
     // Hour marks, thinned out so a long day (10 AM to midnight) still fits.
@@ -1568,6 +1575,7 @@
     });
     fitMap(bounds);
     map.on("zoomend", function () { renderMap(view()); });
+    map.on("resize", drawLights);
   }
 
   function venueMarker(latlng, title, extraClass) {
@@ -1684,15 +1692,16 @@
     if (snow.canvas) L.DomUtil.setPosition(snow.canvas, map.containerPointToLayerPoint([0, 0]));
   }
 
-  // One soft round flake, drawn once and stamped at each flake's size.
+  // One soft round flake, a warm off-white beside the lights' cream wire,
+  // drawn once and stamped at each flake's size.
   function snowSprite() {
     var c = document.createElement("canvas");
     c.width = c.height = 32;
     var g = c.getContext("2d");
     var grad = g.createRadialGradient(16, 16, 0, 16, 16, 16);
-    grad.addColorStop(0, "rgba(244, 247, 250, 1)");
-    grad.addColorStop(0.45, "rgba(244, 247, 250, 0.75)");
-    grad.addColorStop(1, "rgba(244, 247, 250, 0)");
+    grad.addColorStop(0, "rgba(245, 241, 232, 1)");
+    grad.addColorStop(0.45, "rgba(245, 241, 232, 0.75)");
+    grad.addColorStop(1, "rgba(245, 241, 232, 0)");
     g.fillStyle = grad;
     g.fillRect(0, 0, 32, 32);
     return c;
@@ -1744,6 +1753,179 @@
     }
     ctx.globalAlpha = 1;
     snow.raf = window.requestAnimationFrame(snowFrame);
+  }
+
+  // --- seasonal decorations ---------------------------------------------------------
+  //
+  // collections.json "decorations" names a set of line-art pieces drawn while
+  // that collection is active and never otherwise, so they come down by
+  // themselves when its dates end (render() runs every minute). "holidays":
+  // string lights along the top of the map, Santa and a snowman in the shelf
+  // header, pine trees for the timeline's marks, a garland and holly on the
+  // strip. All inline SVG in four colours, stroked at about 1.2 px; the
+  // document carries data-decor="<name>" for the CSS. Decorative only:
+  // aria-hidden, and never in the way of a pointer.
+
+  var DECOR = { cream: "#efe6d2", pine: "#7fc79b", berry: "#e05a55", amber: "#e8a33d" };
+  var lights = { el: null, key: "" };
+  // Santa in a red sleigh with a green gift sack, reins reaching towards a
+  // snowman in a top hat, red scarf and orange nose: 104 x 54 px, drawn 1:1.
+  var SLEIGH_SVG = '<svg viewBox="0 0 104 54" width="104" height="54" focusable="false" fill="none" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">' +
+    // the gift sack, behind the seat
+    '<g stroke="' + DECOR.pine + '"><path d="M9 33C6.5 26 9.5 20 14.5 17.5 19.5 20 22.5 26 20 33M12.6 17.8l1.9 1.4 1.9-1.4"/><path d="M11 26.5q3.5 1.6 7 0" stroke-opacity=".6"/></g>' +
+    // Santa: coat and arm, hat and bobble, face and beard
+    '<path d="M27 33C27 26 30 22.5 35 22.5S43 26 43 33M40.5 26.5l7 2.5M30.6 12.6C31.5 7 36 4.5 40 5.5c2.5.8 3.6 3.1 3.4 5.5" stroke="' + DECOR.berry + '"/>' +
+    '<g stroke="' + DECOR.cream + '"><circle cx="35" cy="15.5" r="4"/><path d="M31.3 16.8c.7 4.7 6.7 4.7 7.4 0M30.4 12.6h9.2"/></g>' +
+    '<circle cx="43.4" cy="12.6" r="1.4" fill="' + DECOR.cream + '"/>' +
+    // the reins, from Santa's hand towards the snowman
+    '<path d="M47.5 29c12.5 4 24.5-1 41 5.5" stroke="' + DECOR.cream + '" stroke-opacity=".85"/>' +
+    // the sleigh, its amber trim, and its runner curling up at the front
+    '<path d="M5.5 31c-.5 0-.9.6-.7 1.3l2.6 9.2c.9 3.1 3.2 4.5 6.4 4.5H51c5.5 0 8.5-3.5 9-8.5.3-3-1.8-4.5-3.6-3.3-1.4 1-.8 3.2.9 3M5.5 31c2.5 1.5 4.5 2 6.5 2h36c4 0 7 1 8.4 1.2" stroke="' + DECOR.berry + '"/>' +
+    '<path d="M10.5 38.5c9.5 3 22.5 3 39.5-1.5" stroke="' + DECOR.amber + '"/>' +
+    '<path d="M15 46v4M45 46v4M6 50.5h50c5 0 8-2.5 8-5.9 0-2.1-2.4-2.4-2.8-.6" stroke="' + DECOR.cream + '"/>' +
+    // the snowman: body, head, hat, stick arms; eyes and buttons; scarf; nose
+    '<g stroke="' + DECOR.cream + '"><circle cx="92" cy="45.5" r="7"/><circle cx="92" cy="33.5" r="5"/><path d="M86 28.4h12M88.5 28.4v-6.9h7v6.9M85.4 42 80 37.6m1.6 1.3-.8-2.3M98.6 42l4.4-3.6"/></g>' +
+    '<g fill="' + DECOR.cream + '"><circle cx="90.2" cy="32.6" r=".75"/><circle cx="93.8" cy="32.6" r=".75"/><circle cx="92" cy="43.2" r=".7"/><circle cx="92" cy="47" r=".7"/></g>' +
+    '<path d="M87.4 38.4c2.6 1.4 6.6 1.4 9.2 0M95 39.3l1.4 4.7" stroke="' + DECOR.berry + '"/>' +
+    '<path d="M92 34.4l3.6.9" stroke="' + DECOR.amber + '" stroke-width="1.3"/>' +
+    "</svg>";
+  var sleigh = null;
+
+  // The strip's holly sprig, in place of its heading's icon: two pointed
+  // leaves and three berries, 22 x 18 px.
+  var HOLLY_SVG = '<svg class="decor-holly" viewBox="0 0 22 18" width="22" height="18" aria-hidden="true" focusable="false" fill="none" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">' +
+    '<path d="M10.4 10.6Q9 9.4 8.5 6.7Q6.5 6.5 5.4 4.8Q2.7 5.7 1 5Q2.5 6.2 3 9Q5 9.1 6.1 10.8Q8.7 9.9 10.4 10.6ZM10.4 10.6 3.2 6.4M11.6 10.6Q13 9.4 13.5 6.7Q15.5 6.5 16.6 4.8Q19.3 5.7 21 5Q19.5 6.2 19 9Q17 9.1 15.9 10.8Q13.3 9.9 11.6 10.6ZM11.6 10.6 18.8 6.4" stroke="' + DECOR.pine + '"/>' +
+    '<g fill="' + DECOR.berry + '"><circle cx="9.4" cy="12.3" r="1.5"/><circle cx="12.6" cy="12.3" r="1.5"/><circle cx="11" cy="14.9" r="1.5"/></g></svg>';
+
+  // A garland along the strip's top edge: a thin green wire in shallow
+  // scallops with a small red, then amber, dot at the bottom of each, tiled
+  // as an SVG pattern so it runs the strip's full width at any size.
+  function garlandSVG(id) {
+    var pid = "decor-garland-" + id;
+    return '<svg class="decor-garland" width="100%" height="10" aria-hidden="true" focusable="false"><defs>' +
+      '<pattern id="' + pid + '" width="144" height="10" patternUnits="userSpaceOnUse">' +
+      '<path d="M0 1.5Q36 9.5 72 1.5T144 1.5" fill="none" stroke="' + DECOR.pine + '" stroke-width="1.2"/>' +
+      '<circle cx="36" cy="5.5" r="1.8" fill="' + DECOR.berry + '"/><circle cx="108" cy="5.5" r="1.8" fill="' + DECOR.amber + '"/></pattern></defs>' +
+      '<rect width="100%" height="10" fill="url(#' + pid + ')"/></svg>';
+  }
+
+  // A pine for a timeline mark: drawn on a 12 x 16 grid and scaled to the
+  // mark's height, its stroke kept at 1.2 px whatever the scale.
+  function treeSVG(past) {
+    return '<svg viewBox="0 0 12 16" preserveAspectRatio="xMidYMax meet" focusable="false">' +
+      '<path d="M6 3.4 2.6 8h2L1.4 12.6h9.2L7.4 8h2zM6 12.6V15.6" fill="none" stroke="' + (past ? "currentColor" : DECOR.pine) + '" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>' +
+      (past ? "" : '<circle cx="6" cy="1.9" r="1.5" fill="' + DECOR.amber + '"/>') + "</svg>";
+  }
+
+
+  function decorCollection() {
+    return state.now ? activeCollections().filter(function (c) { return c.decorations; })[0] || null : null;
+  }
+
+  function decorName() {
+    var c = decorCollection();
+    return c ? c.decorations : null;
+  }
+
+  function updateDecor() {
+    var name = decorName();
+    if (name) document.documentElement.setAttribute("data-decor", name);
+    else document.documentElement.removeAttribute("data-decor");
+    updateLights(name === "holidays");
+    updateSleigh(name === "holidays");
+  }
+
+  // Santa and the snowman sit in the shelf header, right of the day's title,
+  // left of the collapse button. Hidden (but still laid out, so they can be
+  // measured) whenever the title or the line under it would run into them:
+  // checked after every header render and on resize.
+  function updateSleigh(on) {
+    if (!on) {
+      if (sleigh) { sleigh.remove(); sleigh = null; }
+      return;
+    }
+    if (!sleigh) {
+      sleigh = document.createElement("div");
+      sleigh.className = "decor-sleigh";
+      sleigh.setAttribute("aria-hidden", "true");
+      sleigh.innerHTML = SLEIGH_SVG;
+      els.shelfHead.appendChild(sleigh);
+    }
+    fitSleigh();
+  }
+
+  function fitSleigh() {
+    if (!sleigh) return;
+    var box = sleigh.getBoundingClientRect();
+    if (!box.width) return; // the shelf is collapsed
+    var clash = [els.shelfTitle, els.shelfMeta].some(function (el) {
+      var range = document.createRange();
+      range.selectNodeContents(el);
+      return Array.prototype.some.call(range.getClientRects(), function (r) {
+        // The line box less a little leading above and below the letters.
+        return r.width && r.right + 12 > box.left && r.left < box.right && r.bottom - 3 > box.top && r.top + 3 < box.bottom;
+      });
+    });
+    sleigh.classList.toggle("is-cramped", clash);
+  }
+
+  // String lights: a cream wire in three shallow swoops across the top of the
+  // map, from its left edge to just short of the controls in its top right
+  // corner, with a small bulb in red, green or amber every so often, each in
+  // a soft glow. In the map's container, over the tiles, snow and dots
+  // (z-index 450) and under the controls (1000); redrawn when the map resizes.
+  function updateLights(on) {
+    if (!map) return;
+    if (!on) {
+      if (lights.el) { lights.el.remove(); lights.el = null; lights.key = ""; }
+      return;
+    }
+    if (!lights.el) {
+      lights.el = L.DomUtil.create("div", "decor-lights", map.getContainer());
+      lights.el.setAttribute("aria-hidden", "true");
+    }
+    drawLights();
+  }
+
+  function drawLights() {
+    if (!lights.el) return;
+    var box = map.getContainer().getBoundingClientRect();
+    var w = Math.round(box.width);
+    // Stop short of any control in the top right corner that the wire would reach.
+    var end = w - 12;
+    Array.prototype.forEach.call(map.getContainer().querySelectorAll(".leaflet-top.leaflet-right .leaflet-control"), function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.width && r.top - box.top < 36) end = Math.min(end, Math.round(r.left - box.left) - 10);
+    });
+    var key = w + ":" + end;
+    if (key === lights.key) return;
+    lights.key = key;
+    var top = 3, sag = 19, swoops = 3, per = 4;
+    var span = end / swoops;
+    var colours = [DECOR.berry, DECOR.pine, DECOR.amber];
+    var wire = "M0 " + top, bulbs = "", n = 0;
+    for (var i = 0; i < swoops; i++) {
+      var x0 = i * span, x1 = x0 + span, cx = x0 + span / 2, cy = top + sag * 2; // a quadratic's middle sits halfway to its control point
+      wire += " Q" + cx.toFixed(1) + " " + cy + " " + x1.toFixed(1) + " " + top;
+      for (var j = 0; j < per; j++) {
+        var t = (j + 0.5) / per * 0.84 + 0.08;
+        var x = (1 - t) * (1 - t) * x0 + 2 * (1 - t) * t * cx + t * t * x1;
+        var y = (1 - t) * (1 - t) * top + 2 * (1 - t) * t * cy + t * t * top;
+        // Hang square to the wire: the tangent's angle, from the derivative.
+        var angle = Math.atan2(2 * (1 - t) * (cy - top) + 2 * t * (top - cy), 2 * (1 - t) * (cx - x0) + 2 * t * (x1 - cx)) * 180 / Math.PI;
+        var c = colours[n % 3];
+        bulbs += '<g class="bulb" style="--i:' + n + '" transform="translate(' + x.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + angle.toFixed(1) + ')">' +
+          '<circle class="bulb-glow" cy="5.6" r="9" fill="url(#decor-glow-' + n % 3 + ')"/>' +
+          '<path d="M0 0v2.4" stroke="' + DECOR.cream + '" stroke-width="2.2"/>' +
+          '<ellipse cy="5.6" rx="2.1" ry="3.1" fill="' + c + '"/></g>';
+        n++;
+      }
+    }
+    var glows = colours.map(function (c, k) {
+      return '<radialGradient id="decor-glow-' + k + '"><stop offset="0" stop-color="' + c + '" stop-opacity=".7"/><stop offset="1" stop-color="' + c + '" stop-opacity="0"/></radialGradient>';
+    }).join("");
+    lights.el.innerHTML = '<svg width="' + w + '" height="' + (top + sag + 16) + '" focusable="false"><defs>' + glows + "</defs>" +
+      '<path d="' + wire + '" fill="none" stroke="' + DECOR.cream + '" stroke-width="1.2" stroke-opacity=".8" stroke-linecap="round"/>' + bulbs + "</svg>";
   }
 
   // --- icons -----------------------------------------------------------------------
@@ -1807,6 +1989,7 @@
   function render() {
     var v = view();
     updateSnow(); // the season can end while the page is open
+    updateDecor();
     renderStrip();
     renderHead(v);
     renderDays(v);
@@ -1853,7 +2036,7 @@
     els.stage.classList.toggle("is-collapsed", collapsed);
     els.shelfToggle.setAttribute("aria-expanded", collapsed ? "false" : "true");
     els.shelfToggle.setAttribute("aria-label", collapsed ? "Show listings" : "Hide listings");
-    setTimeout(function () { if (map) map.invalidateSize(); }, 260);
+    setTimeout(function () { if (map) map.invalidateSize(); fitSleigh(); }, 260);
   }
 
   // Phone bottom sheet ---------------------------------------------------------------
@@ -2107,6 +2290,7 @@
       resizeTimer = setTimeout(function () {
         if (isPhone()) setSheet(sheetHeight() || snaps()[1]);
         if (map) map.invalidateSize();
+        fitSleigh();
       }, 150);
     });
 

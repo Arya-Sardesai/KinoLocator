@@ -41,6 +41,12 @@ chip, on its chip; badge, on map dots for cinemas with one of its screenings
 still to come on the picked day, and beside its films on the shelf. Each is
 "snowflake" or "star".
 
+decorations (optional) names a set of line-art decorations that web/app.js
+draws while the collection is active, and only then: "holidays" is string
+lights along the top of the map, Santa and a snowman in the shelf header
+(when they fit), tiny pine trees for the timeline's showtime marks, and a
+garland and holly sprig on the collection's strip.
+
 A listing belongs to a collection when it is dated (Vancouver) within this
 year's start..end and any rule matches. The date comes first, so a title
 word alone doesn't pull in a screening from outside the season ("Bitter
@@ -65,9 +71,10 @@ from pathlib import Path
 from typing import Any
 
 DEFAULT_PATH = Path("web") / "collections.json"
-_FIELDS = {"id", "name", "start", "end", "accent", "rules", "note", "strip", "snow", "icons"}
+_FIELDS = {"id", "name", "start", "end", "accent", "rules", "note", "strip", "snow", "icons", "decorations"}
 _ICON_SLOTS = {"chip", "badge"}
 _ICONS = {"snowflake", "star"}  # drawn by web/app.js (ICONS)
+_DECORATIONS = {"holidays"}  # drawn by web/app.js (DECOR)
 _STRIP = {"heading", "until"}
 _RULES = {"genres", "title_keywords", "late_from_hour", "tmdb_ids"}
 _DATE = re.compile(r"^(?:(\d{4})-)?(\d{2})-(\d{2})$")
@@ -140,6 +147,8 @@ def parse_collections(data: Any) -> list[dict[str, Any]]:
                     raise CollectionsError(f"{where} strip until: must fall between start and end")
         if "snow" in c and not isinstance(c["snow"], bool):
             raise CollectionsError(f"{where} snow: expected true or false")
+        if "decorations" in c and c["decorations"] not in _DECORATIONS:
+            raise CollectionsError(f"{where} decorations: expected one of {sorted(_DECORATIONS)}, got {c['decorations']!r}")
         if "icons" in c:
             icons = c["icons"]
             if not isinstance(icons, dict) or not icons:
@@ -216,8 +225,12 @@ def preview_image(collections: list[dict[str, Any]], today: date, available: set
         name = f"og-image-{c['id']}.jpg"
         if name in available:
             heading = (c.get("strip") or {}).get("heading") or f"{c['name']} at Vancouver's independent cinemas"
-            return name, ("A dark map of Metro Vancouver with lit dots at the cinemas showing films, beside the day's "
-                          f"listings, headed by “{heading}”.")
+            # Said of the picture as taken: web/og-image-<id>.jpg is a
+            # screenshot of the site with the collection's decorations up.
+            strung = " strung with holiday lights" if c.get("decorations") == "holidays" else ""
+            santa = " and Santa's sleigh" if c.get("decorations") == "holidays" else ""
+            return name, (f"A dark map of Metro Vancouver{strung}, with lit dots at the cinemas showing films, beside the day's "
+                          f"listings{santa}, headed by “{heading}”.")
     return _DEFAULT_IMAGE, None
 
 

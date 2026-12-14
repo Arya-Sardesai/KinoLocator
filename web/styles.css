@@ -273,8 +273,45 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
 }
 .snow-toggle button:hover, .snow-toggle button:focus-visible { background: var(--raised); color: var(--text); }
 .snow-toggle button[aria-pressed="true"] { color: var(--text); }
-.snow-toggle .icon { width: 13px; height: 13px; }
-.snow-toggle button[aria-pressed="true"] .icon { color: #F4F7FA; }
+.snow-toggle .icon { width: 13px; height: 13px; stroke-width: 1.2; }
+.snow-toggle button[aria-pressed="true"] .icon { color: #EFE6D2; }
+
+/* Seasonal decorations (collections.json "decorations"), drawn by app.js
+   only while their collection is active. String lights along the top of the
+   map: over the tiles, snow and dots, under the controls; never a pointer.
+   A slow twinkle, staggered bulb by bulb; none for reduced motion. */
+.decor-lights {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  z-index: 450;
+  pointer-events: none;
+}
+.decor-lights svg { display: block; overflow: visible; }
+.decor-lights .bulb { animation: decor-twinkle 5.2s ease-in-out infinite; animation-delay: calc(var(--i) * -1.7s); }
+.decor-lights .bulb:nth-child(3n) { animation-duration: 6.4s; }
+.decor-lights .bulb:nth-child(4n+1) { animation-duration: 4.6s; }
+@keyframes decor-twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .decor-lights .bulb { animation: none; }
+}
+
+/* Santa and the snowman, in the shelf header between the day's title and the
+   collapse button. Hidden while the title or its line would reach them. */
+.decor-sleigh {
+  position: absolute;
+  top: 0;
+  right: 60px;
+  width: 104px;
+  height: 54px;
+  pointer-events: none;
+}
+.decor-sleigh svg { display: block; }
+.decor-sleigh.is-cramped { visibility: hidden; }
 
 /* --- map markers and labels ----------------------------------------------- */
 
@@ -474,6 +511,17 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
 
 .scrubber-ticks i.is-past { background: var(--done); }
 
+/* Holiday decorations: each mark a small pine of the same height, on the
+   same spot; past marks dim, like the bars they stand in for. */
+.scrubber-ticks i.is-tree {
+  width: calc(var(--h, 8px) * 0.75);
+  margin-left: calc(var(--h, 8px) * -0.375);
+  background: none;
+  border-radius: 0;
+  color: var(--done);
+}
+.scrubber-ticks i.is-tree svg { display: block; width: 100%; height: 100%; overflow: visible; }
+
 .scrubber input[type="range"] {
   position: absolute;
   inset: 0;
@@ -565,7 +613,7 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
 
 .sheet-handle { display: none; }
 
-.shelf-head { padding: 22px 64px 14px 22px; border-bottom: 1px solid var(--border); }
+.shelf-head { position: relative; padding: 22px 64px 14px 22px; border-bottom: 1px solid var(--border); }
 
 .shelf-head h1 { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 22px; }
 
@@ -681,6 +729,11 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
    pressed heading take the collection's accent (--season); times stay amber. */
 .season-strips:empty { display: none; }
 .season { padding: 12px 22px 10px; border-bottom: 1px solid var(--border); border-left: 3px solid var(--season); }
+/* Holiday decorations: a garland along the strip's top edge, over its rule
+   too, and a holly sprig for the heading's icon. */
+.season.has-garland { position: relative; padding-top: 16px; }
+.decor-garland { position: absolute; top: 0; left: -3px; width: calc(100% + 3px); pointer-events: none; }
+.season-head .decor-holly { align-self: start; margin: 1px -2px 0 -4px; }
 .season-head { margin: 0 0 4px; }
 .season-head button {
   display: grid;
@@ -1096,7 +1149,9 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
 
   .shelf-head { padding: 4px 16px 12px; touch-action: none; }
   .shelf-head h1 { font-size: 19px; }
+  .decor-sleigh { top: -2px; right: 16px; }
   .season { padding: 10px 16px 8px; }
+  .season.has-garland { padding-top: 14px; }
   .season-row { grid-template-columns: 84px minmax(0, 1fr) auto; column-gap: 10px; }
   .show { grid-template-columns: 52px minmax(0, 1fr); padding: 14px 16px; }
   .show.has-poster { grid-template-columns: 48px 44px minmax(0, 1fr); gap: 4px 10px; }
