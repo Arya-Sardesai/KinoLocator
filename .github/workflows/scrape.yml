@@ -98,11 +98,32 @@ jobs:
         id: committed
         run: echo "deploy=true" >> "$GITHUB_OUTPUT"
 
-      - name: Fail if any scraper failed
+      # A venue that fails once (usually its site timing out) only warns: its
+      # last good listings stay up, marked stale, and the next run normally
+      # recovers. The run goes red, and GitHub emails, only when a venue's
+      # last good scrape is more than 20 hours old, i.e. it has failed across
+      # two scheduled runs in a row. That's when a scraper needs fixing.
+      - name: Fail if a scraper keeps failing
         if: steps.scrape.outputs.exit_code == '3'
         run: |
-          echo "::error title=Scraper failure::One or more scrapers failed; the other venues were committed. See the run summary and the 'venues' block in showtimes.json."
-          exit 1
+          python - <<'PY'
+          import json, sys
+          from datetime import datetime, timedelta, timezone
+          venues = json.load(open("showtimes.json"))["venues"]
+          now = datetime.now(timezone.utc)
+          persistent = []
+          for vid, v in venues.items():
+              if v.get("status") != "failed":
+                  continue
+              last = v.get("last_confirmed_at")
+              age = now - datetime.fromisoformat(last) if last else None
+              if age is None or age > timedelta(hours=20):
+                  persistent.append(vid)
+                  print(f"::error title=Scraper keeps failing::{vid} has had no good scrape since {last or 'ever'}; it likely needs fixing.")
+              else:
+                  print(f"::warning title=Scraper failed once::{vid} failed this run; showing its listings from {last} until the next run.")
+          sys.exit(1 if persistent else 0)
+          PY
 
   # Builds the site package (web/ plus the snapshot just committed). Runs
   # even when the scrape job ends red because a scraper failed (the good
