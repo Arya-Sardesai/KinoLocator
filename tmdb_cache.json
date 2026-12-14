@@ -2019,25 +2019,6 @@
    "title": "The Cycle of Love",
    "year": 2026
   },
-  "1547": {
-   "directors": [
-    "Joel Schumacher"
-   ],
-   "fetched_at": "2026-11-14T07:38:27.423428+00:00",
-   "genres": [
-    "Horror",
-    "Comedy",
-    "Thriller"
-   ],
-   "id": 1547,
-   "original_language": "en",
-   "original_title": "The Lost Boys",
-   "overview": "When an unsuspecting town newcomer is drawn to local blood fiends, the Frog brothers and other unlikely heroes gear up to rescue him.",
-   "poster_path": "/nH1lvyQvfbL5GKScTtT6zkIvDEn.jpg",
-   "runtime": 97,
-   "title": "The Lost Boys",
-   "year": 1987
-  },
   "1569461": {
    "directors": [
     "Liz Sargent"
@@ -2777,26 +2758,6 @@
    "runtime": 110,
    "title": "Benny's Video",
    "year": 1992
-  },
-  "2062": {
-   "directors": [
-    "Brad Bird"
-   ],
-   "fetched_at": "2026-11-14T07:38:27.423428+00:00",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Fantasy"
-   ],
-   "id": 2062,
-   "original_language": "en",
-   "original_title": "Ratatouille",
-   "overview": "In one of Paris's finest restaurants, Remy, a determined young rat, dreams of becoming a renowned French chef. Torn between his family's wishes and his true calling, Remy and his pal Linguini set in motion a hilarious chain of events that turns the City of Lights upside down.",
-   "poster_path": "/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg",
-   "runtime": 111,
-   "title": "Ratatouille",
-   "year": 2007
   },
   "21058": {
    "directors": [
@@ -3753,27 +3714,6 @@
    "poster_path": "/auuXpI3gNqPclaFEMEky0X71Zb9.jpg",
    "runtime": 103,
    "title": "Look Away",
-   "year": 2018
-  },
-  "534313": {
-   "directors": [
-    "Benoit Godbout",
-    "François Brisson"
-   ],
-   "fetched_at": "2026-11-14T07:38:27.423428+00:00",
-   "genres": [
-    "Animation",
-    "Family",
-    "Comedy",
-    "Adventure"
-   ],
-   "id": 534313,
-   "original_language": "fr",
-   "original_title": "La course des tuques",
-   "overview": "A spectacular sled race through the village. Frankie-Four-Eyes and his team, including Sophie as the driver, take on the newcomers: the mysterious and conceited Zac and his athletic cousin Charlie.",
-   "poster_path": "/iUlP6aUCyGh3aEEU0DmnFaJlAOg.jpg",
-   "runtime": 90,
-   "title": "Racetime",
    "year": 2018
   },
   "548292": {
