@@ -30,7 +30,9 @@
     "58502": {"film": true, "title": "LJ & Van Django's Cool Yule + The Muppet Christmas Carol", "note": "VIFF Live: live set followed by The Muppet Christmas Carol"},
     "58772": {"film": true, "title": "ReFrame: Nuisance Bear", "note": "documentary screening in the ReFrame series"},
     "58500": {"film": true, "title": "The Christmas Music of Ella Fitzgerald Performed by Casey Thomas-Burns + Pete Kelly's Blues", "note": "VIFF Live: live set followed by Pete Kelly's Blues"},
-    "58993": {"film": true, "title": "Flamenco Sketches + Live Flamenco Music & Dance", "note": "VIFF Live: film followed by live flamenco"}
+    "58993": {"film": true, "title": "Flamenco Sketches + Live Flamenco Music & Dance", "note": "VIFF Live: film followed by live flamenco"},
+    "59211": {"film": false, "title": "Songs for Epiphany", "note": "VIFF Live concert"},
+    "59210": {"film": false, "title": "Rumba Calzada", "note": "VIFF Live concert"}
   },
   "dunbar_theatre": {
     "special:ST00000108": {"film": true, "title": "Fundraiser -Kerrisdale Elementary- Ratatouille", "note": "school fundraiser screening of Ratatouille"}
