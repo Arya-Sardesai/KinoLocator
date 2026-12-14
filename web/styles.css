@@ -729,6 +729,11 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
    pressed heading take the collection's accent (--season); times stay amber. */
 .season-strips:empty { display: none; }
 .season { padding: 12px 22px 10px; border-bottom: 1px solid var(--border); border-left: 3px solid var(--season); }
+/* Holiday decorations: a garland along the strip's top edge, over its rule
+   too, and a holly sprig for the heading's icon. */
+.season.has-garland { position: relative; padding-top: 16px; }
+.decor-garland { position: absolute; top: 0; left: -3px; width: calc(100% + 3px); pointer-events: none; }
+.season-head .decor-holly { align-self: start; margin: 1px -2px 0 -4px; }
 .season-head { margin: 0 0 4px; }
 .season-head button {
   display: grid;
@@ -1146,6 +1151,7 @@ a.chip:hover, .menu > summary.chip:hover { border-color: var(--text-3); }
   .shelf-head h1 { font-size: 19px; }
   .decor-sleigh { top: -2px; right: 16px; }
   .season { padding: 10px 16px 8px; }
+  .season.has-garland { padding-top: 14px; }
   .season-row { grid-template-columns: 84px minmax(0, 1fr) auto; column-gap: 10px; }
   .show { grid-template-columns: 52px minmax(0, 1fr); padding: 14px 16px; }
   .show.has-poster { grid-template-columns: 48px 44px minmax(0, 1fr); gap: 4px 10px; }

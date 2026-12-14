@@ -354,6 +354,7 @@
     var on = state.collection === c.id;
     var heading = (c.strip && c.strip.heading) || c.name + " at Vancouver's independent cinemas";
     var chipIcon = c.icons && ICONS[c.icons.chip];
+    var holly = c.decorations === "holidays"; // its strip gets a garland, and holly for the icon
     var count = shows.length + (shows.length === 1 ? " screening" : " screenings") + " to " + dayLabel(until).replace(/^\S+ /, "");
     var rows = (open ? shows : shows.slice(0, STRIP_ROWS)).map(function (s) {
       var v = state.venues[s.venue_id];
@@ -370,10 +371,11 @@
           esc((s.hand_entered ? "Details for " : "Book ") + title + " at " + venue) + '">' + (s.hand_entered ? "Details" : "Book") + " ↗</a>" : "<span></span>") +
         "</li>";
     }).join("");
-    return '<section class="season" style="--season:' + esc(c.accent) + '" aria-label="' + esc(heading) + '">' +
-      '<h2 class="season-head"><button type="button"' + (chipIcon ? ' class="has-icon"' : "") + ' data-collection="' + esc(c.id) + '" aria-pressed="' + on + '" title="' +
+    return '<section class="season' + (holly ? " has-garland" : "") + '" style="--season:' + esc(c.accent) + '" aria-label="' + esc(heading) + '">' +
+      (holly ? garlandSVG(c.id) : "") +
+      '<h2 class="season-head"><button type="button"' + (chipIcon || holly ? ' class="has-icon"' : "") + ' data-collection="' + esc(c.id) + '" aria-pressed="' + on + '" title="' +
         esc(on ? "Showing only the " + c.name + " collection. Tap to show everything." : "Show only the " + c.name + " collection") + '">' +
-        (chipIcon ? iconSVG(c.icons.chip) : "") + "<span>" + esc(heading) + "</span><small>" + esc(count) + "</small></button></h2>" +
+        (holly ? HOLLY_SVG : chipIcon ? iconSVG(c.icons.chip) : "") + "<span>" + esc(heading) + "</span><small>" + esc(count) + "</small></button></h2>" +
       '<ol class="season-list">' + rows + "</ol>" +
       (open ? "" : '<button type="button" class="season-more" data-strip-more="' + esc(c.id) + '">All ' + shows.length + " screenings</button>") +
       "</section>";
@@ -1787,6 +1789,24 @@
     '<path d="M92 34.4l3.6.9" stroke="' + DECOR.amber + '" stroke-width="1.3"/>' +
     "</svg>";
   var sleigh = null;
+
+  // The strip's holly sprig, in place of its heading's icon: two pointed
+  // leaves and three berries, 22 x 18 px.
+  var HOLLY_SVG = '<svg class="decor-holly" viewBox="0 0 22 18" width="22" height="18" aria-hidden="true" focusable="false" fill="none" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">' +
+    '<path d="M10.4 10.6Q9 9.4 8.5 6.7Q6.5 6.5 5.4 4.8Q2.7 5.7 1 5Q2.5 6.2 3 9Q5 9.1 6.1 10.8Q8.7 9.9 10.4 10.6ZM10.4 10.6 3.2 6.4M11.6 10.6Q13 9.4 13.5 6.7Q15.5 6.5 16.6 4.8Q19.3 5.7 21 5Q19.5 6.2 19 9Q17 9.1 15.9 10.8Q13.3 9.9 11.6 10.6ZM11.6 10.6 18.8 6.4" stroke="' + DECOR.pine + '"/>' +
+    '<g fill="' + DECOR.berry + '"><circle cx="9.4" cy="12.3" r="1.5"/><circle cx="12.6" cy="12.3" r="1.5"/><circle cx="11" cy="14.9" r="1.5"/></g></svg>';
+
+  // A garland along the strip's top edge: a thin green wire in shallow
+  // scallops with a small red, then amber, dot at the bottom of each, tiled
+  // as an SVG pattern so it runs the strip's full width at any size.
+  function garlandSVG(id) {
+    var pid = "decor-garland-" + id;
+    return '<svg class="decor-garland" width="100%" height="10" aria-hidden="true" focusable="false"><defs>' +
+      '<pattern id="' + pid + '" width="144" height="10" patternUnits="userSpaceOnUse">' +
+      '<path d="M0 1.5Q36 9.5 72 1.5T144 1.5" fill="none" stroke="' + DECOR.pine + '" stroke-width="1.2"/>' +
+      '<circle cx="36" cy="5.5" r="1.8" fill="' + DECOR.berry + '"/><circle cx="108" cy="5.5" r="1.8" fill="' + DECOR.amber + '"/></pattern></defs>' +
+      '<rect width="100%" height="10" fill="url(#' + pid + ')"/></svg>';
+  }
 
   // A pine for a timeline mark: drawn on a 12 x 16 grid and scaled to the
   // mark's height, its stroke kept at 1.2 px whatever the scale.
