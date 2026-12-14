@@ -1196,10 +1196,14 @@
 
     var byMinute = {};
     v.dayAll.forEach(function (s) { byMinute[s.minutes] = (byMinute[s.minutes] || 0) + 1; });
+    // For the holidays each mark is a small pine, the same height and place;
+    // a mark already passed is a dim pine without its amber dot.
+    var tree = decorName() === "holidays";
     els.scrubTicks.innerHTML = Object.keys(byMinute).map(function (m) {
       var x = (at(Number(m)) / span) * 100;
       var h = Math.min(18, 7 + byMinute[m] * 4);
-      return '<i class="' + (m < v.from ? "is-past" : "") + '" style="left:' + x + "%;--h:" + h + 'px"></i>';
+      var past = m < v.from;
+      return '<i class="' + (past ? "is-past" : "") + (tree ? " is-tree" : "") + '" style="left:' + x + "%;--h:" + h + 'px">' + (tree ? treeSVG(past) : "") + "</i>";
     }).join("");
 
     // Hour marks, thinned out so a long day (10 AM to midnight) still fits.
@@ -1783,6 +1787,14 @@
     '<path d="M92 34.4l3.6.9" stroke="' + DECOR.amber + '" stroke-width="1.3"/>' +
     "</svg>";
   var sleigh = null;
+
+  // A pine for a timeline mark: drawn on a 12 x 16 grid and scaled to the
+  // mark's height, its stroke kept at 1.2 px whatever the scale.
+  function treeSVG(past) {
+    return '<svg viewBox="0 0 12 16" preserveAspectRatio="xMidYMax meet" focusable="false">' +
+      '<path d="M6 3.4 2.6 8h2L1.4 12.6h9.2L7.4 8h2zM6 12.6V15.6" fill="none" stroke="' + (past ? "currentColor" : DECOR.pine) + '" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>' +
+      (past ? "" : '<circle cx="6" cy="1.9" r="1.5" fill="' + DECOR.amber + '"/>') + "</svg>";
+  }
 
 
   function decorCollection() {
