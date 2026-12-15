@@ -1,6 +1,6 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-15T11:03:18.726125+00:00",
+ "generated_at": "2026-12-15T20:34:19.779610+00:00",
  "days": 60,
  "first_day": "2026-10-12",
  "last_day": "2026-12-15",
@@ -9,8 +9,8 @@
   "last": "2027-12-21"
  },
  "totals": {
-  "screenings": 1307,
-  "films": 399,
+  "screenings": 1318,
+  "films": 400,
   "cinemas": 5
  },
  "decades": [
@@ -44,7 +44,7 @@
   },
   {
    "decade": 2000,
-   "films": 29
+   "films": 30
   },
   {
    "decade": 2010,
@@ -58,12 +58,12 @@
  "repertory": {
   "cutoff_year": 2025,
   "repertory": {
-   "films": 190,
-   "screenings": 379
+   "films": 191,
+   "screenings": 380
   },
   "new": {
    "films": 114,
-   "screenings": 729
+   "screenings": 739
   },
   "unknown_year": {
    "films": 95,
@@ -73,7 +73,7 @@
  "languages": [
   {
    "code": "en",
-   "screenings": 708
+   "screenings": 717
   },
   {
    "code": "unknown",
@@ -81,7 +81,7 @@
   },
   {
    "code": "ja",
-   "screenings": 96
+   "screenings": 97
   },
   {
    "code": "pl",
@@ -113,13 +113,13 @@
   },
   {
    "code": "other",
-   "screenings": 122
+   "screenings": 123
   }
  ],
  "formats": [
   {
    "format": "unlisted",
-   "screenings": 972
+   "screenings": 983
   },
   {
    "format": "DCP",
@@ -146,6 +146,12 @@
    "screenings": 51
   },
   {
+   "title": "Wicker",
+   "year": 2026,
+   "tmdb_id": 1195803,
+   "screenings": 47
+  },
+  {
    "title": "Dune: Part Three",
    "year": 2026,
    "tmdb_id": 1170608,
@@ -155,12 +161,6 @@
    "title": "The Hunger Games: Sunrise on the Reaping",
    "year": 2026,
    "tmdb_id": 1300968,
-   "screenings": 46
-  },
-  {
-   "title": "Wicker",
-   "year": 2026,
-   "tmdb_id": 1195803,
    "screenings": 46
   },
   {
@@ -176,15 +176,15 @@
    "screenings": 34
   },
   {
-   "title": "Avengers: Doomsday in Digital 3D",
-   "year": null,
-   "tmdb_id": null,
-   "screenings": 31
-  },
-  {
    "title": "Wildwood",
    "year": 2026,
    "tmdb_id": 791523,
+   "screenings": 33
+  },
+  {
+   "title": "Avengers: Doomsday in Digital 3D",
+   "year": null,
+   "tmdb_id": null,
    "screenings": 31
   },
   {
@@ -224,7 +224,7 @@
   {
    "venue_id": "rio_theatre",
    "name": "The Rio Theatre",
-   "screenings": 121
+   "screenings": 132
   }
  ]
 }
