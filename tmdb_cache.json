@@ -3157,6 +3157,25 @@
    "title": "A Short Film About Love",
    "year": 1988
   },
+  "31767": {
+   "directors": [
+    "Ken Russell"
+   ],
+   "fetched_at": "2026-12-16T06:37:03.046936+00:00",
+   "genres": [
+    "Drama",
+    "History",
+    "Horror"
+   ],
+   "id": 31767,
+   "original_language": "en",
+   "original_title": "The Devils",
+   "overview": "In 17th-century Loudun, charismatic priest Father Grandier becomes the target of a political and religious conspiracy when Sister Jeanne’s obsession sparks accusations of possession and witchcraft, unleashing mass hysteria and a shocking struggle for power.",
+   "poster_path": "/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
+   "runtime": 112,
+   "title": "The Devils",
+   "year": 1971
+  },
   "32761": {
    "directors": [
     "Michael Haneke"
@@ -4707,14 +4726,14 @@
    "total": 1
   },
   "akashi": {
-   "fetched_at": "2026-12-09T00:08:39.520384+00:00",
+   "fetched_at": "2026-12-16T06:37:03.046936+00:00",
    "loose": [
     {
      "id": 18095,
      "original_language": "ja",
      "original_title": "ドラゴンボールＧＴ 悟空外伝！ 勇気の証しは四星球",
      "title": "Dragon Ball GT: A Hero's Legacy",
-     "vote_count": 408,
+     "vote_count": 409,
      "year": 1997
     },
     {
@@ -4746,7 +4765,7 @@
      "original_language": "ja",
      "original_title": "洲崎パラダイス　赤信号",
      "title": "Suzaki Paradise: Red Light District",
-     "vote_count": 27,
+     "vote_count": 28,
      "year": 1956
     }
    ],
@@ -6083,14 +6102,14 @@
    "total": 10
   },
   "die hard": {
-   "fetched_at": "2026-12-09T00:08:39.520384+00:00",
+   "fetched_at": "2026-12-16T06:37:03.046936+00:00",
    "loose": [
     {
      "id": 1573,
      "original_language": "en",
      "original_title": "Die Hard 2",
      "title": "Die Hard 2",
-     "vote_count": 6760,
+     "vote_count": 6777,
      "year": 1990
     },
     {
@@ -6098,7 +6117,7 @@
      "original_language": "en",
      "original_title": "Die Hard: With a Vengeance",
      "title": "Die Hard: With a Vengeance",
-     "vote_count": 7008,
+     "vote_count": 7030,
      "year": 1995
     },
     {
@@ -6106,7 +6125,7 @@
      "original_language": "en",
      "original_title": "Live Free or Die Hard",
      "title": "Live Free or Die Hard",
-     "vote_count": 6672,
+     "vote_count": 6683,
      "year": 2007
     },
     {
@@ -6122,7 +6141,7 @@
      "original_language": "en",
      "original_title": "A Good Day to Die Hard",
      "title": "A Good Day to Die Hard",
-     "vote_count": 6966,
+     "vote_count": 6978,
      "year": 2013
     }
    ],
@@ -6132,7 +6151,7 @@
      "original_language": "en",
      "original_title": "Die Hard",
      "title": "Die Hard",
-     "vote_count": 12961,
+     "vote_count": 13003,
      "year": 1988
     },
     {
@@ -7954,6 +7973,36 @@
     }
    ],
    "total": 19
+  },
+  "ken russell s the devils": {
+   "fetched_at": "2026-12-16T06:37:03.046936+00:00",
+   "loose": [
+    {
+     "id": 31767,
+     "original_language": "en",
+     "original_title": "The Devils",
+     "title": "The Devils",
+     "vote_count": 529,
+     "year": 1971
+    }
+   ],
+   "results": [],
+   "total": 1
+  },
+  "ken russell s the devils|1971": {
+   "fetched_at": "2026-12-16T06:37:03.046936+00:00",
+   "loose": [
+    {
+     "id": 31767,
+     "original_language": "en",
+     "original_title": "The Devils",
+     "title": "The Devils",
+     "vote_count": 529,
+     "year": 1971
+    }
+   ],
+   "results": [],
+   "total": 1
   },
   "kids in the hall brain candy": {
    "fetched_at": "2026-12-11T06:38:34.373185+00:00",
@@ -10815,6 +10864,78 @@
    ],
    "total": 1
   },
+  "the devils": {
+   "fetched_at": "2026-12-16T06:37:03.046936+00:00",
+   "loose": [
+    {
+     "id": 1813,
+     "original_language": "en",
+     "original_title": "The Devil's Advocate",
+     "title": "The Devil's Advocate",
+     "vote_count": 7278,
+     "year": 1997
+    },
+    {
+     "id": 1481343,
+     "original_language": "en",
+     "original_title": "The Devil's Mouth",
+     "title": "The Devil's Mouth",
+     "vote_count": 880,
+     "year": 2026
+    },
+    {
+     "id": 4477,
+     "original_language": "en",
+     "original_title": "The Devil's Own",
+     "title": "The Devil's Own",
+     "vote_count": 1448,
+     "year": 1997
+    },
+    {
+     "id": 1696,
+     "original_language": "en",
+     "original_title": "The Devil's Rejects",
+     "title": "The Devil's Rejects",
+     "vote_count": 1648,
+     "year": 2005
+    },
+    {
+     "id": 1324696,
+     "original_language": "en",
+     "original_title": "Devils in the Bush",
+     "title": "Devils in the Bush",
+     "vote_count": 0,
+     "year": 2026
+    }
+   ],
+   "results": [
+    {
+     "id": 31767,
+     "original_language": "en",
+     "original_title": "The Devils",
+     "title": "The Devils",
+     "vote_count": 529,
+     "year": 1971
+    },
+    {
+     "id": 1491681,
+     "original_language": "en",
+     "original_title": "The Devils",
+     "title": "The Devils",
+     "vote_count": 0,
+     "year": null
+    },
+    {
+     "id": 26793,
+     "original_language": "fr",
+     "original_title": "Les diables",
+     "title": "The Devils",
+     "vote_count": 41,
+     "year": 2002
+    }
+   ],
+   "total": 635
+  },
   "the dinner": {
    "fetched_at": "2026-12-10T04:14:34.864026+00:00",
    "loose": [
@@ -11052,7 +11173,7 @@
    "total": 1
   },
   "the further mis adventures of cliff booth": {
-   "fetched_at": "2026-12-09T00:08:39.520384+00:00",
+   "fetched_at": "2026-12-16T06:37:03.046936+00:00",
    "loose": [],
    "results": [
     {
@@ -11060,7 +11181,7 @@
      "original_language": "en",
      "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-     "vote_count": 47,
+     "vote_count": 55,
      "year": 2026
     }
    ],
@@ -11438,7 +11559,7 @@
    "total": 27
   },
   "the muppet christmas carol": {
-   "fetched_at": "2026-12-09T00:08:39.520384+00:00",
+   "fetched_at": "2026-12-16T06:37:03.046936+00:00",
    "loose": [],
    "results": [
     {
@@ -11446,7 +11567,7 @@
      "original_language": "en",
      "original_title": "The Muppet Christmas Carol",
      "title": "The Muppet Christmas Carol",
-     "vote_count": 1255,
+     "vote_count": 1269,
      "year": 1992
     }
    ],
