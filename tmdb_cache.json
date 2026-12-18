@@ -586,20 +586,23 @@
    "title": "Decalogue III",
    "year": 1989
   },
-  "1187746": {
+  "118668": {
    "directors": [
-    "Paul McCarthy"
+    "Krzysztof Kieślowski"
    ],
-   "fetched_at": "2026-11-17T21:48:05.229413+00:00",
-   "genres": [],
-   "id": 1187746,
-   "original_language": "en",
-   "original_title": "Rocky",
-   "overview": "Rocky comprises a single monitor video and fourteen related drawings. The video begins with a man, McCarthy himself, waiting before the camera with his back turned and then turning to face it. Wearing shorts and boxing gloves, he begins to address the viewer in muttered sounds which mimic the manner in which actor Sylvester Stallone speaks as the character Rocky in the eponymous 1976 film. He begins occasionally to hit himself on the head, as though to clear his thoughts and to demonstrate his virility, but gradually the number and violence of the blows increases. It appears as though the Rocky character is having an imaginary fight with another person, but as the film develops it turns into a masochistic fight with himself.",
-   "poster_path": "/hF8FLjZoZNYun6CHGaWqly6JtM7.jpg",
-   "runtime": 20,
-   "title": "Rocky",
-   "year": 1976
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
+   "genres": [
+    "Drama",
+    "TV Movie"
+   ],
+   "id": 118668,
+   "original_language": "pl",
+   "original_title": "Dekalog, siedem",
+   "overview": "As a high school student, Majka bore a child, Ania, whom Majka’s mother, Ewa, has been raising as her own. Now that Majka is ready for motherhood, Ewa refuses to let go, leading Majka to kidnap her own daughter, with unexpected emotional consequences.",
+   "poster_path": "/itblkmFBfKhZxUbJjYgyEgjDlgj.jpg",
+   "runtime": 55,
+   "title": "Decalogue VII",
+   "year": 1989
   },
   "1195803": {
    "directors": [
@@ -1184,23 +1187,6 @@
    "runtime": 122,
    "title": "Katyn",
    "year": 2007
-  },
-  "1366": {
-   "directors": [
-    "John G. Avildsen"
-   ],
-   "fetched_at": "2026-11-17T21:48:05.229413+00:00",
-   "genres": [
-    "Drama"
-   ],
-   "id": 1366,
-   "original_language": "en",
-   "original_title": "Rocky",
-   "overview": "Rocky Balboa is a Philadelphia club fighter who seems to be going nowhere. But when a stroke of fate puts him in the ring with a world heavyweight champion, Rocky knows that it's his one shot at the big time — a once-in-a-lifetime opportunity to go the distance and come out a winner!",
-   "poster_path": "/1mcJmdbRLusxhoSGjFI3pbEboXt.jpg",
-   "runtime": 119,
-   "title": "Rocky",
-   "year": 1976
   },
   "1375037": {
    "directors": [
@@ -4593,7 +4579,7 @@
    "total": 2
   },
   "71 fragments of a chronology of chance": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -4601,7 +4587,7 @@
      "original_language": "de",
      "original_title": "71 Fragmente einer Chronologie des Zufalls",
      "title": "71 Fragments of a Chronology of Chance",
-     "vote_count": 218,
+     "vote_count": 219,
      "year": 1995
     }
    ],
@@ -4623,14 +4609,14 @@
    "total": 1
   },
   "a short film about killing": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 31056,
      "original_language": "pl",
      "original_title": "Krótki film o miłości",
      "title": "A Short Film About Love",
-     "vote_count": 446,
+     "vote_count": 448,
      "year": 1988
     },
     {
@@ -4638,7 +4624,7 @@
      "original_language": "pl",
      "original_title": "Dekalog, pięć",
      "title": "Decalogue V",
-     "vote_count": 172,
+     "vote_count": 173,
      "year": 1989
     },
     {
@@ -4656,14 +4642,14 @@
      "original_language": "pl",
      "original_title": "Krótki film o zabijaniu",
      "title": "A Short Film About Killing",
-     "vote_count": 424,
+     "vote_count": 427,
      "year": 1988
     }
    ],
    "total": 4
   },
   "a short film about love": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 1622134,
@@ -4696,7 +4682,7 @@
      "original_language": "pl",
      "original_title": "Krótki film o miłości",
      "title": "A Short Film About Love",
-     "vote_count": 446,
+     "vote_count": 448,
      "year": 1988
     },
     {
@@ -4709,21 +4695,6 @@
     }
    ],
    "total": 5
-  },
-  "adieu bonaparte": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
-   "loose": [],
-   "results": [
-    {
-     "id": 198471,
-     "original_language": "ar",
-     "original_title": "وداعا بونابرت",
-     "title": "Adieu Bonaparte",
-     "vote_count": 14,
-     "year": 1985
-    }
-   ],
-   "total": 1
   },
   "akashi": {
    "fetched_at": "2026-12-16T06:37:03.046936+00:00",
@@ -4854,14 +4825,14 @@
    "total": 7
   },
   "amour": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 5544,
      "original_language": "fr",
      "original_title": "Hiroshima mon amour",
      "title": "Hiroshima Mon Amour",
-     "vote_count": 976,
+     "vote_count": 984,
      "year": 1959
     },
     {
@@ -4869,7 +4840,7 @@
      "original_language": "de",
      "original_title": "Amour fou",
      "title": "Amour Fou",
-     "vote_count": 49,
+     "vote_count": 50,
      "year": 2014
     },
     {
@@ -4881,20 +4852,20 @@
      "year": 2017
     },
     {
-     "id": 1283671,
-     "original_language": "fr",
-     "original_title": "Amour Apocalypse",
-     "title": "Peak Everything",
-     "vote_count": 17,
-     "year": 2025
-    },
-    {
      "id": 294006,
      "original_language": "cn",
      "original_title": "愛情夢幻號",
      "title": "Fascination Amour",
      "vote_count": 5,
      "year": 1999
+    },
+    {
+     "id": 1283671,
+     "original_language": "fr",
+     "original_title": "Amour Apocalypse",
+     "title": "Peak Everything",
+     "vote_count": 17,
+     "year": 2025
     }
    ],
    "results": [
@@ -4903,7 +4874,7 @@
      "original_language": "fr",
      "original_title": "Amour",
      "title": "Amour",
-     "vote_count": 1860,
+     "vote_count": 1866,
      "year": 2012
     },
     {
@@ -4931,10 +4902,10 @@
      "year": 1970
     }
    ],
-   "total": 2543
+   "total": 2548
   },
   "autochtonies des ameriques": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [],
    "total": 0
@@ -5144,7 +5115,7 @@
    "total": 1
   },
   "benny s video": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -5152,14 +5123,14 @@
      "original_language": "de",
      "original_title": "Benny's Video",
      "title": "Benny's Video",
-     "vote_count": 415,
+     "vote_count": 421,
      "year": 1992
     }
    ],
    "total": 1
   },
   "bitter christmas": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -5167,21 +5138,21 @@
      "original_language": "es",
      "original_title": "Amarga Navidad",
      "title": "Bitter Christmas",
-     "vote_count": 175,
+     "vote_count": 178,
      "year": 2026
     }
    ],
    "total": 1
   },
   "blind chance": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 22881,
      "original_language": "en",
      "original_title": "The Blind Side",
      "title": "The Blind Side",
-     "vote_count": 7150,
+     "vote_count": 7159,
      "year": 2009
     },
     {
@@ -5207,7 +5178,7 @@
      "original_language": "pl",
      "original_title": "Przypadek",
      "title": "Blind Chance",
-     "vote_count": 262,
+     "vote_count": 265,
      "year": 1987
     },
     {
@@ -5222,7 +5193,7 @@
    "total": 5
   },
   "blissfully yours": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -5269,7 +5240,7 @@
    "total": 3
   },
   "cache": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 1750890,
@@ -5318,7 +5289,7 @@
      "original_language": "fr",
      "original_title": "Caché",
      "title": "Caché",
-     "vote_count": 1350,
+     "vote_count": 1357,
      "year": 2005
     },
     {
@@ -5349,7 +5320,7 @@
    "total": 82
   },
   "camera buff": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -5357,14 +5328,14 @@
      "original_language": "pl",
      "original_title": "Amator",
      "title": "Camera Buff",
-     "vote_count": 205,
+     "vote_count": 207,
      "year": 1979
     }
    ],
    "total": 1
   },
   "cameron winter at carnegie hall": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -5666,7 +5637,7 @@
    "total": 10
   },
   "code unknown": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -5674,7 +5645,7 @@
      "original_language": "fr",
      "original_title": "Code inconnu",
      "title": "Code Unknown",
-     "vote_count": 298,
+     "vote_count": 302,
      "year": 2000
     }
    ],
@@ -5696,7 +5667,7 @@
    "total": 1
   },
   "cutting through rocks": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -5726,7 +5697,7 @@
    "total": 1
   },
   "danton": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 1718711,
@@ -5775,7 +5746,7 @@
      "original_language": "fr",
      "original_title": "Danton",
      "title": "Danton",
-     "vote_count": 184,
+     "vote_count": 185,
      "year": 1983
     },
     {
@@ -5806,7 +5777,7 @@
    "total": 33
   },
   "das schloß": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 383017,
@@ -5902,7 +5873,7 @@
    "total": 2
   },
   "david lynch s dune": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 1442083,
@@ -5917,7 +5888,7 @@
    "total": 1
   },
   "david lynch s dune|1984": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [],
    "total": 0
@@ -5953,7 +5924,7 @@
    "total": 1
   },
   "death and new literary experience": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [],
    "total": 0
@@ -5999,14 +5970,22 @@
    "total": 4
   },
   "dekalog": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 118663,
      "original_language": "pl",
      "original_title": "Dekalog, trzy",
      "title": "Decalogue III",
-     "vote_count": 168,
+     "vote_count": 169,
+     "year": 1989
+    },
+    {
+     "id": 118668,
+     "original_language": "pl",
+     "original_title": "Dekalog, siedem",
+     "title": "Decalogue VII",
+     "vote_count": 149,
      "year": 1989
     },
     {
@@ -6014,7 +5993,7 @@
      "original_language": "pl",
      "original_title": "Dekalog, cztery",
      "title": "Decalogue IV",
-     "vote_count": 167,
+     "vote_count": 168,
      "year": 1989
     },
     {
@@ -6026,19 +6005,11 @@
      "year": 1989
     },
     {
-     "id": 51108,
+     "id": 51111,
      "original_language": "pl",
-     "original_title": "Dekalog, dwa",
-     "title": "Decalogue II",
-     "vote_count": 207,
-     "year": 1989
-    },
-    {
-     "id": 118668,
-     "original_language": "pl",
-     "original_title": "Dekalog, siedem",
-     "title": "Decalogue VII",
-     "vote_count": 149,
+     "original_title": "Dekalog, osiem",
+     "title": "Decalogue VIII",
+     "vote_count": 145,
      "year": 1989
     }
    ],
@@ -6055,14 +6026,22 @@
    "total": 24
   },
   "dekalog|1989": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 118663,
      "original_language": "pl",
      "original_title": "Dekalog, trzy",
      "title": "Decalogue III",
-     "vote_count": 168,
+     "vote_count": 169,
+     "year": 1989
+    },
+    {
+     "id": 118668,
+     "original_language": "pl",
+     "original_title": "Dekalog, siedem",
+     "title": "Decalogue VII",
+     "vote_count": 149,
      "year": 1989
     },
     {
@@ -6070,7 +6049,7 @@
      "original_language": "pl",
      "original_title": "Dekalog, cztery",
      "title": "Decalogue IV",
-     "vote_count": 167,
+     "vote_count": 168,
      "year": 1989
     },
     {
@@ -6082,19 +6061,11 @@
      "year": 1989
     },
     {
-     "id": 51108,
+     "id": 51111,
      "original_language": "pl",
-     "original_title": "Dekalog, dwa",
-     "title": "Decalogue II",
-     "vote_count": 207,
-     "year": 1989
-    },
-    {
-     "id": 118668,
-     "original_language": "pl",
-     "original_title": "Dekalog, siedem",
-     "title": "Decalogue VII",
-     "vote_count": 149,
+     "original_title": "Dekalog, osiem",
+     "title": "Decalogue VIII",
+     "vote_count": 145,
      "year": 1989
     }
    ],
@@ -6174,7 +6145,7 @@
    "total": 124
   },
   "die rebellion": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 170825,
@@ -6189,7 +6160,7 @@
      "original_language": "en",
      "original_title": "The Darkest Minds",
      "title": "The Darkest Minds",
-     "vote_count": 3007,
+     "vote_count": 3010,
      "year": 2018
     },
     {
@@ -6197,7 +6168,7 @@
      "original_language": "en",
      "original_title": "Defiance",
      "title": "Defiance",
-     "vote_count": 2014,
+     "vote_count": 2020,
      "year": 2008
     },
     {
@@ -6238,7 +6209,7 @@
    "total": 14
   },
   "die rebellion|1993": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -6339,14 +6310,14 @@
    "total": 0
   },
   "dune": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 1170608,
      "original_language": "en",
      "original_title": "Dune: Part Three",
      "title": "Dune: Part Three",
-     "vote_count": 16,
+     "vote_count": 219,
      "year": 2026
     },
     {
@@ -6354,7 +6325,7 @@
      "original_language": "en",
      "original_title": "Dune: Part Two",
      "title": "Dune: Part Two",
-     "vote_count": 9217,
+     "vote_count": 9318,
      "year": 2024
     },
     {
@@ -6362,16 +6333,8 @@
      "original_language": "fr",
      "original_title": "Anatomie d'une chute",
      "title": "Anatomy of a Fall",
-     "vote_count": 3645,
+     "vote_count": 3668,
      "year": 2023
-    },
-    {
-     "id": 881460,
-     "original_language": "en",
-     "original_title": "Planet Dune",
-     "title": "Planet Dune",
-     "vote_count": 74,
-     "year": 2021
     },
     {
      "id": 271683,
@@ -6380,6 +6343,14 @@
      "title": "The Dune",
      "vote_count": 21,
      "year": 2014
+    },
+    {
+     "id": 881460,
+     "original_language": "en",
+     "original_title": "Planet Dune",
+     "title": "Planet Dune",
+     "vote_count": 75,
+     "year": 2021
     }
    ],
    "results": [
@@ -6388,7 +6359,7 @@
      "original_language": "en",
      "original_title": "Dune",
      "title": "Dune",
-     "vote_count": 16197,
+     "vote_count": 16315,
      "year": 2021
     },
     {
@@ -6396,7 +6367,7 @@
      "original_language": "en",
      "original_title": "Dune",
      "title": "Dune",
-     "vote_count": 3670,
+     "vote_count": 3680,
      "year": 1984
     },
     {
@@ -6416,40 +6387,42 @@
      "year": 1989
     }
    ],
-   "total": 1148
+   "total": 1156
   },
   "dune part three": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
-   "loose": [],
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
+   "loose": [
+    {
+     "id": 1880951,
+     "original_language": "en",
+     "original_title": "The Making of Dune: Part Three",
+     "title": "The Making of Dune: Part Three",
+     "vote_count": 0,
+     "year": 2026
+    },
+    {
+     "id": 1877852,
+     "original_language": "en",
+     "original_title": "On Set of Dune: Part Three",
+     "title": "On Set of Dune: Part Three",
+     "vote_count": 0,
+     "year": 2026
+    }
+   ],
    "results": [
     {
      "id": 1170608,
      "original_language": "en",
      "original_title": "Dune: Part Three",
      "title": "Dune: Part Three",
-     "vote_count": 18,
+     "vote_count": 215,
      "year": 2026
     }
    ],
-   "total": 1
-  },
-  "dune part two": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
-   "loose": [],
-   "results": [
-    {
-     "id": 693134,
-     "original_language": "en",
-     "original_title": "Dune: Part Two",
-     "title": "Dune: Part Two",
-     "vote_count": 9219,
-     "year": 2024
-    }
-   ],
-   "total": 1
+   "total": 3
   },
   "ea": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 1188276,
@@ -6502,7 +6475,7 @@
      "year": 2026
     }
    ],
-   "total": 7960
+   "total": 7969
   },
   "elf": {
    "fetched_at": "2026-12-16T21:47:32.055614+00:00",
@@ -6657,7 +6630,7 @@
    "total": 9
   },
   "f for fake": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 722291,
@@ -6682,7 +6655,7 @@
      "original_language": "fr",
      "original_title": "Vérités et Mensonges",
      "title": "F for Fake",
-     "vote_count": 397,
+     "vote_count": 400,
      "year": 1973
     }
    ],
@@ -6761,7 +6734,7 @@
    "total": 9
   },
   "fatherland": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 637144,
@@ -6807,10 +6780,10 @@
    "results": [
     {
      "id": 1437696,
-     "original_language": "pl",
+     "original_language": "en",
      "original_title": "Fatherland",
      "title": "Fatherland",
-     "vote_count": 107,
+     "vote_count": 119,
      "year": 2026
     },
     {
@@ -6959,7 +6932,7 @@
    "total": 2
   },
   "fjord": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 16336,
@@ -7008,7 +6981,7 @@
      "original_language": "ro",
      "original_title": "Fjord",
      "title": "Fjord",
-     "vote_count": 226,
+     "vote_count": 250,
      "year": 2026
     },
     {
@@ -7206,7 +7179,7 @@
    "total": 1
   },
   "funny games": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 371286,
@@ -7223,7 +7196,7 @@
      "original_language": "de",
      "original_title": "Funny Games",
      "title": "Funny Games",
-     "vote_count": 2249,
+     "vote_count": 2256,
      "year": 1997
     },
     {
@@ -7231,21 +7204,21 @@
      "original_language": "en",
      "original_title": "Funny Games",
      "title": "Funny Games",
-     "vote_count": 2411,
+     "vote_count": 2419,
      "year": 2008
     }
    ],
    "total": 3
   },
   "funny games u s": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 8461,
      "original_language": "en",
      "original_title": "Funny Games",
      "title": "Funny Games",
-     "vote_count": 2411,
+     "vote_count": 2419,
      "year": 2008
     }
    ],
@@ -7253,14 +7226,14 @@
    "total": 1
   },
   "funny games u s|2007": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 8461,
      "original_language": "en",
      "original_title": "Funny Games",
      "title": "Funny Games",
-     "vote_count": 2411,
+     "vote_count": 2419,
      "year": 2008
     }
    ],
@@ -7268,7 +7241,7 @@
    "total": 1
   },
   "gauche the cellist": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -7345,7 +7318,7 @@
    "total": 2
   },
   "goodbye south goodbye": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -7360,7 +7333,7 @@
    "total": 1
   },
   "goodbye south goodbye|1996": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -7375,7 +7348,7 @@
    "total": 1
   },
   "grave of the fireflies": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 1684305,
@@ -7408,14 +7381,14 @@
      "original_language": "ja",
      "original_title": "火垂るの墓",
      "title": "Grave of the Fireflies",
-     "vote_count": 7038,
+     "vote_count": 7056,
      "year": 1988
     }
    ],
    "total": 4
   },
   "happy end": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 1043432,
@@ -7440,7 +7413,7 @@
      "original_language": "fr",
      "original_title": "Happy End",
      "title": "Happy End",
-     "vote_count": 447,
+     "vote_count": 450,
      "year": 2017
     },
     {
@@ -7448,7 +7421,7 @@
      "original_language": "ko",
      "original_title": "해피 엔드",
      "title": "Happy End",
-     "vote_count": 79,
+     "vote_count": 80,
      "year": 1999
     },
     {
@@ -7576,20 +7549,20 @@
      "original_language": "de",
      "original_title": "Happy End?!",
      "title": "Happy End?!",
-     "vote_count": 11,
+     "vote_count": 12,
      "year": 2015
     }
    ],
    "total": 147
   },
   "haruspex": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [],
    "total": 0
   },
   "haruspex|2026": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [],
    "total": 0
@@ -7675,7 +7648,7 @@
    "total": 10
   },
   "i play rocky": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -7683,91 +7656,11 @@
      "original_language": "en",
      "original_title": "I Play Rocky",
      "title": "I Play Rocky",
-     "vote_count": 131,
+     "vote_count": 196,
      "year": 2026
     }
    ],
    "total": 1
-  },
-  "i swear": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
-   "loose": [
-    {
-     "id": 31981,
-     "original_language": "en",
-     "original_title": "Jim Jefferies: I Swear to God",
-     "title": "Jim Jefferies: I Swear to God",
-     "vote_count": 97,
-     "year": 2009
-    },
-    {
-     "id": 342726,
-     "original_language": "en",
-     "original_title": "I Swear I Was There",
-     "title": "I Swear I Was There",
-     "vote_count": 2,
-     "year": 2001
-    },
-    {
-     "id": 529158,
-     "original_language": "en",
-     "original_title": "Tom Stade: I Swear",
-     "title": "Tom Stade: I Swear",
-     "vote_count": 3,
-     "year": 2018
-    },
-    {
-     "id": 701959,
-     "original_language": "en",
-     "original_title": "Tourettes: I Swear I Can Sing",
-     "title": "Tourettes: I Swear I Can Sing",
-     "vote_count": 0,
-     "year": 2011
-    },
-    {
-     "id": 1120963,
-     "original_language": "en",
-     "original_title": "Tom Stade: I Swear To...",
-     "title": "Tom Stade: I Swear To...",
-     "vote_count": 0,
-     "year": 2019
-    }
-   ],
-   "results": [
-    {
-     "id": 1317149,
-     "original_language": "en",
-     "original_title": "I Swear",
-     "title": "I Swear",
-     "vote_count": 724,
-     "year": 2025
-    },
-    {
-     "id": 1409966,
-     "original_language": "zh",
-     "original_title": "7天",
-     "title": "I Swear",
-     "vote_count": 4,
-     "year": 2025
-    },
-    {
-     "id": 1044736,
-     "original_language": "fr",
-     "original_title": "Je le jure",
-     "title": "I Swear",
-     "vote_count": 41,
-     "year": 2025
-    },
-    {
-     "id": 1862923,
-     "original_language": "en",
-     "original_title": "j'ai juré",
-     "title": "i swear",
-     "vote_count": 0,
-     "year": null
-    }
-   ],
-   "total": 27
   },
   "it s a wonderful life": {
    "fetched_at": "2026-12-12T15:38:57.954082+00:00",
@@ -7882,7 +7775,7 @@
    "total": 2
   },
   "jinushi maiko death and new literary experience": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [],
    "total": 0
@@ -7903,7 +7796,7 @@
    "total": 1
   },
   "katyn": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 1170340,
@@ -7952,7 +7845,7 @@
      "original_language": "pl",
      "original_title": "Katyń",
      "title": "Katyn",
-     "vote_count": 302,
+     "vote_count": 303,
      "year": 2007
     },
     {
@@ -7970,9 +7863,17 @@
      "title": "Katyń",
      "vote_count": 0,
      "year": 2008
+    },
+    {
+     "id": 1874463,
+     "original_language": "pl",
+     "original_title": "Katyń",
+     "title": "Katyń",
+     "vote_count": 0,
+     "year": null
     }
    ],
-   "total": 19
+   "total": 20
   },
   "ken russell s the devils": {
    "fetched_at": "2026-12-16T06:37:03.046936+00:00",
@@ -8005,7 +7906,7 @@
    "total": 1
   },
   "kids in the hall brain candy": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -8013,14 +7914,14 @@
      "original_language": "en",
      "original_title": "Kids in the Hall: Brain Candy",
      "title": "Kids in the Hall: Brain Candy",
-     "vote_count": 95,
+     "vote_count": 96,
      "year": 1996
     }
    ],
    "total": 1
   },
   "korczak": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 267896,
@@ -8052,7 +7953,7 @@
    "total": 3
   },
   "l innocente": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 212933,
@@ -8075,7 +7976,7 @@
      "original_language": "fr",
      "original_title": "L'Innocent",
      "title": "The Innocent",
-     "vote_count": 387,
+     "vote_count": 388,
      "year": 2022
     },
     {
@@ -8091,7 +7992,7 @@
      "original_language": "en",
      "original_title": "Roman J. Israel, Esq.",
      "title": "Roman J. Israel, Esq.",
-     "vote_count": 1454,
+     "vote_count": 1456,
      "year": 2017
     }
    ],
@@ -8101,7 +8002,7 @@
      "original_language": "it",
      "original_title": "L'innocente",
      "title": "The Innocent",
-     "vote_count": 135,
+     "vote_count": 136,
      "year": 1976
     },
     {
@@ -8148,14 +8049,14 @@
    "total": 3
   },
   "labyrinth": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 1417,
      "original_language": "es",
      "original_title": "El laberinto del fauno",
      "title": "Pan's Labyrinth",
-     "vote_count": 11999,
+     "vote_count": 12030,
      "year": 2006
     },
     {
@@ -8163,7 +8064,7 @@
      "original_language": "de",
      "original_title": "Im Labyrinth des Schweigens",
      "title": "Labyrinth of Lies",
-     "vote_count": 625,
+     "vote_count": 626,
      "year": 2014
     },
     {
@@ -8179,7 +8080,7 @@
      "original_language": "it",
      "original_title": "L'uomo del labirinto",
      "title": "Into the Labyrinth",
-     "vote_count": 545,
+     "vote_count": 547,
      "year": 2019
     }
    ],
@@ -8189,7 +8090,7 @@
      "original_language": "en",
      "original_title": "Labyrinth",
      "title": "Labyrinth",
-     "vote_count": 2940,
+     "vote_count": 2948,
      "year": 1986
     },
     {
@@ -8316,19 +8217,19 @@
    "total": 261
   },
   "lemminge": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [],
    "total": 0
   },
   "lemminge|1979": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [],
    "total": 0
   },
   "lemmings": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 184771,
@@ -8408,7 +8309,7 @@
    "total": 12
   },
   "lemmings|1979": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [],
    "total": 0
@@ -8469,88 +8370,8 @@
    ],
    "total": 26
   },
-  "man of iron": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
-   "loose": [
-    {
-     "id": 169934,
-     "original_language": "ja",
-     "original_title": "アイアンマン：ライズ・オブ・テクノヴォア",
-     "title": "Iron Man: Rise of Technovore",
-     "vote_count": 245,
-     "year": 2013
-    },
-    {
-     "id": 942337,
-     "original_language": "en",
-     "original_title": "The Man of Iron",
-     "title": "The Man of Iron",
-     "vote_count": 0,
-     "year": 1914
-    },
-    {
-     "id": 101803,
-     "original_language": "en",
-     "original_title": "Sam Peckinpah: Man of Iron",
-     "title": "Sam Peckinpah: Man of Iron",
-     "vote_count": 8,
-     "year": 1993
-    },
-    {
-     "id": 965259,
-     "original_language": "en",
-     "original_title": "A Man of Iron",
-     "title": "A Man of Iron",
-     "vote_count": 1,
-     "year": 1925
-    },
-    {
-     "id": 37113,
-     "original_language": "en",
-     "original_title": "David Knight: Iron Man of Enduro",
-     "title": "David Knight: Iron Man of Enduro",
-     "vote_count": 3,
-     "year": 2004
-    }
-   ],
-   "results": [
-    {
-     "id": 357503,
-     "original_language": "en",
-     "original_title": "Man of Iron",
-     "title": "Man of Iron",
-     "vote_count": 3,
-     "year": 1935
-    },
-    {
-     "id": 92679,
-     "original_language": "zh",
-     "original_title": "仇連環",
-     "title": "Man of Iron",
-     "vote_count": 20,
-     "year": 1972
-    },
-    {
-     "id": 225,
-     "original_language": "pl",
-     "original_title": "Człowiek z żelaza",
-     "title": "Man of Iron",
-     "vote_count": 96,
-     "year": 1981
-    },
-    {
-     "id": 563213,
-     "original_language": "en",
-     "original_title": "Man of Iron",
-     "title": "Man of Iron",
-     "vote_count": 0,
-     "year": 2011
-    }
-   ],
-   "total": 17
-  },
   "marketa lazarova": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -8558,14 +8379,14 @@
      "original_language": "cs",
      "original_title": "Marketa Lazarová",
      "title": "Marketa Lazarová",
-     "vote_count": 170,
+     "vote_count": 171,
      "year": 1967
     }
    ],
    "total": 1
   },
   "meet me in st louis": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 314928,
@@ -8590,7 +8411,7 @@
      "original_language": "en",
      "original_title": "Meet Me in St. Louis",
      "title": "Meet Me in St. Louis",
-     "vote_count": 453,
+     "vote_count": 455,
      "year": 1944
     },
     {
@@ -8773,7 +8594,7 @@
    "total": 66
   },
   "mississippi triangle": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -8796,7 +8617,7 @@
    "total": 2
   },
   "monty python s the meaning of life": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 207235,
@@ -8813,14 +8634,14 @@
      "original_language": "en",
      "original_title": "Monty Python's The Meaning of Life",
      "title": "Monty Python's The Meaning of Life",
-     "vote_count": 2233,
+     "vote_count": 2241,
      "year": 1983
     }
    ],
    "total": 2
   },
   "morvern callar": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -8828,14 +8649,14 @@
      "original_language": "en",
      "original_title": "Morvern Callar",
      "title": "Morvern Callar",
-     "vote_count": 203,
+     "vote_count": 207,
      "year": 2002
     }
    ],
    "total": 1
   },
   "my brother s wedding": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 127074,
@@ -8859,7 +8680,7 @@
    "total": 2
   },
   "my brother s wedding|1983": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -8898,7 +8719,7 @@
    "total": 2
   },
   "my neighbors the yamadas": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -8906,7 +8727,7 @@
      "original_language": "ja",
      "original_title": "ホーホケキョ となりの山田くん",
      "title": "My Neighbors the Yamadas",
-     "vote_count": 645,
+     "vote_count": 647,
      "year": 1999
     }
    ],
@@ -8928,14 +8749,22 @@
    "total": 1
   },
   "new york new york": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
+    {
+     "id": 1458099,
+     "original_language": "en",
+     "original_title": "The Only Living Pickpocket in New York",
+     "title": "The Only Living Pickpocket in New York",
+     "vote_count": 64,
+     "year": 2026
+    },
     {
      "id": 772,
      "original_language": "en",
      "original_title": "Home Alone 2: Lost in New York",
      "title": "Home Alone 2: Lost in New York",
-     "vote_count": 11159,
+     "vote_count": 11215,
      "year": 1992
     },
     {
@@ -8943,7 +8772,7 @@
      "original_language": "en",
      "original_title": "Gangs of New York",
      "title": "Gangs of New York",
-     "vote_count": 7594,
+     "vote_count": 7610,
      "year": 2002
     },
     {
@@ -8951,7 +8780,7 @@
      "original_language": "en",
      "original_title": "Escape from New York",
      "title": "Escape from New York",
-     "vote_count": 3761,
+     "vote_count": 3773,
      "year": 1981
     },
     {
@@ -8959,16 +8788,8 @@
      "original_language": "fr",
      "original_title": "Miraculous World : New York, les héros unis",
      "title": "Miraculous World: New York, United HeroeZ",
-     "vote_count": 1140,
+     "vote_count": 1141,
      "year": 2020
-    },
-    {
-     "id": 4960,
-     "original_language": "en",
-     "original_title": "Synecdoche, New York",
-     "title": "Synecdoche, New York",
-     "vote_count": 1729,
-     "year": 2008
     }
    ],
    "results": [
@@ -8977,11 +8798,11 @@
      "original_language": "en",
      "original_title": "New York, New York",
      "title": "New York, New York",
-     "vote_count": 533,
+     "vote_count": 536,
      "year": 1977
     }
    ],
-   "total": 1540
+   "total": 1537
   },
   "night": {
    "fetched_at": "2026-12-15T10:52:05.963332+00:00",
@@ -9031,7 +8852,7 @@
    "total": 10000
   },
   "no end": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 12901,
@@ -9080,7 +8901,7 @@
      "original_language": "pl",
      "original_title": "Bez końca",
      "title": "No End",
-     "vote_count": 128,
+     "vote_count": 130,
      "year": 1985
     },
     {
@@ -9349,7 +9170,7 @@
    "total": 409
   },
   "once upon a time in harlem": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -9357,14 +9178,14 @@
      "original_language": "en",
      "original_title": "Once Upon a Time in Harlem",
      "title": "Once Upon a Time in Harlem",
-     "vote_count": 4,
+     "vote_count": 6,
      "year": 2026
     }
    ],
    "total": 1
   },
   "only yesterday": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 290404,
@@ -9405,7 +9226,7 @@
      "original_language": "ja",
      "original_title": "おもひでぽろぽろ",
      "title": "Only Yesterday",
-     "vote_count": 1323,
+     "vote_count": 1327,
      "year": 1991
     },
     {
@@ -9444,7 +9265,7 @@
    "total": 9
   },
   "paper tiger": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 625128,
@@ -9493,7 +9314,7 @@
      "original_language": "en",
      "original_title": "Paper Tiger",
      "title": "Paper Tiger",
-     "vote_count": 80,
+     "vote_count": 131,
      "year": 2026
     },
     {
@@ -9540,7 +9361,7 @@
    "total": 15
   },
   "pom poko": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -9548,7 +9369,7 @@
      "original_language": "ja",
      "original_title": "平成狸合戦ぽんぽこ",
      "title": "Pom Poko",
-     "vote_count": 1276,
+     "vote_count": 1279,
      "year": 1994
     }
    ],
@@ -9658,21 +9479,6 @@
    ],
    "total": 24
   },
-  "put your soul on your hand and walk": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
-   "loose": [],
-   "results": [
-    {
-     "id": 1465560,
-     "original_language": "fr",
-     "original_title": "Put your soul on your hand and walk",
-     "title": "Put Your Soul on Your Hand and Walk",
-     "vote_count": 31,
-     "year": 2025
-    }
-   ],
-   "total": 1
-  },
   "raise the red lantern": {
    "fetched_at": "2026-12-12T15:38:57.954082+00:00",
    "loose": [],
@@ -9728,7 +9534,7 @@
    "total": 2
   },
   "rex a dinosaur s story": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 18890,
@@ -9934,53 +9740,6 @@
    ],
    "total": 239
   },
-  "rough treatment": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
-   "loose": [
-    {
-     "id": 418937,
-     "original_language": "en",
-     "original_title": "Resnick: Rough Treatment",
-     "title": "Resnick: Rough Treatment",
-     "vote_count": 0,
-     "year": 1993
-    },
-    {
-     "id": 42199,
-     "original_language": "pl",
-     "original_title": "Bez znieczulenia",
-     "title": "Without Anesthesia",
-     "vote_count": 20,
-     "year": 1978
-    }
-   ],
-   "results": [
-    {
-     "id": 227695,
-     "original_language": "en",
-     "original_title": "Rough Treatment",
-     "title": "Rough Treatment",
-     "vote_count": 2,
-     "year": 2000
-    }
-   ],
-   "total": 3
-  },
-  "rough treatment|1978": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
-   "loose": [
-    {
-     "id": 42199,
-     "original_language": "pl",
-     "original_title": "Bez znieczulenia",
-     "title": "Without Anesthesia",
-     "vote_count": 20,
-     "year": 1978
-    }
-   ],
-   "results": [],
-   "total": 1
-  },
   "shaun the sheep the beast of mossy bottom": {
    "fetched_at": "2026-12-12T06:35:18.318733+00:00",
    "loose": [],
@@ -10003,7 +9762,7 @@
    "total": 0
   },
   "simone barbes or virtue": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -10011,7 +9770,7 @@
      "original_language": "fr",
      "original_title": "Simone Barbès ou La Vertu",
      "title": "Simone Barbès or Virtue",
-     "vote_count": 24,
+     "vote_count": 25,
      "year": 1980
     }
    ],
@@ -10309,7 +10068,7 @@
    "total": 0
   },
   "take me home": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 50725,
@@ -10374,7 +10133,7 @@
      "original_language": "th",
      "original_title": "สุขสันต์วันกลับบ้าน",
      "title": "Take Me Home",
-     "vote_count": 18,
+     "vote_count": 19,
      "year": 2016
     },
     {
@@ -10516,7 +10275,7 @@
    "total": 0
   },
   "that day on the beach": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -10524,7 +10283,7 @@
      "original_language": "zh",
      "original_title": "海灘的一天",
      "title": "That Day, on the Beach",
-     "vote_count": 64,
+     "vote_count": 65,
      "year": 1983
     }
    ],
@@ -10595,7 +10354,7 @@
    "total": 70
   },
   "the big lebowski": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 763400,
@@ -10612,7 +10371,7 @@
      "original_language": "en",
      "original_title": "The Big Lebowski",
      "title": "The Big Lebowski",
-     "vote_count": 12939,
+     "vote_count": 12969,
      "year": 1998
     }
    ],
@@ -10699,30 +10458,30 @@
    "total": 331
   },
   "the castle": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
-    {
-     "id": 10515,
-     "original_language": "ja",
-     "original_title": "天空の城ラピュタ",
-     "title": "Castle in the Sky",
-     "vote_count": 4927,
-     "year": 1986
-    },
     {
      "id": 2100,
      "original_language": "en",
      "original_title": "The Last Castle",
      "title": "The Last Castle",
-     "vote_count": 1530,
+     "vote_count": 1534,
      "year": 2001
+    },
+    {
+     "id": 10515,
+     "original_language": "ja",
+     "original_title": "天空の城ラピュタ",
+     "title": "Castle in the Sky",
+     "vote_count": 4941,
+     "year": 1986
     },
     {
      "id": 336000,
      "original_language": "en",
      "original_title": "The Glass Castle",
      "title": "The Glass Castle",
-     "vote_count": 934,
+     "vote_count": 935,
      "year": 2017
     },
     {
@@ -10730,7 +10489,7 @@
      "original_language": "ja",
      "original_title": "ルパン三世 カリオストロの城",
      "title": "The Castle of Cagliostro",
-     "vote_count": 1209,
+     "vote_count": 1212,
      "year": 1979
     },
     {
@@ -10748,7 +10507,7 @@
      "original_language": "en",
      "original_title": "The Castle",
      "title": "The Castle",
-     "vote_count": 248,
+     "vote_count": 249,
      "year": 1997
     },
     {
@@ -10776,7 +10535,7 @@
      "year": 2022
     }
    ],
-   "total": 393
+   "total": 394
   },
   "the christophers": {
    "fetched_at": "2026-12-16T21:47:32.055614+00:00",
@@ -10835,7 +10594,7 @@
    "total": 3
   },
   "the day she returns": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -10850,7 +10609,7 @@
    "total": 1
   },
   "the day she returns|2026": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -11081,7 +10840,7 @@
    "total": 151
   },
   "the double life of veronique": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -11089,7 +10848,7 @@
      "original_language": "fr",
      "original_title": "La Double Vie de Véronique",
      "title": "The Double Life of Véronique",
-     "vote_count": 946,
+     "vote_count": 953,
      "year": 1991
     }
    ],
@@ -11212,7 +10971,7 @@
    "total": 2
   },
   "the history of concrete": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -11220,7 +10979,7 @@
      "original_language": "en",
      "original_title": "The History of Concrete",
      "title": "The History of Concrete",
-     "vote_count": 31,
+     "vote_count": 39,
      "year": 2026
     }
    ],
@@ -11315,7 +11074,7 @@
    "total": 42
   },
   "the king and the mockingbird": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -11447,23 +11206,8 @@
    ],
    "total": 2
   },
-  "the maids of wilko": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
-   "loose": [],
-   "results": [
-    {
-     "id": 117483,
-     "original_language": "pl",
-     "original_title": "Panny z Wilka",
-     "title": "The Maids of Wilko",
-     "vote_count": 33,
-     "year": 1979
-    }
-   ],
-   "total": 1
-  },
   "the misfits": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 292810,
@@ -11512,7 +11256,7 @@
      "original_language": "en",
      "original_title": "The Misfits",
      "title": "The Misfits",
-     "vote_count": 464,
+     "vote_count": 466,
      "year": 1961
     },
     {
@@ -11520,7 +11264,7 @@
      "original_language": "en",
      "original_title": "The Misfits",
      "title": "The Misfits",
-     "vote_count": 550,
+     "vote_count": 551,
      "year": 2021
     },
     {
@@ -11622,14 +11366,14 @@
    "total": 5
   },
   "the piano": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 1791,
      "original_language": "fr",
      "original_title": "La Pianiste",
      "title": "The Piano Teacher",
-     "vote_count": 1396,
+     "vote_count": 1406,
      "year": 2001
     },
     {
@@ -11639,14 +11383,6 @@
      "title": "The Piano Lesson",
      "vote_count": 105,
      "year": 2024
-    },
-    {
-     "id": 1313144,
-     "original_language": "fr",
-     "original_title": "L'Accident de piano",
-     "title": "The Piano Accident",
-     "vote_count": 253,
-     "year": 2025
     },
     {
      "id": 59298,
@@ -11661,8 +11397,16 @@
      "original_language": "fr",
      "original_title": "Tirez sur le pianiste",
      "title": "Shoot the Piano Player",
-     "vote_count": 465,
+     "vote_count": 467,
      "year": 1960
+    },
+    {
+     "id": 170934,
+     "original_language": "en",
+     "original_title": "The Piano Lesson",
+     "title": "The Piano Lesson",
+     "vote_count": 8,
+     "year": 1995
     }
    ],
    "results": [
@@ -11671,7 +11415,7 @@
      "original_language": "en",
      "original_title": "The Piano",
      "title": "The Piano",
-     "vote_count": 1735,
+     "vote_count": 1741,
      "year": 1993
     },
     {
@@ -11710,7 +11454,7 @@
    "total": 198
   },
   "the piano teacher": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 1730179,
@@ -11727,7 +11471,7 @@
      "original_language": "fr",
      "original_title": "La Pianiste",
      "title": "The Piano Teacher",
-     "vote_count": 1396,
+     "vote_count": 1406,
      "year": 2001
     },
     {
@@ -11769,7 +11513,7 @@
    "total": 0
   },
   "the rebellion": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 17101,
@@ -11808,7 +11552,7 @@
      "original_language": "ja",
      "original_title": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語",
      "title": "Puella Magi Madoka Magica the Movie -Rebellion-",
-     "vote_count": 227,
+     "vote_count": 229,
      "year": 2013
     }
    ],
@@ -11822,10 +11566,10 @@
      "year": 2025
     }
    ],
-   "total": 101
+   "total": 102
   },
   "the rebellion|1993": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -11840,7 +11584,7 @@
    "total": 1
   },
   "the recovery channel": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -11870,7 +11614,7 @@
    "total": 1
   },
   "the seventh continent": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 302874,
@@ -11887,7 +11631,7 @@
      "original_language": "de",
      "original_title": "Der siebente Kontinent",
      "title": "The Seventh Continent",
-     "vote_count": 383,
+     "vote_count": 386,
      "year": 1989
     },
     {
@@ -11974,7 +11718,7 @@
    "total": 77
   },
   "the story of yanagawa waterways": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -11982,14 +11726,14 @@
      "original_language": "ja",
      "original_title": "柳川堀割物語",
      "title": "The Story of Yanagawa Waterways",
-     "vote_count": 10,
+     "vote_count": 11,
      "year": 1987
     }
    ],
    "total": 1
   },
   "the tale of the princess kaguya": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 332406,
@@ -12006,14 +11750,14 @@
      "original_language": "ja",
      "original_title": "かぐや姫の物語",
      "title": "The Tale of The Princess Kaguya",
-     "vote_count": 2101,
+     "vote_count": 2107,
      "year": 2013
     }
    ],
    "total": 2
   },
   "the tales of hoffmann": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 478888,
@@ -12093,7 +11837,7 @@
    "total": 15
   },
   "the white ribbon": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -12101,7 +11845,7 @@
      "original_language": "de",
      "original_title": "Das weiße Band – Eine deutsche Kindergeschichte",
      "title": "The White Ribbon",
-     "vote_count": 1214,
+     "vote_count": 1221,
      "year": 2009
     },
     {
@@ -12116,7 +11860,7 @@
    "total": 2
   },
   "three colors blue": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -12124,14 +11868,14 @@
      "original_language": "fr",
      "original_title": "Trois couleurs : Bleu",
      "title": "Three Colors: Blue",
-     "vote_count": 2009,
+     "vote_count": 2019,
      "year": 1993
     }
    ],
    "total": 1
   },
   "three colors red": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 299176,
@@ -12148,14 +11892,14 @@
      "original_language": "fr",
      "original_title": "Trois couleurs : Rouge",
      "title": "Three Colors: Red",
-     "vote_count": 1651,
+     "vote_count": 1660,
      "year": 1994
     }
    ],
    "total": 2
   },
   "three colors white": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -12163,14 +11907,14 @@
      "original_language": "fr",
      "original_title": "Trois couleurs : Blanc",
      "title": "Three Colors: White",
-     "vote_count": 1420,
+     "vote_count": 1427,
      "year": 1994
     }
    ],
    "total": 1
   },
   "three paths to the lake": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -12185,7 +11929,7 @@
    "total": 1
   },
   "time of the wolf": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [
     {
      "id": 1403109,
@@ -12218,7 +11962,7 @@
      "original_language": "fr",
      "original_title": "Le temps du loup",
      "title": "Time of the Wolf",
-     "vote_count": 229,
+     "vote_count": 232,
      "year": 2003
     },
     {
@@ -12737,7 +12481,7 @@
    "total": 89
   },
   "warren miller s days off": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {
@@ -12746,7 +12490,7 @@
      "original_title": "Warren Miller's Days Off",
      "title": "Warren Miller's Days Off",
      "vote_count": 0,
-     "year": null
+     "year": 2026
     }
    ],
    "total": 1
@@ -13141,7 +12885,7 @@
    "total": 1
   },
   "그녀가 돌아온 날": {
-   "fetched_at": "2026-12-11T06:38:34.373185+00:00",
+   "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
    "results": [
     {

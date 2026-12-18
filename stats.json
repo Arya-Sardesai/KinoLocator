@@ -1,6 +1,6 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-17T18:39:51.845865+00:00",
+ "generated_at": "2026-12-18T06:52:28.585478+00:00",
  "days": 62,
  "first_day": "2026-10-12",
  "last_day": "2026-12-17",
@@ -9,7 +9,7 @@
   "last": "2027-12-21"
  },
  "totals": {
-  "screenings": 1329,
+  "screenings": 1335,
   "films": 400,
   "cinemas": 5
  },
@@ -63,7 +63,7 @@
   },
   "new": {
    "films": 114,
-   "screenings": 748
+   "screenings": 754
   },
   "unknown_year": {
    "films": 95,
@@ -73,7 +73,7 @@
  "languages": [
   {
    "code": "en",
-   "screenings": 727
+   "screenings": 730
   },
   {
    "code": "unknown",
@@ -113,13 +113,13 @@
   },
   {
    "code": "other",
-   "screenings": 123
+   "screenings": 126
   }
  ],
  "formats": [
   {
    "format": "unlisted",
-   "screenings": 994
+   "screenings": 1000
   },
   {
    "format": "DCP",
@@ -204,7 +204,7 @@
   {
    "venue_id": "viff_centre",
    "name": "VIFF Centre",
-   "screenings": 507
+   "screenings": 513
   },
   {
    "venue_id": "cinematheque",
