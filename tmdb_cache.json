@@ -3787,6 +3787,29 @@
   }
  },
  "searches": {
+  "4k restoration": {
+   "fetched_at": "2026-12-22T19:56:37.172178+00:00",
+   "loose": [
+    {
+     "id": 1583268,
+     "original_language": "en",
+     "original_title": "GUMBY (4K RESTORATION)",
+     "title": "GUMBY (4K RESTORATION)",
+     "vote_count": 0,
+     "year": null
+    },
+    {
+     "id": 835178,
+     "original_language": "en",
+     "original_title": "Don't Look Now: 4K Restoration Featurette",
+     "title": "Don't Look Now: 4K Restoration Featurette",
+     "vote_count": 1,
+     "year": 2019
+    }
+   ],
+   "results": [],
+   "total": 2
+  },
   "5 centimeters per second": {
    "fetched_at": "2026-12-19T17:40:21.397988+00:00",
    "loose": [],
@@ -6630,52 +6653,6 @@
    ],
    "total": 3
   },
-  "godzilla minus zero minus color": {
-   "fetched_at": "2026-12-15T10:52:05.963332+00:00",
-   "loose": [
-    {
-     "id": 940721,
-     "original_language": "ja",
-     "original_title": "ゴジラ-1.0",
-     "title": "Godzilla Minus One",
-     "vote_count": 3827,
-     "year": 2023
-    },
-    {
-     "id": 1381071,
-     "original_language": "ja",
-     "original_title": "ゴジラ-0.0",
-     "title": "Godzilla Minus Zero",
-     "vote_count": 365,
-     "year": 2026
-    }
-   ],
-   "results": [],
-   "total": 2
-  },
-  "godzilla minus zero minus color|2026": {
-   "fetched_at": "2026-12-15T10:52:05.963332+00:00",
-   "loose": [
-    {
-     "id": 940721,
-     "original_language": "ja",
-     "original_title": "ゴジラ-1.0",
-     "title": "Godzilla Minus One",
-     "vote_count": 3827,
-     "year": 2023
-    },
-    {
-     "id": 1381071,
-     "original_language": "ja",
-     "original_title": "ゴジラ-0.0",
-     "title": "Godzilla Minus Zero",
-     "vote_count": 365,
-     "year": 2026
-    }
-   ],
-   "results": [],
-   "total": 2
-  },
   "goodbye south goodbye": {
    "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
@@ -6913,6 +6890,12 @@
     }
    ],
    "total": 147
+  },
+  "hard core logo 4k restoration": {
+   "fetched_at": "2026-12-22T19:56:37.172178+00:00",
+   "loose": [],
+   "results": [],
+   "total": 0
   },
   "haruspex": {
    "fetched_at": "2026-12-18T06:41:26.657511+00:00",
@@ -7916,14 +7899,14 @@
    "total": 1537
   },
   "night": {
-   "fetched_at": "2026-12-15T10:52:05.963332+00:00",
+   "fetched_at": "2026-12-22T19:56:37.172178+00:00",
    "loose": [
     {
      "id": 899112,
      "original_language": "en",
      "original_title": "Violent Night",
      "title": "Violent Night",
-     "vote_count": 2778,
+     "vote_count": 2803,
      "year": 2022
     },
     {
@@ -7931,15 +7914,15 @@
      "original_language": "en",
      "original_title": "Violent Night 2",
      "title": "Violent Night 2",
-     "vote_count": 79,
+     "vote_count": 100,
      "year": 2026
     },
     {
-     "id": 1547905,
+     "id": 1629109,
      "original_language": "en",
-     "original_title": "The Night Driver",
-     "title": "The Night Driver",
-     "vote_count": 29,
+     "original_title": "Unholy Night",
+     "title": "Unholy Night",
+     "vote_count": 15,
      "year": 2026
     },
     {
@@ -7947,7 +7930,7 @@
      "original_language": "en",
      "original_title": "One Night Only",
      "title": "One Night Only",
-     "vote_count": 306,
+     "vote_count": 327,
      "year": 2026
     },
     {
@@ -7955,7 +7938,7 @@
      "original_language": "en",
      "original_title": "Game Night",
      "title": "Game Night",
-     "vote_count": 6676,
+     "vote_count": 6697,
      "year": 2018
     }
    ],
@@ -8527,7 +8510,7 @@
    "total": 4
   },
   "primetime": {
-   "fetched_at": "2026-12-15T10:52:05.963332+00:00",
+   "fetched_at": "2026-12-22T19:56:37.172178+00:00",
    "loose": [
     {
      "id": 1791730,
@@ -8576,7 +8559,7 @@
      "original_language": "en",
      "original_title": "Primetime",
      "title": "Primetime",
-     "vote_count": 585,
+     "vote_count": 613,
      "year": 2026
     },
     {
@@ -8837,7 +8820,7 @@
    "total": 1
   },
   "shot with sparky s night": {
-   "fetched_at": "2026-12-15T10:52:05.963332+00:00",
+   "fetched_at": "2026-12-22T19:56:37.172178+00:00",
    "loose": [],
    "results": [],
    "total": 0
@@ -10490,13 +10473,13 @@
    "total": 1
   },
   "the prestige 20th anniversary": {
-   "fetched_at": "2026-12-15T10:52:05.963332+00:00",
+   "fetched_at": "2026-12-22T19:56:37.172178+00:00",
    "loose": [],
    "results": [],
    "total": 0
   },
   "the prestige 20th anniversary|2006": {
-   "fetched_at": "2026-12-15T10:52:05.963332+00:00",
+   "fetched_at": "2026-12-22T19:56:37.172178+00:00",
    "loose": [],
    "results": [],
    "total": 0
@@ -11396,14 +11379,14 @@
    "total": 2
   },
   "wicker": {
-   "fetched_at": "2026-12-15T10:52:05.963332+00:00",
+   "fetched_at": "2026-12-22T19:56:37.172178+00:00",
    "loose": [
     {
      "id": 11208,
      "original_language": "en",
      "original_title": "Wicker Park",
      "title": "Wicker Park",
-     "vote_count": 803,
+     "vote_count": 806,
      "year": 2004
     },
     {
@@ -11411,7 +11394,7 @@
      "original_language": "en",
      "original_title": "The Wicker Man",
      "title": "The Wicker Man",
-     "vote_count": 1797,
+     "vote_count": 1803,
      "year": 1973
     },
     {
@@ -11419,7 +11402,7 @@
      "original_language": "en",
      "original_title": "The Wicker Man",
      "title": "The Wicker Man",
-     "vote_count": 1501,
+     "vote_count": 1507,
      "year": 2006
     },
     {
@@ -11445,7 +11428,7 @@
      "original_language": "en",
      "original_title": "Wicker",
      "title": "Wicker",
-     "vote_count": 170,
+     "vote_count": 189,
      "year": 2026
     }
    ],
