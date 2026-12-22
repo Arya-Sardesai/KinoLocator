@@ -1,16 +1,16 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-21T21:52:12.871742+00:00",
- "days": 66,
+ "generated_at": "2026-12-22T07:46:27.868146+00:00",
+ "days": 67,
  "first_day": "2026-10-12",
- "last_day": "2026-12-21",
+ "last_day": "2026-12-22",
  "screening_dates": {
   "first": "2026-10-12",
   "last": "2027-12-21"
  },
  "totals": {
-  "screenings": 1340,
-  "films": 400,
+  "screenings": 1346,
+  "films": 403,
   "cinemas": 5
  },
  "decades": [
@@ -36,7 +36,7 @@
   },
   {
    "decade": 1980,
-   "films": 36
+   "films": 37
   },
   {
    "decade": 1990,
@@ -52,32 +52,32 @@
   },
   {
    "decade": 2020,
-   "films": 131
+   "films": 132
   }
  ],
  "repertory": {
   "cutoff_year": 2025,
   "repertory": {
-   "films": 191,
-   "screenings": 382
+   "films": 192,
+   "screenings": 383
   },
   "new": {
-   "films": 114,
-   "screenings": 759
+   "films": 115,
+   "screenings": 763
   },
   "unknown_year": {
-   "films": 95,
-   "screenings": 199
+   "films": 96,
+   "screenings": 200
   }
  },
  "languages": [
   {
    "code": "en",
-   "screenings": 738
+   "screenings": 743
   },
   {
    "code": "unknown",
-   "screenings": 104
+   "screenings": 105
   },
   {
    "code": "ja",
@@ -119,7 +119,7 @@
  "formats": [
   {
    "format": "unlisted",
-   "screenings": 1005
+   "screenings": 1011
   },
   {
    "format": "DCP",
@@ -214,7 +214,7 @@
   {
    "venue_id": "dunbar_theatre",
    "name": "Dunbar Theatre",
-   "screenings": 225
+   "screenings": 226
   },
   {
    "venue_id": "park_theatre",
@@ -224,7 +224,7 @@
   {
    "venue_id": "rio_theatre",
    "name": "The Rio Theatre",
-   "screenings": 143
+   "screenings": 148
   }
  ]
 }
