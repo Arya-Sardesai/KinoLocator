@@ -1,16 +1,16 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-22T20:06:49.202881+00:00",
- "days": 67,
+ "generated_at": "2026-12-23T07:28:51.875655+00:00",
+ "days": 68,
  "first_day": "2026-10-12",
- "last_day": "2026-12-22",
+ "last_day": "2026-12-23",
  "screening_dates": {
   "first": "2026-10-12",
   "last": "2027-12-21"
  },
  "totals": {
-  "screenings": 1347,
-  "films": 404,
+  "screenings": 1356,
+  "films": 405,
   "cinemas": 5
  },
  "decades": [
@@ -52,18 +52,18 @@
   },
   {
    "decade": 2020,
-   "films": 132
+   "films": 133
   }
  ],
  "repertory": {
   "cutoff_year": 2025,
   "repertory": {
    "films": 192,
-   "screenings": 383
+   "screenings": 384
   },
   "new": {
-   "films": 115,
-   "screenings": 763
+   "films": 116,
+   "screenings": 771
   },
   "unknown_year": {
    "films": 97,
@@ -73,7 +73,7 @@
  "languages": [
   {
    "code": "en",
-   "screenings": 743
+   "screenings": 752
   },
   {
    "code": "unknown",
@@ -119,7 +119,7 @@
  "formats": [
   {
    "format": "unlisted",
-   "screenings": 1012
+   "screenings": 1021
   },
   {
    "format": "DCP",
@@ -170,15 +170,15 @@
    "screenings": 35
   },
   {
-   "title": "The History of Concrete",
-   "year": 2026,
-   "tmdb_id": 1596296,
-   "screenings": 34
-  },
-  {
    "title": "Wildwood",
    "year": 2026,
    "tmdb_id": 791523,
+   "screenings": 35
+  },
+  {
+   "title": "The History of Concrete",
+   "year": 2026,
+   "tmdb_id": 1596296,
    "screenings": 34
   },
   {
@@ -224,7 +224,7 @@
   {
    "venue_id": "rio_theatre",
    "name": "The Rio Theatre",
-   "screenings": 149
+   "screenings": 158
   }
  ]
 }
