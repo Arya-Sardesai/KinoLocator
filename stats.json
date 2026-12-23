@@ -1,6 +1,6 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-23T07:28:51.875655+00:00",
+ "generated_at": "2026-12-23T19:48:24.707453+00:00",
  "days": 68,
  "first_day": "2026-10-12",
  "last_day": "2026-12-23",
@@ -9,8 +9,8 @@
   "last": "2027-12-21"
  },
  "totals": {
-  "screenings": 1356,
-  "films": 405,
+  "screenings": 1408,
+  "films": 416,
   "cinemas": 5
  },
  "decades": [
@@ -36,7 +36,7 @@
   },
   {
    "decade": 1980,
-   "films": 37
+   "films": 38
   },
   {
    "decade": 1990,
@@ -52,28 +52,28 @@
   },
   {
    "decade": 2020,
-   "films": 133
+   "films": 142
   }
  ],
  "repertory": {
   "cutoff_year": 2025,
   "repertory": {
-   "films": 192,
-   "screenings": 384
+   "films": 193,
+   "screenings": 385
   },
   "new": {
-   "films": 116,
-   "screenings": 771
+   "films": 125,
+   "screenings": 821
   },
   "unknown_year": {
-   "films": 97,
-   "screenings": 201
+   "films": 98,
+   "screenings": 202
   }
  },
  "languages": [
   {
    "code": "en",
-   "screenings": 752
+   "screenings": 778
   },
   {
    "code": "unknown",
@@ -81,27 +81,27 @@
   },
   {
    "code": "ja",
-   "screenings": 97
+   "screenings": 98
   },
   {
    "code": "pl",
    "screenings": 75
   },
   {
+   "code": "fr",
+   "screenings": 64
+  },
+  {
    "code": "es",
    "screenings": 62
   },
   {
-   "code": "fr",
-   "screenings": 54
+   "code": "de",
+   "screenings": 33
   },
   {
    "code": "zh",
-   "screenings": 22
-  },
-  {
-   "code": "de",
-   "screenings": 22
+   "screenings": 26
   },
   {
    "code": "xx",
@@ -119,7 +119,7 @@
  "formats": [
   {
    "format": "unlisted",
-   "screenings": 1021
+   "screenings": 1073
   },
   {
    "format": "DCP",
@@ -204,7 +204,7 @@
   {
    "venue_id": "viff_centre",
    "name": "VIFF Centre",
-   "screenings": 513
+   "screenings": 565
   },
   {
    "venue_id": "cinematheque",
