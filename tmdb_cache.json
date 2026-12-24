@@ -294,6 +294,23 @@
    "title": "The Rivals of Amziah King",
    "year": 2026
   },
+  "114072": {
+   "directors": [
+    "Horace Ové"
+   ],
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
+   "genres": [
+    "Drama"
+   ],
+   "id": 114072,
+   "original_language": "en",
+   "original_title": "Pressure",
+   "overview": "A British-born younger son of an immigrant family from Trinidad finds himself adrift between two cultures.",
+   "poster_path": "/iCeShpG5DiB1OUKavB8BFGTqC6j.jpg",
+   "runtime": 126,
+   "title": "Pressure",
+   "year": 1976
+  },
   "115": {
    "directors": [
     "Joel Coen",
@@ -572,7 +589,7 @@
    "directors": [
     "Peter Jackson"
    ],
-   "fetched_at": "2026-11-24T00:57:11.776467+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "genres": [
     "Adventure",
     "Fantasy",
@@ -611,7 +628,7 @@
    "directors": [
     "Peter Jackson"
    ],
-   "fetched_at": "2026-11-24T00:57:11.776467+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "genres": [
     "Adventure",
     "Fantasy",
@@ -630,7 +647,7 @@
    "directors": [
     "Peter Jackson"
    ],
-   "fetched_at": "2026-11-24T00:57:11.776467+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "genres": [
     "Adventure",
     "Fantasy",
@@ -2348,23 +2365,6 @@
    "title": "Morvern Callar",
    "year": 2002
   },
-  "192349": {
-   "directors": [
-    "Lisa Kors"
-   ],
-   "fetched_at": "2026-11-24T00:57:11.776467+00:00",
-   "genres": [
-    "Documentary"
-   ],
-   "id": 192349,
-   "original_language": "en",
-   "original_title": "Beyond the Movie: The Fellowship of the Ring",
-   "overview": "A documentary about the influences on Tolkien, covering in brief his childhood and how he detested the onslaught of industry through the idyllic countryside, moving on to describe his fighting experience from WWI, and closing with a look at the Finnish inspiration for the scholar's self-invented languages of Elfish. In between are interviews with the cast of the films and some clips, by far the most from \"The Fellowship of the Ring\", but a few glimpses of Rohan riders (from \"The Two Towers\") are provided. Also, there are interviews with a range of the filmmakers.",
-   "poster_path": "/xPn6uGTUif0X0y7eDKQjSBQanSJ.jpg",
-   "runtime": 60,
-   "title": "Beyond the Movie: The Fellowship of the Ring",
-   "year": 2001
-  },
   "1987": {
    "directors": [
     "Michael Haneke"
@@ -2597,6 +2597,25 @@
    "runtime": 123,
    "title": "The Castle",
    "year": 1997
+  },
+  "272042": {
+   "directors": [
+    "Horace Ové"
+   ],
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
+   "genres": [
+    "TV Movie",
+    "Comedy",
+    "Drama"
+   ],
+   "id": 272042,
+   "original_language": "en",
+   "original_title": "Playing Away",
+   "overview": "To mark the conclusion of their \"Third World Week\" celebration, a cricket team in a small English village invites a black cricket team from South London to a charity game with comical results.",
+   "poster_path": "/7PMDcqrDQcG76dsZxm39n0AgXxp.jpg",
+   "runtime": 100,
+   "title": "Playing Away",
+   "year": 1987
   },
   "2721": {
    "directors": [
@@ -3883,6 +3902,23 @@
    "title": "Meet Me in St. Louis",
    "year": 1944
   },
+  "916405": {
+   "directors": [
+    "Colm Bairéad"
+   ],
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
+   "genres": [
+    "Drama"
+   ],
+   "id": 916405,
+   "original_language": "ga",
+   "original_title": "An Cailín Ciúin",
+   "overview": "A quiet, neglected girl is sent away from her dysfunctional family to live with relatives for the summer. She blossoms in their care, but in this house where there are meant to be no secrets, she discovers one.",
+   "poster_path": "/6Njyz53N417cgxE0d7cBEWHUEjc.jpg",
+   "runtime": 95,
+   "title": "The Quiet Girl",
+   "year": 2022
+  },
   "91735": {
    "directors": [
     "Charles Burnett"
@@ -3994,6 +4030,23 @@
    "runtime": 115,
    "title": "Chimes at Midnight",
    "year": 1965
+  },
+  "998022": {
+   "directors": [
+    "İlker Çatak"
+   ],
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
+   "genres": [
+    "Drama"
+   ],
+   "id": 998022,
+   "original_language": "de",
+   "original_title": "Das Lehrerzimmer",
+   "overview": "When one of her students is suspected of theft, teacher Carla Nowak decides to get to the bottom of the matter. Caught between her ideals and the school system, the consequences of her actions threaten to break her.",
+   "poster_path": "/kWXA6PfQ0PpZpoCXoeBFRciRrUw.jpg",
+   "runtime": 98,
+   "title": "The Teachers' Lounge",
+   "year": 2023
   }
  },
  "searches": {
@@ -4620,7 +4673,7 @@
    "total": 72
   },
   "before night falls": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 1429248,
@@ -4637,7 +4690,7 @@
      "original_language": "en",
      "original_title": "Before Night Falls",
      "title": "Before Night Falls",
-     "vote_count": 318,
+     "vote_count": 320,
      "year": 2000
     },
     {
@@ -4756,7 +4809,7 @@
    "total": 39
   },
   "behjat sadr time suspended": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [],
    "results": [
     {
@@ -4864,7 +4917,7 @@
    "total": 1
   },
   "blue heron": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 1001003,
@@ -4889,7 +4942,7 @@
      "original_language": "en",
      "original_title": "Blue Heron",
      "title": "Blue Heron",
-     "vote_count": 65,
+     "vote_count": 67,
      "year": 2026
     }
    ],
@@ -5004,78 +5057,6 @@
     }
    ],
    "total": 1
-  },
-  "carol": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
-   "loose": [
-    {
-     "id": 17979,
-     "original_language": "en",
-     "original_title": "A Christmas Carol",
-     "title": "A Christmas Carol",
-     "vote_count": 5101,
-     "year": 2009
-    },
-    {
-     "id": 10437,
-     "original_language": "en",
-     "original_title": "The Muppet Christmas Carol",
-     "title": "The Muppet Christmas Carol",
-     "vote_count": 1269,
-     "year": 1992
-    },
-    {
-     "id": 13189,
-     "original_language": "en",
-     "original_title": "A Christmas Carol",
-     "title": "A Christmas Carol",
-     "vote_count": 454,
-     "year": 1984
-    },
-    {
-     "id": 16716,
-     "original_language": "en",
-     "original_title": "A Christmas Carol",
-     "title": "A Christmas Carol",
-     "vote_count": 252,
-     "year": 1999
-    },
-    {
-     "id": 25842,
-     "original_language": "en",
-     "original_title": "A Christmas Carol",
-     "title": "A Christmas Carol",
-     "vote_count": 164,
-     "year": 1938
-    }
-   ],
-   "results": [
-    {
-     "id": 258480,
-     "original_language": "en",
-     "original_title": "Carol",
-     "title": "Carol",
-     "vote_count": 4116,
-     "year": 2015
-    },
-    {
-     "id": 166787,
-     "original_language": "ja",
-     "original_title": "Carol",
-     "title": "Carol",
-     "vote_count": 1,
-     "year": 1990
-    },
-    {
-     "id": 1387514,
-     "original_language": "en",
-     "original_title": "Carol",
-     "title": "Carol",
-     "vote_count": 4,
-     "year": 2024
-    }
-   ],
-   "total": 615
   },
   "chimes at midnight": {
    "fetched_at": "2026-12-19T17:40:21.397988+00:00",
@@ -5237,7 +5218,7 @@
    "total": 1
   },
   "club kid": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 1264961,
@@ -5256,14 +5237,6 @@
      "year": null
     },
     {
-     "id": 312194,
-     "original_language": "en",
-     "original_title": "Raggs Kids Club Band: Pawsuuup! Tour",
-     "title": "Raggs Kids Club Band: Pawsuuup! Tour",
-     "vote_count": 0,
-     "year": 2005
-    },
-    {
      "id": 1168003,
      "original_language": "fr",
      "original_title": "Club avant Seine : Kids Return - Rock en Seine 2022",
@@ -5272,12 +5245,20 @@
      "year": 2022
     },
     {
+     "id": 312194,
+     "original_language": "en",
+     "original_title": "Raggs Kids Club Band: Pawsuuup! Tour",
+     "title": "Raggs Kids Club Band: Pawsuuup! Tour",
+     "vote_count": 0,
+     "year": 2005
+    },
+    {
      "id": 835898,
      "original_language": "en",
      "original_title": "Holly Hippo's Book Club for Kids: Sleeping Beauty",
      "title": "Holly Hippo's Book Club for Kids: Sleeping Beauty",
      "vote_count": 0,
-     "year": null
+     "year": 2021
     }
    ],
    "results": [
@@ -5286,7 +5267,7 @@
      "original_language": "en",
      "original_title": "Club Kid",
      "title": "Club Kid",
-     "vote_count": 103,
+     "vote_count": 132,
      "year": 2026
     }
    ],
@@ -5338,7 +5319,7 @@
    "total": 1
   },
   "dance of the living": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [],
    "results": [
     {
@@ -5346,7 +5327,7 @@
      "original_language": "es",
      "original_title": "La Lucha",
      "title": "Dance of the Living",
-     "vote_count": 6,
+     "vote_count": 7,
      "year": 2026
     }
    ],
@@ -5586,14 +5567,14 @@
    "total": 0
   },
   "decorado": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 66988,
      "original_language": "en",
      "original_title": "Inferior Decorator",
      "title": "Inferior Decorator",
-     "vote_count": 51,
+     "vote_count": 52,
      "year": 1948
     },
     {
@@ -6133,94 +6114,6 @@
    ],
    "total": 7969
   },
-  "elf": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
-   "loose": [
-    {
-     "id": 938030,
-     "original_language": "it",
-     "original_title": "Elf Me",
-     "title": "Elf Me",
-     "vote_count": 91,
-     "year": 2023
-    },
-    {
-     "id": 1286995,
-     "original_language": "fi",
-     "original_title": "Tonttu",
-     "title": "The Elf",
-     "vote_count": 7,
-     "year": 2025
-    },
-    {
-     "id": 208488,
-     "original_language": "ja",
-     "original_title": "エルフ・17",
-     "title": "Elf 17",
-     "vote_count": 6,
-     "year": 1987
-    },
-    {
-     "id": 31333,
-     "original_language": "fr",
-     "original_title": "Les Prédateurs (2) Le Procès de l'affaire Elf",
-     "title": "The Elf Case",
-     "vote_count": 3,
-     "year": 2007
-    },
-    {
-     "id": 13699,
-     "original_language": "en",
-     "original_title": "The Happy Elf",
-     "title": "The Happy Elf",
-     "vote_count": 16,
-     "year": 2005
-    }
-   ],
-   "results": [
-    {
-     "id": 10719,
-     "original_language": "en",
-     "original_title": "Elf",
-     "title": "Elf",
-     "vote_count": 4864,
-     "year": 2003
-    },
-    {
-     "id": 692693,
-     "original_language": "nl",
-     "original_title": "Elf",
-     "title": "Elf",
-     "vote_count": 0,
-     "year": 2019
-    },
-    {
-     "id": 747170,
-     "original_language": "en",
-     "original_title": "Elf",
-     "title": "Elf",
-     "vote_count": 1,
-     "year": 2011
-    },
-    {
-     "id": 1289946,
-     "original_language": "en",
-     "original_title": "elf",
-     "title": "elf",
-     "vote_count": 0,
-     "year": null
-    },
-    {
-     "id": 667838,
-     "original_language": "en",
-     "original_title": "'elf",
-     "title": "'elf",
-     "vote_count": 0,
-     "year": null
-    }
-   ],
-   "total": 299
-  },
   "everybody digs bill evans": {
    "fetched_at": "2026-12-23T19:37:33.591569+00:00",
    "loose": [],
@@ -6237,7 +6130,7 @@
    "total": 1
   },
   "everybody knows": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 659702,
@@ -6286,7 +6179,7 @@
      "original_language": "es",
      "original_title": "Todos lo saben",
      "title": "Everybody Knows",
-     "vote_count": 1081,
+     "vote_count": 1084,
      "year": 2018
     },
     {
@@ -6565,7 +6458,7 @@
    "total": 46
   },
   "fifi howls from happiness": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [],
    "results": [
     {
@@ -6580,7 +6473,7 @@
    "total": 1
   },
   "filipinana": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [],
    "results": [
     {
@@ -6588,7 +6481,7 @@
      "original_language": "tl",
      "original_title": "Filipiñana",
      "title": "Filipiñana",
-     "vote_count": 7,
+     "vote_count": 8,
      "year": 2026
     },
     {
@@ -6835,7 +6728,7 @@
    "total": 2299
   },
   "flowers for antonio": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [],
    "results": [
     {
@@ -7524,7 +7417,7 @@
    "total": 0
   },
   "just our heart": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [],
    "results": [
     {
@@ -7775,13 +7668,13 @@
    "total": 9
   },
   "la bola negra": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 1858155,
      "original_language": "en",
-     "original_title": "Making LA BOLA NEGRA",
-     "title": "Making LA BOLA NEGRA",
+     "original_title": "MAKING LA BOLA NEGRA",
+     "title": "MAKING LA BOLA NEGRA",
      "vote_count": 0,
      "year": 2026
     },
@@ -7800,7 +7693,7 @@
      "original_language": "es",
      "original_title": "La bola negra",
      "title": "LA BOLA NEGRA",
-     "vote_count": 367,
+     "vote_count": 418,
      "year": 2026
     }
    ],
@@ -8088,7 +7981,7 @@
    "total": 0
   },
   "los tigres": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 554751,
@@ -8300,7 +8193,7 @@
    "total": 1
   },
   "my friend eva": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 199898,
@@ -8607,14 +8500,14 @@
    "total": 2
   },
   "obsession": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 612152,
      "original_language": "en",
      "original_title": "Secret Obsession",
      "title": "Secret Obsession",
-     "vote_count": 1228,
+     "vote_count": 1230,
      "year": 2019
     },
     {
@@ -8656,7 +8549,7 @@
      "original_language": "en",
      "original_title": "Obsession",
      "title": "Obsession",
-     "vote_count": 7008,
+     "vote_count": 7115,
      "year": 2026
     },
     {
@@ -8664,7 +8557,7 @@
      "original_language": "nl",
      "original_title": "Rendez-Vous",
      "title": "Obsession",
-     "vote_count": 235,
+     "vote_count": 236,
      "year": 2015
     },
     {
@@ -8672,7 +8565,7 @@
      "original_language": "en",
      "original_title": "Obsession",
      "title": "Obsession",
-     "vote_count": 342,
+     "vote_count": 344,
      "year": 1976
     },
     {
@@ -8680,7 +8573,7 @@
      "original_language": "it",
      "original_title": "Ossessione",
      "title": "Obsession",
-     "vote_count": 278,
+     "vote_count": 279,
      "year": 1943
     },
     {
@@ -8740,20 +8633,20 @@
      "year": 1965
     },
     {
-     "id": 98544,
-     "original_language": "en",
-     "original_title": "Obsession",
-     "title": "Obsession",
-     "vote_count": 12,
-     "year": 1997
-    },
-    {
      "id": 444325,
      "original_language": "cn",
      "original_title": "妒火焚情",
      "title": "Obsession",
      "vote_count": 1,
      "year": 1993
+    },
+    {
+     "id": 98544,
+     "original_language": "en",
+     "original_title": "Obsession",
+     "title": "Obsession",
+     "vote_count": 12,
+     "year": 1997
     },
     {
      "id": 1486390,
@@ -8980,6 +8873,46 @@
    ],
    "total": 15
   },
+  "playing away": {
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
+   "loose": [
+    {
+     "id": 212788,
+     "original_language": "de",
+     "original_title": "WetWetWet - Playing Away at Home: Live at Celtic Park Glasgow",
+     "title": "WetWetWet - Playing Away at Home: Live at Celtic Park Glasgow",
+     "vote_count": 0,
+     "year": 1998
+    }
+   ],
+   "results": [
+    {
+     "id": 272042,
+     "original_language": "en",
+     "original_title": "Playing Away",
+     "title": "Playing Away",
+     "vote_count": 7,
+     "year": 1987
+    },
+    {
+     "id": 1176619,
+     "original_language": "en",
+     "original_title": "Playing Away",
+     "title": "Playing Away",
+     "vote_count": 0,
+     "year": 2023
+    },
+    {
+     "id": 1293215,
+     "original_language": "en",
+     "original_title": "Playing Away",
+     "title": "Playing Away",
+     "vote_count": 0,
+     "year": 1961
+    }
+   ],
+   "total": 4
+  },
   "pom poko": {
    "fetched_at": "2026-12-18T06:41:26.657511+00:00",
    "loose": [],
@@ -8996,7 +8929,7 @@
    "total": 1
   },
   "possible love": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 1196007,
@@ -9011,7 +8944,7 @@
      "original_language": "pt",
      "original_title": "Amores Possíveis",
      "title": "Possible Loves",
-     "vote_count": 25,
+     "vote_count": 26,
      "year": 2001
     },
     {
@@ -9029,11 +8962,131 @@
      "original_language": "ko",
      "original_title": "가능한 사랑",
      "title": "Possible Love",
-     "vote_count": 150,
+     "vote_count": 167,
      "year": 2026
     }
    ],
    "total": 4
+  },
+  "pressure": {
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
+   "loose": [
+    {
+     "id": 1079346,
+     "original_language": "en",
+     "original_title": "5lbs of Pressure",
+     "title": "5lbs of Pressure",
+     "vote_count": 74,
+     "year": 2024
+    },
+    {
+     "id": 1610181,
+     "original_language": "bn",
+     "original_title": "প্রেশার কুকার",
+     "title": "Pressure Cooker",
+     "vote_count": 1,
+     "year": 2026
+    },
+    {
+     "id": 33735,
+     "original_language": "en",
+     "original_title": "Pressure Point",
+     "title": "Pressure Point",
+     "vote_count": 46,
+     "year": 1962
+    },
+    {
+     "id": 71456,
+     "original_language": "en",
+     "original_title": "Bad Day on the Block",
+     "title": "Under Pressure",
+     "vote_count": 55,
+     "year": 1997
+    },
+    {
+     "id": 67291,
+     "original_language": "en",
+     "original_title": "High Pressure",
+     "title": "High Pressure",
+     "vote_count": 10,
+     "year": 1932
+    }
+   ],
+   "results": [
+    {
+     "id": 1318413,
+     "original_language": "en",
+     "original_title": "Pressure",
+     "title": "Pressure",
+     "vote_count": 622,
+     "year": 2026
+    },
+    {
+     "id": 252164,
+     "original_language": "en",
+     "original_title": "Pressure",
+     "title": "Pressure",
+     "vote_count": 265,
+     "year": 2015
+    },
+    {
+     "id": 31009,
+     "original_language": "en",
+     "original_title": "Pressure",
+     "title": "Pressure",
+     "vote_count": 14,
+     "year": 2002
+    },
+    {
+     "id": 114072,
+     "original_language": "en",
+     "original_title": "Pressure",
+     "title": "Pressure",
+     "vote_count": 15,
+     "year": 1976
+    },
+    {
+     "id": 724995,
+     "original_language": "en",
+     "original_title": "Pressure",
+     "title": "Pressure",
+     "vote_count": 1,
+     "year": 2009
+    },
+    {
+     "id": 1285465,
+     "original_language": "pt",
+     "original_title": "Pressure",
+     "title": "Pressure",
+     "vote_count": 0,
+     "year": 2024
+    },
+    {
+     "id": 1491647,
+     "original_language": "en",
+     "original_title": "Pressure",
+     "title": "Pressure",
+     "vote_count": 0,
+     "year": 2006
+    },
+    {
+     "id": 778459,
+     "original_language": "en",
+     "original_title": "Pressure",
+     "title": "Pressure",
+     "vote_count": 0,
+     "year": 2002
+    },
+    {
+     "id": 1223649,
+     "original_language": "en",
+     "original_title": "Pressure",
+     "title": "Pressure",
+     "vote_count": 0,
+     "year": null
+    }
+   ],
+   "total": 161
   },
   "primetime": {
    "fetched_at": "2026-12-22T19:56:37.172178+00:00",
@@ -9115,7 +9168,7 @@
    "total": 1
   },
   "renoir and love": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 1627130,
@@ -9581,7 +9634,7 @@
    "total": 1
   },
   "strange river": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 1142872,
@@ -9621,14 +9674,14 @@
    "total": 4
   },
   "sundays": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 1276704,
      "original_language": "es",
      "original_title": "53 domingos",
      "title": "53 Sundays",
-     "vote_count": 86,
+     "vote_count": 88,
      "year": 2026
     },
     {
@@ -9636,7 +9689,7 @@
      "original_language": "tl",
      "original_title": "Seven Sundays",
      "title": "Seven Sundays",
-     "vote_count": 12,
+     "vote_count": 13,
      "year": 2017
     },
     {
@@ -9670,7 +9723,7 @@
      "original_language": "es",
      "original_title": "Los domingos",
      "title": "Sundays",
-     "vote_count": 173,
+     "vote_count": 176,
      "year": 2025
     },
     {
@@ -9917,7 +9970,7 @@
    "total": 35
   },
   "teenage sex and death at camp miasma": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [],
    "results": [
     {
@@ -9925,35 +9978,11 @@
      "original_language": "en",
      "original_title": "Teenage Sex and Death at Camp Miasma",
      "title": "Teenage Sex and Death at Camp Miasma",
-     "vote_count": 460,
+     "vote_count": 473,
      "year": 2026
     }
    ],
    "total": 1
-  },
-  "tegan and sara s merry christmess carol": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
-   "loose": [],
-   "results": [],
-   "total": 0
-  },
-  "tegan and sara s merry christmess carol|2016": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
-   "loose": [],
-   "results": [],
-   "total": 0
-  },
-  "tegan and sara s merry christmess elf": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
-   "loose": [],
-   "results": [],
-   "total": 0
-  },
-  "tegan and sara s merry christmess elf|2003": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
-   "loose": [],
-   "results": [],
-   "total": 0
   },
   "that day on the beach": {
    "fetched_at": "2026-12-18T06:41:26.657511+00:00",
@@ -9970,8 +9999,14 @@
    ],
    "total": 1
   },
+  "the 84th annual golden globe awards watch party at the rio": {
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
+   "loose": [],
+   "results": [],
+   "total": 0
+  },
   "the beloved": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 34615,
@@ -10020,7 +10055,7 @@
      "original_language": "es",
      "original_title": "El ser querido",
      "title": "The Beloved",
-     "vote_count": 150,
+     "vote_count": 155,
      "year": 2026
     },
     {
@@ -10032,7 +10067,7 @@
      "year": 2020
     }
    ],
-   "total": 70
+   "total": 71
   },
   "the big lebowski": {
    "fetched_at": "2026-12-18T06:41:26.657511+00:00",
@@ -10219,7 +10254,7 @@
    "total": 394
   },
   "the christophers": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 1168381,
@@ -10236,7 +10271,7 @@
      "original_language": "en",
      "original_title": "The Christophers",
      "title": "The Christophers",
-     "vote_count": 97,
+     "vote_count": 101,
      "year": 2026
     }
    ],
@@ -10345,14 +10380,14 @@
    "total": 634
   },
   "the dinner": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 9421,
      "original_language": "fr",
      "original_title": "Le Dîner de cons",
      "title": "The Dinner Game",
-     "vote_count": 2160,
+     "vote_count": 2165,
      "year": 1998
     },
     {
@@ -10376,7 +10411,7 @@
      "original_language": "en",
      "original_title": "The Man Who Came to Dinner",
      "title": "The Man Who Came to Dinner",
-     "vote_count": 104,
+     "vote_count": 105,
      "year": 1941
     },
     {
@@ -10394,7 +10429,7 @@
      "original_language": "en",
      "original_title": "The Dinner",
      "title": "The Dinner",
-     "vote_count": 325,
+     "vote_count": 326,
      "year": 2017
     },
     {
@@ -10438,6 +10473,14 @@
      "year": 1997
     },
     {
+     "id": 65485,
+     "original_language": "it",
+     "original_title": "La cena",
+     "title": "The Dinner",
+     "vote_count": 52,
+     "year": 1998
+    },
+    {
      "id": 1085177,
      "original_language": "en",
      "original_title": "The Dinner",
@@ -10452,14 +10495,6 @@
      "title": "The Dinner",
      "vote_count": 0,
      "year": 2024
-    },
-    {
-     "id": 65485,
-     "original_language": "it",
-     "original_title": "La cena",
-     "title": "The Dinner",
-     "vote_count": 52,
-     "year": 1998
     },
     {
      "id": 1412914,
@@ -10486,7 +10521,7 @@
      "year": null
     }
    ],
-   "total": 151
+   "total": 156
   },
   "the double life of veronique": {
    "fetched_at": "2026-12-18T06:41:26.657511+00:00",
@@ -10581,7 +10616,7 @@
    "total": 1
   },
   "the good boss": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 223636,
@@ -10598,7 +10633,7 @@
      "original_language": "es",
      "original_title": "El buen patrón",
      "title": "The Good Boss",
-     "vote_count": 499,
+     "vote_count": 500,
      "year": 2021
     }
    ],
@@ -10620,7 +10655,7 @@
    "total": 1
   },
   "the invite": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [
     {
      "id": 1796219,
@@ -10643,8 +10678,8 @@
      "original_language": "es",
      "original_title": "Contratiempo",
      "title": "The Invisible Guest",
-     "vote_count": 5277,
-     "year": 2017
+     "vote_count": 5308,
+     "year": 2016
     },
     {
      "id": 35830,
@@ -10669,7 +10704,7 @@
      "original_language": "en",
      "original_title": "The Invite",
      "title": "The Invite",
-     "vote_count": 1127,
+     "vote_count": 1177,
      "year": 2026
     },
     {
@@ -10705,7 +10740,7 @@
      "year": 2022
     }
    ],
-   "total": 42
+   "total": 43
   },
   "the king and the mockingbird": {
    "fetched_at": "2026-12-18T06:41:26.657511+00:00",
@@ -10721,6 +10756,38 @@
     }
    ],
    "total": 1
+  },
+  "the lord of the rings the fellowship of the ring": {
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
+   "loose": [
+    {
+     "id": 622231,
+     "original_language": "en",
+     "original_title": "The Making of The Fellowship of the Ring",
+     "title": "The Making of The Fellowship of the Ring",
+     "vote_count": 14,
+     "year": 2006
+    },
+    {
+     "id": 192349,
+     "original_language": "en",
+     "original_title": "Beyond the Movie: The Fellowship of the Ring",
+     "title": "Beyond the Movie: The Fellowship of the Ring",
+     "vote_count": 20,
+     "year": 2001
+    }
+   ],
+   "results": [
+    {
+     "id": 120,
+     "original_language": "en",
+     "original_title": "The Lord of the Rings: The Fellowship of the Ring",
+     "title": "The Lord of the Rings: The Fellowship of the Ring",
+     "vote_count": 29206,
+     "year": 2001
+    }
+   ],
+   "total": 3
   },
   "the lord of the rings the fellowship of the rings": {
    "fetched_at": "2026-12-23T07:18:44.451190+00:00",
@@ -11072,7 +11139,7 @@
    "total": 3
   },
   "the portuguese house": {
-   "fetched_at": "2026-12-17T07:21:25.663697+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [],
    "results": [
     {
@@ -11097,6 +11164,30 @@
    "loose": [],
    "results": [],
    "total": 0
+  },
+  "the quiet girl": {
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
+   "loose": [
+    {
+     "id": 370841,
+     "original_language": "en",
+     "original_title": "The Quiet Girl's Guide to Violence",
+     "title": "The Quiet Girl's Guide to Violence",
+     "vote_count": 0,
+     "year": 2012
+    }
+   ],
+   "results": [
+    {
+     "id": 916405,
+     "original_language": "ga",
+     "original_title": "An Cailín Ciúin",
+     "title": "The Quiet Girl",
+     "vote_count": 628,
+     "year": 2022
+    }
+   ],
+   "total": 2
   },
   "the rebellion": {
    "fetched_at": "2026-12-18T06:41:26.657511+00:00",
@@ -11185,7 +11276,7 @@
    "total": 1
   },
   "the rivals of amziah king": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [],
    "results": [
     {
@@ -11193,7 +11284,7 @@
      "original_language": "en",
      "original_title": "The Rivals of Amziah King",
      "title": "The Rivals of Amziah King",
-     "vote_count": 157,
+     "vote_count": 166,
      "year": 2026
     }
    ],
@@ -11421,6 +11512,30 @@
     }
    ],
    "total": 15
+  },
+  "the teachers lounge": {
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
+   "loose": [
+    {
+     "id": 209704,
+     "original_language": "en",
+     "original_title": "The Teacher's Lounge",
+     "title": "The Teacher's Lounge",
+     "vote_count": 1,
+     "year": 2011
+    }
+   ],
+   "results": [
+    {
+     "id": 998022,
+     "original_language": "de",
+     "original_title": "Das Lehrerzimmer",
+     "title": "The Teachers' Lounge",
+     "vote_count": 795,
+     "year": 2023
+    }
+   ],
+   "total": 2
   },
   "the white ribbon": {
    "fetched_at": "2026-12-18T06:41:26.657511+00:00",
@@ -11976,6 +12091,12 @@
    ],
    "total": 1
   },
+  "watch party at the rio": {
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
+   "loose": [],
+   "results": [],
+   "total": 0
+  },
   "werckmeister harmonies": {
    "fetched_at": "2026-12-19T17:40:21.397988+00:00",
    "loose": [],
@@ -12231,7 +12352,7 @@
    "total": 16
   },
   "you can see everything": {
-   "fetched_at": "2026-12-16T21:47:32.055614+00:00",
+   "fetched_at": "2026-12-24T07:29:03.338821+00:00",
    "loose": [],
    "results": [
     {
@@ -12239,7 +12360,7 @@
      "original_language": "en",
      "original_title": "You Can See Everything",
      "title": "You Can See Everything",
-     "vote_count": 557,
+     "vote_count": 633,
      "year": 2026
     }
    ],

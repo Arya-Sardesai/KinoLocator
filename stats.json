@@ -1,16 +1,16 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-23T19:48:24.707453+00:00",
- "days": 68,
+ "generated_at": "2026-12-24T07:40:21.470636+00:00",
+ "days": 69,
  "first_day": "2026-10-12",
- "last_day": "2026-12-23",
+ "last_day": "2026-12-24",
  "screening_dates": {
   "first": "2026-10-12",
   "last": "2027-12-21"
  },
  "totals": {
-  "screenings": 1408,
-  "films": 416,
+  "screenings": 1417,
+  "films": 422,
   "cinemas": 5
  },
  "decades": [
@@ -32,11 +32,11 @@
   },
   {
    "decade": 1970,
-   "films": 21
+   "films": 22
   },
   {
    "decade": 1980,
-   "films": 38
+   "films": 39
   },
   {
    "decade": 1990,
@@ -52,32 +52,32 @@
   },
   {
    "decade": 2020,
-   "films": 142
+   "films": 144
   }
  ],
  "repertory": {
   "cutoff_year": 2025,
   "repertory": {
-   "films": 193,
-   "screenings": 385
+   "films": 197,
+   "screenings": 390
   },
   "new": {
    "films": 125,
-   "screenings": 821
+   "screenings": 823
   },
   "unknown_year": {
-   "films": 98,
-   "screenings": 202
+   "films": 100,
+   "screenings": 204
   }
  },
  "languages": [
   {
    "code": "en",
-   "screenings": 778
+   "screenings": 783
   },
   {
    "code": "unknown",
-   "screenings": 106
+   "screenings": 107
   },
   {
    "code": "ja",
@@ -97,7 +97,7 @@
   },
   {
    "code": "de",
-   "screenings": 33
+   "screenings": 36
   },
   {
    "code": "zh",
@@ -119,7 +119,7 @@
  "formats": [
   {
    "format": "unlisted",
-   "screenings": 1073
+   "screenings": 1082
   },
   {
    "format": "DCP",
@@ -204,7 +204,7 @@
   {
    "venue_id": "viff_centre",
    "name": "VIFF Centre",
-   "screenings": 565
+   "screenings": 570
   },
   {
    "venue_id": "cinematheque",
@@ -224,7 +224,7 @@
   {
    "venue_id": "rio_theatre",
    "name": "The Rio Theatre",
-   "screenings": 158
+   "screenings": 162
   }
  ]
 }
