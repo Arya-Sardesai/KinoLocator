@@ -1,6 +1,6 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-25T07:55:59.261777+00:00",
+ "generated_at": "2026-12-25T19:32:17.135880+00:00",
  "days": 70,
  "first_day": "2026-10-12",
  "last_day": "2026-12-25",
@@ -10,7 +10,7 @@
  },
  "totals": {
   "screenings": 1418,
-  "films": 423,
+  "films": 424,
   "cinemas": 5
  },
  "decades": [
@@ -63,21 +63,21 @@
   },
   "new": {
    "films": 126,
-   "screenings": 824
+   "screenings": 796
   },
   "unknown_year": {
-   "films": 100,
-   "screenings": 204
+   "films": 101,
+   "screenings": 232
   }
  },
  "languages": [
   {
    "code": "en",
-   "screenings": 783
+   "screenings": 755
   },
   {
    "code": "unknown",
-   "screenings": 107
+   "screenings": 135
   },
   {
    "code": "ja",
@@ -140,12 +140,6 @@
  ],
  "top_films": [
   {
-   "title": "Avengers: Doomsday",
-   "year": 2026,
-   "tmdb_id": 1003596,
-   "screenings": 56
-  },
-  {
    "title": "Wicker",
    "year": 2026,
    "tmdb_id": 1195803,
@@ -194,10 +188,16 @@
    "screenings": 29
   },
   {
-   "title": "Fatherland",
+   "title": "Avengers: Doomsday",
    "year": 2026,
-   "tmdb_id": 1437696,
-   "screenings": 24
+   "tmdb_id": 1003596,
+   "screenings": 28
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "year": null,
+   "tmdb_id": null,
+   "screenings": 28
   }
  ],
  "cinemas": [
