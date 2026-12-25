@@ -1,16 +1,16 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-24T19:44:18.940590+00:00",
- "days": 69,
+ "generated_at": "2026-12-25T07:55:59.261777+00:00",
+ "days": 70,
  "first_day": "2026-10-12",
- "last_day": "2026-12-24",
+ "last_day": "2026-12-25",
  "screening_dates": {
   "first": "2026-10-12",
   "last": "2027-12-21"
  },
  "totals": {
-  "screenings": 1417,
-  "films": 422,
+  "screenings": 1418,
+  "films": 423,
   "cinemas": 5
  },
  "decades": [
@@ -52,7 +52,7 @@
   },
   {
    "decade": 2020,
-   "films": 144
+   "films": 145
   }
  ],
  "repertory": {
@@ -62,8 +62,8 @@
    "screenings": 390
   },
   "new": {
-   "films": 125,
-   "screenings": 823
+   "films": 126,
+   "screenings": 824
   },
   "unknown_year": {
    "films": 100,
@@ -113,13 +113,13 @@
   },
   {
    "code": "other",
-   "screenings": 126
+   "screenings": 127
   }
  ],
  "formats": [
   {
    "format": "unlisted",
-   "screenings": 1082
+   "screenings": 1083
   },
   {
    "format": "DCP",
@@ -224,7 +224,7 @@
   {
    "venue_id": "rio_theatre",
    "name": "The Rio Theatre",
-   "screenings": 162
+   "screenings": 163
   }
  ]
 }
