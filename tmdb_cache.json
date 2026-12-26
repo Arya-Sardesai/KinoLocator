@@ -509,24 +509,6 @@
    "title": "Blue Heron",
    "year": 2026
   },
-  "118662": {
-   "directors": [
-    "Krzysztof Kieślowski"
-   ],
-   "fetched_at": "2026-11-26T09:36:14.084781+00:00",
-   "genres": [
-    "Drama",
-    "TV Movie"
-   ],
-   "id": 118662,
-   "original_language": "pl",
-   "original_title": "Dekalog, jeden",
-   "overview": "Krzysztof, a semantics professor and computer hobbyist, is raising his young son, Paweł, to look to science for answers, while Irena, Paweł’s aunt, lives a life rooted in faith. Over the course of one day, both adults are forced to question their belief systems.",
-   "poster_path": "/h3kJ2UXkZSUzfQAAjcRwl6qNIpc.jpg",
-   "runtime": 53,
-   "title": "Decalogue I",
-   "year": 1989
-  },
   "118663": {
    "directors": [
     "Krzysztof Kieślowski"
@@ -1770,23 +1752,6 @@
    "title": "Gazelle",
    "year": 2026
   },
-  "1537161": {
-   "directors": [
-    "Mayumi Yoshida"
-   ],
-   "fetched_at": "2026-11-26T09:36:14.084781+00:00",
-   "genres": [
-    "Drama"
-   ],
-   "id": 1537161,
-   "original_language": "ja",
-   "original_title": "あかし",
-   "overview": "Akashi is a multigenerational love story told across parallel timelines. Kana, a struggling artist in Vancouver, returns to Tokyo for her grandmother’s funeral, feeling out of place after ten years abroad. As she reflects on a secret only she and her grandmother shared—that her grandfather had another lover—she unexpectedly reconnects with an old love, Hiro. Intercut with the past, which traces her grandfather’s decades-long affair, Kana confronts hidden family truths and begins to navigate the complexities of love, sacrifice, and the choices that shape a life between desire and duty.",
-   "poster_path": "/uFba6D9Xrhthi5iwOJYUyFMa3qs.jpg",
-   "runtime": 100,
-   "title": "Akashi",
-   "year": 2025
-  },
   "1537518": {
    "directors": [
     "Orlando von Einsiedel"
@@ -1895,26 +1860,6 @@
    "runtime": 89,
    "title": "Nuisance Bear",
    "year": 2026
-  },
-  "1595277": {
-   "directors": [
-    "Nino Guerassimoff",
-    "Clement Lucci",
-    "Angelina Amri",
-    "Eloïse Rius"
-   ],
-   "fetched_at": "2026-11-26T09:36:14.084781+00:00",
-   "genres": [
-    "Documentary"
-   ],
-   "id": 1595277,
-   "original_language": "fr",
-   "original_title": "Traces",
-   "overview": null,
-   "poster_path": "/t43KPtRwAB0DHRxiYw7NXCl1jCx.jpg",
-   "runtime": null,
-   "title": "Traces",
-   "year": 2025
   },
   "1596276": {
    "directors": [
@@ -4153,7 +4098,7 @@
    "total": 2
   },
   "5 centimeters per second": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [],
    "results": [
     {
@@ -4161,7 +4106,7 @@
      "original_language": "ja",
      "original_title": "秒速5センチメートル",
      "title": "5 Centimeters per Second",
-     "vote_count": 2277,
+     "vote_count": 2285,
      "year": 2007
     },
     {
@@ -4270,7 +4215,7 @@
    "total": 13
   },
   "a man escaped": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [],
    "results": [
     {
@@ -4278,7 +4223,7 @@
      "original_language": "fr",
      "original_title": "Un condamné à mort s'est échappé",
      "title": "A Man Escaped",
-     "vote_count": 662,
+     "vote_count": 664,
      "year": 1956
     }
    ],
@@ -4437,7 +4382,7 @@
    "total": 8
   },
   "all of a sudden": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 1568382,
@@ -4478,7 +4423,7 @@
      "original_language": "ja",
      "original_title": "急に具合が悪くなる",
      "title": "All of a Sudden",
-     "vote_count": 106,
+     "vote_count": 113,
      "year": 2026
     },
     {
@@ -4602,16 +4547,8 @@
    "total": 0
   },
   "avengers doomsday": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
-    {
-     "id": 1884240,
-     "original_language": "en",
-     "original_title": "Doomsday Avengers",
-     "title": "Doomsday Avengers",
-     "vote_count": 0,
-     "year": 2026
-    },
     {
      "id": 1870711,
      "original_language": "en",
@@ -4621,19 +4558,19 @@
      "year": 2026
     },
     {
-     "id": 1886066,
+     "id": 1884240,
      "original_language": "en",
-     "original_title": "Avengers: Doomsday - Extended",
-     "title": "Avengers: Doomsday - Extended",
-     "vote_count": 0,
-     "year": null
+     "original_title": "Doomsday Avengers",
+     "title": "Doomsday Avengers",
+     "vote_count": 4,
+     "year": 2026
     },
     {
      "id": 1882756,
      "original_language": "en",
      "original_title": "'Around the Room' with the cast of Avengers: Doomsday",
      "title": "'Around the Room' with the cast of Avengers: Doomsday",
-     "vote_count": 1,
+     "vote_count": 6,
      "year": 2026
     }
    ],
@@ -4643,11 +4580,11 @@
      "original_language": "en",
      "original_title": "Avengers: Doomsday",
      "title": "Avengers: Doomsday",
-     "vote_count": 603,
+     "vote_count": 1378,
      "year": 2026
     }
    ],
-   "total": 5
+   "total": 4
   },
   "avengers doomsday in digital 3d": {
    "fetched_at": "2026-12-23T07:18:44.451190+00:00",
@@ -4656,14 +4593,14 @@
    "total": 0
   },
   "away": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 129,
      "original_language": "ja",
      "original_title": "千と千尋の神隠し",
      "title": "Spirited Away",
-     "vote_count": 19436,
+     "vote_count": 19487,
      "year": 2001
     },
     {
@@ -4671,7 +4608,7 @@
      "original_language": "en",
      "original_title": "Cast Away",
      "title": "Cast Away",
-     "vote_count": 12868,
+     "vote_count": 12895,
      "year": 2000
     },
     {
@@ -4679,7 +4616,7 @@
      "original_language": "en",
      "original_title": "Flushed Away",
      "title": "Flushed Away",
-     "vote_count": 4283,
+     "vote_count": 4290,
      "year": 2006
     },
     {
@@ -4687,7 +4624,7 @@
      "original_language": "en",
      "original_title": "Far and Away",
      "title": "Far and Away",
-     "vote_count": 1408,
+     "vote_count": 1410,
      "year": 1992
     },
     {
@@ -4695,22 +4632,22 @@
      "original_language": "en",
      "original_title": "Blown Away",
      "title": "Blown Away",
-     "vote_count": 675,
+     "vote_count": 676,
      "year": 1994
     }
    ],
    "results": [],
-   "total": 1381
+   "total": 1384
   },
   "away|2019": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 129,
      "original_language": "ja",
      "original_title": "千と千尋の神隠し",
      "title": "Spirited Away",
-     "vote_count": 19436,
+     "vote_count": 19487,
      "year": 2001
     },
     {
@@ -4718,7 +4655,7 @@
      "original_language": "en",
      "original_title": "Flushed Away",
      "title": "Flushed Away",
-     "vote_count": 4283,
+     "vote_count": 4290,
      "year": 2006
     },
     {
@@ -4726,7 +4663,7 @@
      "original_language": "en",
      "original_title": "Look Away",
      "title": "Look Away",
-     "vote_count": 1020,
+     "vote_count": 1022,
      "year": 2018
     },
     {
@@ -4734,7 +4671,7 @@
      "original_language": "de",
      "original_title": "Werk ohne Autor",
      "title": "Never Look Away",
-     "vote_count": 794,
+     "vote_count": 796,
      "year": 2018
     },
     {
@@ -5123,7 +5060,7 @@
    "total": 82
   },
   "chimes at midnight": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 1111084,
@@ -5140,7 +5077,7 @@
      "original_language": "en",
      "original_title": "Campanadas a medianoche",
      "title": "Chimes at Midnight",
-     "vote_count": 261,
+     "vote_count": 262,
      "year": 1965
     },
     {
@@ -5155,7 +5092,7 @@
    "total": 3
   },
   "city lights": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 17170,
@@ -5204,7 +5141,7 @@
      "original_language": "en",
      "original_title": "City Lights",
      "title": "City Lights",
-     "vote_count": 2627,
+     "vote_count": 2633,
      "year": 1931
     },
     {
@@ -5267,7 +5204,7 @@
    "total": 37
   },
   "city lights|1931": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [],
    "results": [
     {
@@ -5275,7 +5212,7 @@
      "original_language": "en",
      "original_title": "City Lights",
      "title": "City Lights",
-     "vote_count": 2627,
+     "vote_count": 2633,
      "year": 1931
     }
    ],
@@ -5353,7 +5290,7 @@
    "total": 1
   },
   "coyote vs acme": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [],
    "results": [
     {
@@ -5361,7 +5298,7 @@
      "original_language": "en",
      "original_title": "Coyote vs. Acme",
      "title": "Coyote vs. Acme",
-     "vote_count": 1716,
+     "vote_count": 1780,
      "year": 2026
     }
    ],
@@ -5470,7 +5407,7 @@
    "total": 68
   },
   "daughters of the dust": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 427870,
@@ -5515,7 +5452,7 @@
    "total": 0
   },
   "de gaulle liberte": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [],
    "results": [
     {
@@ -5523,14 +5460,14 @@
      "original_language": "fr",
      "original_title": "La Bataille de Gaulle : J'écris ton nom",
      "title": "De Gaulle: Liberté",
-     "vote_count": 278,
+     "vote_count": 287,
      "year": 2026
     }
    ],
    "total": 1
   },
   "de gaulle resistance": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [],
    "results": [
     {
@@ -5538,7 +5475,7 @@
      "original_language": "fr",
      "original_title": "La Bataille de Gaulle : L’Âge de fer",
      "title": "De Gaulle: Résistance",
-     "vote_count": 317,
+     "vote_count": 327,
      "year": 2026
     }
    ],
@@ -6282,7 +6219,7 @@
    "total": 3
   },
   "family plot": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 410553,
@@ -6305,7 +6242,7 @@
      "original_language": "en",
      "original_title": "Instant Family",
      "title": "Instant Family",
-     "vote_count": 3395,
+     "vote_count": 3403,
      "year": 2018
     },
     {
@@ -6616,7 +6553,7 @@
    "total": 57
   },
   "flow": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 10476,
@@ -6641,7 +6578,7 @@
      "original_language": "lv",
      "original_title": "Straume",
      "title": "Flow",
-     "vote_count": 3261,
+     "vote_count": 3284,
      "year": 2024
     },
     {
@@ -6657,7 +6594,7 @@
      "original_language": "en",
      "original_title": "FLOW",
      "title": "FLOW",
-     "vote_count": 27,
+     "vote_count": 28,
      "year": 2024
     },
     {
@@ -6699,6 +6636,14 @@
      "title": "FLOW",
      "vote_count": 0,
      "year": 2025
+    },
+    {
+     "id": 1484978,
+     "original_language": "sv",
+     "original_title": "Flow",
+     "title": "Flow",
+     "vote_count": 0,
+     "year": 2026
     },
     {
      "id": 293450,
@@ -6771,17 +6716,9 @@
      "title": "Flow",
      "vote_count": 0,
      "year": null
-    },
-    {
-     "id": 1082423,
-     "original_language": "en",
-     "original_title": "FLOW",
-     "title": "FLOW",
-     "vote_count": 0,
-     "year": 2021
     }
    ],
-   "total": 2299
+   "total": 2313
   },
   "flowers for antonio": {
    "fetched_at": "2026-12-24T07:29:03.338821+00:00",
@@ -7355,7 +7292,7 @@
    "total": 1
   },
   "it s a wonderful life": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 754602,
@@ -7396,7 +7333,7 @@
      "original_language": "en",
      "original_title": "It's a Wonderful Life",
      "title": "It's a Wonderful Life",
-     "vote_count": 5249,
+     "vote_count": 5286,
      "year": 1946
     },
     {
@@ -7443,7 +7380,7 @@
    "total": 10
   },
   "james mcneill whistler": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 302708,
@@ -8216,7 +8153,7 @@
    "total": 1
   },
   "my night at maud s": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [],
    "results": [
     {
@@ -8224,7 +8161,7 @@
      "original_language": "fr",
      "original_title": "Ma nuit chez Maud",
      "title": "My Night at Maud's",
-     "vote_count": 379,
+     "vote_count": 380,
      "year": 1969
     }
    ],
@@ -8334,7 +8271,7 @@
    "total": 10000
   },
   "nostalgia for the light": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [],
    "results": [
     {
@@ -8349,7 +8286,7 @@
    "total": 1
   },
   "nuisance bear": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [],
    "results": [
     {
@@ -9087,7 +9024,7 @@
    "total": 2
   },
   "rope": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 143667,
@@ -9136,7 +9073,7 @@
      "original_language": "en",
      "original_title": "Rope",
      "title": "Rope",
-     "vote_count": 3193,
+     "vote_count": 3202,
      "year": 1948
     },
     {
@@ -9244,7 +9181,7 @@
      "year": null
     }
    ],
-   "total": 237
+   "total": 238
   },
   "rose": {
    "fetched_at": "2026-12-23T19:37:33.591569+00:00",
@@ -9335,7 +9272,7 @@
    "total": 2266
   },
   "shaun the sheep the beast of mossy bottom": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [],
    "results": [
     {
@@ -9343,7 +9280,7 @@
      "original_language": "en",
      "original_title": "Shaun the Sheep: The Beast of Mossy Bottom",
      "title": "Shaun the Sheep: The Beast of Mossy Bottom",
-     "vote_count": 73,
+     "vote_count": 76,
      "year": 2026
     }
    ],
@@ -9371,7 +9308,7 @@
    "total": 1
   },
   "some like it hot": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 228360,
@@ -9420,7 +9357,7 @@
      "original_language": "en",
      "original_title": "Some Like It Hot",
      "title": "Some Like It Hot",
-     "vote_count": 4121,
+     "vote_count": 4135,
      "year": 1959
     },
     {
@@ -9467,7 +9404,7 @@
    "total": 14
   },
   "spring in a small town": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [],
    "results": [
     {
@@ -9942,14 +9879,14 @@
    "total": 2
   },
   "the birds": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 1300926,
      "original_language": "en",
      "original_title": "The Angry Birds Movie 3",
      "title": "The Angry Birds Movie 3",
-     "vote_count": 0,
+     "vote_count": 8,
      "year": 2026
     },
     {
@@ -9957,7 +9894,7 @@
      "original_language": "en",
      "original_title": "The Angry Birds Movie",
      "title": "The Angry Birds Movie",
-     "vote_count": 4253,
+     "vote_count": 4267,
      "year": 2016
     },
     {
@@ -9965,24 +9902,24 @@
      "original_language": "en",
      "original_title": "The Angry Birds Movie 2",
      "title": "The Angry Birds Movie 2",
-     "vote_count": 2020,
+     "vote_count": 2028,
      "year": 2019
-    },
-    {
-     "id": 495764,
-     "original_language": "en",
-     "original_title": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
-     "title": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
-     "vote_count": 11195,
-     "year": 2020
     },
     {
      "id": 13930,
      "original_language": "en",
      "original_title": "For the Birds",
      "title": "For the Birds",
-     "vote_count": 1378,
+     "vote_count": 1380,
      "year": 2000
+    },
+    {
+     "id": 495764,
+     "original_language": "en",
+     "original_title": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+     "title": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+     "vote_count": 11206,
+     "year": 2020
     }
    ],
    "results": [
@@ -9991,7 +9928,7 @@
      "original_language": "en",
      "original_title": "The Birds",
      "title": "The Birds",
-     "vote_count": 4698,
+     "vote_count": 4708,
      "year": 1963
     },
     {
@@ -10019,7 +9956,7 @@
      "year": 2018
     }
    ],
-   "total": 325
+   "total": 326
   },
   "the castle": {
    "fetched_at": "2026-12-25T19:21:02.784904+00:00",
@@ -10449,7 +10386,7 @@
    "total": 2
   },
   "the friend s house is here": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [],
    "results": [
     {
@@ -11187,14 +11124,14 @@
    "total": 4
   },
   "the shining": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 18875,
      "original_language": "en",
      "original_title": "Making 'The Shining'",
      "title": "Making 'The Shining'",
-     "vote_count": 125,
+     "vote_count": 127,
      "year": 1980
     },
     {
@@ -11202,7 +11139,7 @@
      "original_language": "en",
      "original_title": "The Shining Hour",
      "title": "The Shining Hour",
-     "vote_count": 22,
+     "vote_count": 23,
      "year": 1938
     },
     {
@@ -11236,7 +11173,7 @@
      "original_language": "en",
      "original_title": "The Shining",
      "title": "The Shining",
-     "vote_count": 19882,
+     "vote_count": 19925,
      "year": 1980
     },
     {
@@ -11534,7 +11471,7 @@
    "total": 5
   },
   "to hold a mountain": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 196395,
@@ -11605,7 +11542,7 @@
    "total": 2
   },
   "vagabond": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 291558,
@@ -11654,7 +11591,7 @@
      "original_language": "fr",
      "original_title": "Sans toit ni loi",
      "title": "Vagabond",
-     "vote_count": 388,
+     "vote_count": 389,
      "year": 1985
     },
     {
@@ -11765,7 +11702,7 @@
    "total": 226
   },
   "vertigo": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 106760,
@@ -11806,7 +11743,7 @@
      "original_language": "en",
      "original_title": "Vertigo",
      "title": "Vertigo",
-     "vote_count": 6690,
+     "vote_count": 6705,
      "year": 1958
     },
     {
@@ -11890,20 +11827,20 @@
      "year": null
     },
     {
-     "id": 236312,
-     "original_language": "cs",
-     "original_title": "Závrať",
-     "title": "Vertigo",
-     "vote_count": 4,
-     "year": 1963
-    },
-    {
      "id": 1282722,
      "original_language": "en",
      "original_title": "Vertigo",
      "title": "Vertigo",
      "vote_count": 0,
      "year": 2024
+    },
+    {
+     "id": 236312,
+     "original_language": "cs",
+     "original_title": "Závrať",
+     "title": "Vertigo",
+     "vote_count": 4,
+     "year": 1963
     },
     {
      "id": 1849783,
@@ -11954,7 +11891,7 @@
    "total": 0
   },
   "werckmeister harmonies": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [],
    "results": [
     {
@@ -12064,7 +12001,7 @@
    "total": 1
   },
   "wild strawberries": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 1627363,
@@ -12113,7 +12050,7 @@
      "original_language": "sv",
      "original_title": "Smultronstället",
      "title": "Wild Strawberries",
-     "vote_count": 1907,
+     "vote_count": 1910,
      "year": 1957
     },
     {
@@ -12223,14 +12160,14 @@
    "total": 1
   },
   "your name": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 398818,
      "original_language": "en",
      "original_title": "Call Me by Your Name",
      "title": "Call Me by Your Name",
-     "vote_count": 13121,
+     "vote_count": 13133,
      "year": 2017
     },
     {
@@ -12272,7 +12209,7 @@
      "original_language": "ja",
      "original_title": "君の名は。",
      "title": "Your Name.",
-     "vote_count": 13314,
+     "vote_count": 13351,
      "year": 2016
     },
     {
@@ -12303,14 +12240,14 @@
    "total": 98
   },
   "z": {
-   "fetched_at": "2026-12-19T17:40:21.397988+00:00",
+   "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
     {
      "id": 1507696,
      "original_language": "es",
      "original_title": "Apocalipsis Z: Nuevo mundo",
      "title": "Apocalypse Z: New World",
-     "vote_count": 298,
+     "vote_count": 303,
      "year": 2026
     },
     {
@@ -12318,7 +12255,7 @@
      "original_language": "en",
      "original_title": "World War Z",
      "title": "World War Z",
-     "vote_count": 17443,
+     "vote_count": 17477,
      "year": 2013
     },
     {
@@ -12326,7 +12263,7 @@
      "original_language": "es",
      "original_title": "Apocalipsis Z: el principio del fin",
      "title": "Apocalypse Z: The Beginning of the End",
-     "vote_count": 1401,
+     "vote_count": 1405,
      "year": 2024
     },
     {
@@ -12334,16 +12271,16 @@
      "original_language": "ja",
      "original_title": "老人Z",
      "title": "Roujin Z",
-     "vote_count": 156,
+     "vote_count": 157,
      "year": 1991
     },
     {
-     "id": 303857,
+     "id": 126963,
      "original_language": "ja",
-     "original_title": "ドラゴンボールZ 復活の「F」",
-     "title": "Dragon Ball Z: Resurrection 'F'",
-     "vote_count": 2106,
-     "year": 2015
+     "original_title": "ドラゴンボールZ 神と神",
+     "title": "Dragon Ball Z: Battle of Gods",
+     "vote_count": 1715,
+     "year": 2013
     }
    ],
    "results": [
@@ -12352,7 +12289,7 @@
      "original_language": "fr",
      "original_title": "Z",
      "title": "Z",
-     "vote_count": 683,
+     "vote_count": 685,
      "year": 1969
     },
     {
