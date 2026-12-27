@@ -773,7 +773,7 @@
   },
   "1281775": {
    "directors": [],
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-27T18:29:58.373709+00:00",
    "genres": [
     "Animation"
    ],
@@ -933,24 +933,6 @@
    "runtime": 101,
    "title": "Labyrinth",
    "year": 1986
-  },
-  "1359916": {
-   "directors": [
-    "Yoshiyuki Okuyama"
-   ],
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "id": 1359916,
-   "original_language": "ja",
-   "original_title": "秒速5センチメートル",
-   "overview": "After transferring to the same elementary school, Takaki and Akari become fast friends, bonding over the constant upheaval of moving from town to town. Just as their feelings for each other start to blossom, their shared happiness comes to an end when both of their families are forced to relocate. As the seasons change, Takaki and Akari begin to wonder if they will ever be able to see each other again, and share their secret feelings.",
-   "poster_path": "/wjLrVkmeZLk8iw1grULvoQgRG4u.jpg",
-   "runtime": 121,
-   "title": "5 Centimeters per Second",
-   "year": 2025
   },
   "13614": {
    "directors": [
@@ -1118,7 +1100,7 @@
    "directors": [
     "Alex Bai"
    ],
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-27T18:29:58.373709+00:00",
    "genres": [
     "Animation",
     "Fantasy",
@@ -1866,9 +1848,10 @@
     "Biljana Tutorov",
     "Petar Glomazić"
    ],
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-27T18:29:58.373709+00:00",
    "genres": [
-    "Documentary"
+    "Documentary",
+    "Family"
    ],
    "id": 1596276,
    "original_language": "sr",
@@ -2045,7 +2028,7 @@
    "directors": [
     "Laila Blue"
    ],
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-27T18:29:58.373709+00:00",
    "genres": [
     "Horror",
     "Comedy"
@@ -2827,7 +2810,7 @@
    "directors": [
     "Makoto Shinkai"
    ],
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-27T18:29:58.373709+00:00",
    "genres": [
     "Animation",
     "Romance",
@@ -2971,7 +2954,7 @@
    "directors": [
     "Florian Henckel von Donnersmarck"
    ],
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-27T18:29:58.373709+00:00",
    "genres": [
     "Drama",
     "Romance",
@@ -3259,7 +3242,7 @@
    "directors": [
     "Assaf Bernstein"
    ],
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-27T18:29:58.373709+00:00",
    "genres": [
     "Horror",
     "Thriller",
@@ -3297,7 +3280,7 @@
    "directors": [
     "Mark Blanchard"
    ],
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-27T18:29:58.373709+00:00",
    "genres": [
     "Adventure"
    ],
@@ -3385,7 +3368,7 @@
    "directors": [
     "Gints Zilbalodis"
    ],
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-27T18:29:58.373709+00:00",
    "genres": [
     "Animation",
     "Drama",
@@ -3494,7 +3477,7 @@
    "directors": [
     "Andrija Mugoša"
    ],
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-27T18:29:58.373709+00:00",
    "genres": [
     "Drama"
    ],
@@ -3708,7 +3691,7 @@
    "directors": [
     "Gints Zilbalodis"
    ],
-   "fetched_at": "2026-11-27T09:43:06.555585+00:00",
+   "fetched_at": "2026-12-27T18:29:58.373709+00:00",
    "genres": [
     "Adventure",
     "Animation",
