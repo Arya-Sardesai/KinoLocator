@@ -1,6 +1,6 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-28T08:25:36.040829+00:00",
+ "generated_at": "2026-12-28T23:35:25.034915+00:00",
  "days": 73,
  "first_day": "2026-10-12",
  "last_day": "2026-12-28",
@@ -9,8 +9,8 @@
   "last": "2027-12-21"
  },
  "totals": {
-  "screenings": 1418,
-  "films": 424,
+  "screenings": 1438,
+  "films": 426,
   "cinemas": 5
  },
  "decades": [
@@ -44,7 +44,7 @@
   },
   {
    "decade": 2000,
-   "films": 30
+   "films": 31
   },
   {
    "decade": 2010,
@@ -58,26 +58,26 @@
  "repertory": {
   "cutoff_year": 2025,
   "repertory": {
-   "films": 197,
-   "screenings": 390
+   "films": 198,
+   "screenings": 391
   },
   "new": {
    "films": 126,
-   "screenings": 796
+   "screenings": 814
   },
   "unknown_year": {
-   "films": 101,
-   "screenings": 232
+   "films": 102,
+   "screenings": 233
   }
  },
  "languages": [
   {
    "code": "en",
-   "screenings": 755
+   "screenings": 774
   },
   {
    "code": "unknown",
-   "screenings": 135
+   "screenings": 136
   },
   {
    "code": "ja",
@@ -119,7 +119,7 @@
  "formats": [
   {
    "format": "unlisted",
-   "screenings": 1083
+   "screenings": 1086
   },
   {
    "format": "DCP",
@@ -127,7 +127,7 @@
   },
   {
    "format": "70mm",
-   "screenings": 77
+   "screenings": 94
   },
   {
    "format": "35mm",
@@ -140,16 +140,16 @@
  ],
  "top_films": [
   {
+   "title": "Dune: Part Three",
+   "year": 2026,
+   "tmdb_id": 1170608,
+   "screenings": 63
+  },
+  {
    "title": "Wicker",
    "year": 2026,
    "tmdb_id": 1195803,
    "screenings": 48
-  },
-  {
-   "title": "Dune: Part Three",
-   "year": 2026,
-   "tmdb_id": 1170608,
-   "screenings": 46
   },
   {
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -207,6 +207,11 @@
    "screenings": 570
   },
   {
+   "venue_id": "park_theatre",
+   "name": "The Park Theatre",
+   "screenings": 239
+  },
+  {
    "venue_id": "cinematheque",
    "name": "The Cinematheque",
    "screenings": 237
@@ -214,17 +219,12 @@
   {
    "venue_id": "dunbar_theatre",
    "name": "Dunbar Theatre",
-   "screenings": 226
-  },
-  {
-   "venue_id": "park_theatre",
-   "name": "The Park Theatre",
-   "screenings": 222
+   "screenings": 227
   },
   {
    "venue_id": "rio_theatre",
    "name": "The Rio Theatre",
-   "screenings": 163
+   "screenings": 165
   }
  ]
 }

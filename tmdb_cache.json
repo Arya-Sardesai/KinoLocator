@@ -403,24 +403,6 @@
    "title": "De Gaulle: Liberté",
    "year": 2026
   },
-  "1170322": {
-   "directors": [
-    "Krzysztof Brożek"
-   ],
-   "fetched_at": "2026-11-28T08:56:52.750603+00:00",
-   "genres": [
-    "Documentary",
-    "History"
-   ],
-   "id": 1170322,
-   "original_language": "pl",
-   "original_title": "Katyń",
-   "overview": "The murder of thousands of Polish officers and representatives of the elite by the Soviets was a planned action of extermination of that part of the society of the Second Republic, which formed the foundation of Polish statehood. For the Communists, it was a prelude to their subsequent seizure of power, which is why the Katyn lie became one of the cornerstones of the Polish People's Republic. From the beginning, however, Poles demanded that the truth about the crime be revealed.",
-   "poster_path": null,
-   "runtime": null,
-   "title": "Katyń",
-   "year": 2008
-  },
   "1170608": {
    "directors": [
     "Denis Villeneuve"
@@ -456,24 +438,6 @@
    "runtime": 102,
    "title": "The Recovery Channel",
    "year": 2023
-  },
-  "117483": {
-   "directors": [
-    "Andrzej Wajda"
-   ],
-   "fetched_at": "2026-11-28T08:56:52.750603+00:00",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "id": 117483,
-   "original_language": "pl",
-   "original_title": "Panny z Wilka",
-   "overview": "Set in the late '20s. A thirtyish young man, who heads a small factory, faints at the funeral of a close friend. He decides to go home to his aunt and uncle for a while, but gets involved with a family of five women who had been in love with him at one time though he had apparently loved only one, who, unknown to him, has died since his departure. The women are mainly disillusioned with life or estranged from husbands while the youngest has a crush on him.",
-   "poster_path": "/3C5lc2b4jhoNciDiK80v5gX6wkv.jpg",
-   "runtime": 116,
-   "title": "The Maids of Wilko",
-   "year": 1979
   },
   "1176962": {
    "directors": [
@@ -841,6 +805,25 @@
    "title": "The Hunger Games: Sunrise on the Reaping",
    "year": 2026
   },
+  "1318314": {
+   "directors": [
+    "Ram Kumar"
+   ],
+   "fetched_at": "2026-12-28T23:24:41.844216+00:00",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Drama"
+   ],
+   "id": 1318314,
+   "original_language": "ta",
+   "original_title": "இரண்டு வானம்",
+   "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
+   "poster_path": "/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
+   "runtime": 159,
+   "title": "Irandu Vaanam",
+   "year": 2026
+  },
   "1339713": {
    "directors": [
     "Curry Barker"
@@ -934,25 +917,6 @@
    "title": "Labyrinth",
    "year": 1986
   },
-  "13614": {
-   "directors": [
-    "Andrzej Wajda"
-   ],
-   "fetched_at": "2026-11-28T08:56:52.750603+00:00",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "id": 13614,
-   "original_language": "pl",
-   "original_title": "Katyń",
-   "overview": "On September 1st, 1939, Nazi Germany invades Poland, unleashing World War II. On September 17th, the Soviet Red Army crosses the border. The Polish army, unable to fight on two fronts, is defeated. Thousands of Polish men, both military and government officials, are captured by the invaders. Their fate will only be known several years later.",
-   "poster_path": "/g9yyF5zC2pel0gG6vxlVpkDgZgC.jpg",
-   "runtime": 122,
-   "title": "Katyn",
-   "year": 2007
-  },
   "1375037": {
    "directors": [
     "Andy Sichel"
@@ -986,6 +950,23 @@
    "runtime": 110,
    "title": "Primetime",
    "year": 2026
+  },
+  "13785": {
+   "directors": [
+    "Christopher Guest"
+   ],
+   "fetched_at": "2026-12-28T23:24:41.844216+00:00",
+   "genres": [
+    "Comedy"
+   ],
+   "id": 13785,
+   "original_language": "en",
+   "original_title": "Best in Show",
+   "overview": "The tension is palpable, the excitement is mounting and the heady scent of competition is in the air as hundreds of eager contestants from across America prepare to take part in what is undoubtedly one of the greatest events of their lives -- the Mayflower Dog Show. The canine contestants and their owners are as wondrously diverse as the great country that has bred them.",
+   "poster_path": "/qkYBCMN26SxkQww4gLxUXQm5vr4.jpg",
+   "runtime": 90,
+   "title": "Best in Show",
+   "year": 2000
   },
   "1378791": {
    "directors": [
@@ -1502,25 +1483,6 @@
    "title": "Possible Love",
    "year": 2026
   },
-  "149511": {
-   "directors": [
-    "Andrzej Wajda"
-   ],
-   "fetched_at": "2026-11-28T08:56:52.750603+00:00",
-   "genres": [
-    "War",
-    "Drama",
-    "History"
-   ],
-   "id": 149511,
-   "original_language": "pl",
-   "original_title": "Popioły",
-   "overview": "Set in the time of Napoleon wars, shows how the wars swept over the unfortunate Polish country at the beginning of the XIX-th century. Story revolves around the Polish legion under command of General Dabrowski, who then fought on Napoleon's side with the hopes of Poland's revival.",
-   "poster_path": "/oDqpOIknr3EG4TRLhf7eDdF9dbs.jpg",
-   "runtime": 234,
-   "title": "The Ashes",
-   "year": 1965
-  },
   "149871": {
    "directors": [
     "Isao Takahata"
@@ -1556,21 +1518,6 @@
    "runtime": 85,
    "title": "The Day She Returns",
    "year": 2026
-  },
-  "1502890": {
-   "directors": [
-    "Andrzej Krakowski"
-   ],
-   "fetched_at": "2026-11-28T08:56:52.750603+00:00",
-   "genres": [],
-   "id": 1502890,
-   "original_language": "en",
-   "original_title": "The Wedding Was Beautiful, People Were Crying",
-   "overview": "A 1972 movie.",
-   "poster_path": null,
-   "runtime": null,
-   "title": "The Wedding Was Beautiful, People Were Crying",
-   "year": 1972
   },
   "1504729": {
    "directors": [
@@ -2346,41 +2293,6 @@
    "title": "Spring in a Small Town",
    "year": 1948
   },
-  "224": {
-   "directors": [
-    "Andrzej Wajda"
-   ],
-   "fetched_at": "2026-11-28T08:56:52.750603+00:00",
-   "genres": [
-    "Drama"
-   ],
-   "id": 224,
-   "original_language": "pl",
-   "original_title": "Człowiek z marmuru",
-   "overview": "A young Polish filmmaker sets out to find out what happened to Mateusz Birkut, a bricklayer who became a propaganda hero in the 1950s but later fell out of favor and disappeared.",
-   "poster_path": "/dQWfBHQmdQbcUAeyr0VS1j19uto.jpg",
-   "runtime": 153,
-   "title": "Man of Marble",
-   "year": 1977
-  },
-  "225": {
-   "directors": [
-    "Andrzej Wajda"
-   ],
-   "fetched_at": "2026-11-28T08:56:52.750603+00:00",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "id": 225,
-   "original_language": "pl",
-   "original_title": "Człowiek z żelaza",
-   "overview": "In Warsaw in 1980, the Communist Party sends disgruntled radio reporter Winkel to Gdańsk to dig up dirt on the shipyard strikers - particularly on Maciek Tomczyk, an independent labour union leader whose father was killed in the December 1970 protests. Posing as sympathetic, Winkel interviews the people surrounding Tomczyk, including his detained wife, Agnieszka.",
-   "poster_path": "/22wNUqKyz2m6wzAt31f26H8Y433.jpg",
-   "runtime": 147,
-   "title": "Man of Iron",
-   "year": 1981
-  },
   "22504": {
    "directors": [
     "Paul Grimault"
@@ -2898,24 +2810,6 @@
    "title": "Gauche the Cellist",
    "year": 1982
   },
-  "4202": {
-   "directors": [
-    "Andrzej Wajda"
-   ],
-   "fetched_at": "2026-11-28T08:56:52.750603+00:00",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "id": 4202,
-   "original_language": "fr",
-   "original_title": "Danton",
-   "overview": "Danton and Robespierre were close friends and fought together in the French Revolution, but by 1793 Robespierre was France's ruler, determined to wipe out opposition with a series of mass executions that became known as the Reign of Terror. Danton, well known as a spokesman of the people, had been living in relative solitude in the French countryside, but he returned to Paris to challenge Robespierre's violent rule and call for the people to demand their rights. Robespierre, however, could not accept such a challenge, even from a friend and colleague, and he blocked out a plan for the capture and execution of Danton and his allies.",
-   "poster_path": "/az5XParmpea0fxAjwEgHpUrXzw0.jpg",
-   "runtime": 136,
-   "title": "Danton",
-   "year": 1983
-  },
   "42164": {
    "directors": [
     "Krzysztof Kieślowski"
@@ -2932,23 +2826,6 @@
    "runtime": 112,
    "title": "Camera Buff",
    "year": 1979
-  },
-  "42199": {
-   "directors": [
-    "Andrzej Wajda"
-   ],
-   "fetched_at": "2026-11-28T08:56:52.750603+00:00",
-   "genres": [
-    "Drama"
-   ],
-   "id": 42199,
-   "original_language": "pl",
-   "original_title": "Bez znieczulenia",
-   "overview": "A famous Polish journalist presents a problem for the powers-that-be when he displays his full political skill and knowledge on a television show featuring questions and answers on a world conference by a panel of journalists. His enemies take away his privileges when he is away. The shock of being \"unwanted\" parallels a deeper disappointment in his private life: his wife has an affair with a jealous young rival, and after 15 years of marriage and two daughters wants a divorce. She offers no explanations as he tries to untie these problems himself. All the moves he makes are the wrong ones. He takes on drinking heavily with students eager to attend his seminar after discovering the class has been canceled. The journalist, once suave and commanding, is reduced to silence.",
-   "poster_path": "/bxS0z1Ji4VVWZthMZpooi0Fcviu.jpg",
-   "runtime": 131,
-   "title": "Without Anesthesia",
-   "year": 1978
   },
   "423612": {
    "directors": [
@@ -2968,23 +2845,6 @@
    "runtime": 188,
    "title": "Never Look Away",
    "year": 2018
-  },
-  "42539": {
-   "directors": [
-    "Andrzej Wajda"
-   ],
-   "fetched_at": "2026-11-28T08:56:52.750603+00:00",
-   "genres": [
-    "Drama"
-   ],
-   "id": 42539,
-   "original_language": "pl",
-   "original_title": "Brzezina",
-   "overview": "A man suffering from tuberculosis returns from abroad to stay at his brother's farm, hoping to make amends, while also beginning a love affair with a farm girl.",
-   "poster_path": "/nZWaiNDaY6fWUh8KE9nCKFQXQ00.jpg",
-   "runtime": 99,
-   "title": "The Birch Wood",
-   "year": 1970
   },
   "426": {
    "directors": [
@@ -3132,25 +2992,6 @@
    "title": "Blissfully Yours",
    "year": 2002
   },
-  "47430": {
-   "directors": [
-    "Andrzej Wajda"
-   ],
-   "fetched_at": "2026-11-28T08:56:52.750603+00:00",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "id": 47430,
-   "original_language": "pl",
-   "original_title": "Korczak",
-   "overview": "The story of Polish pedagogue Janusz Korczak and his dedication to protecting Jewish orphans during the war.",
-   "poster_path": "/blBFDoyRWlmtbsaCwEOoqsUI7lP.jpg",
-   "runtime": 115,
-   "title": "Korczak",
-   "year": 1990
-  },
   "478041": {
    "directors": [],
    "fetched_at": "2026-12-11T06:38:34.373185+00:00",
@@ -3201,24 +3042,6 @@
    "runtime": 134,
    "title": "Before Night Falls",
    "year": 2000
-  },
-  "511": {
-   "directors": [
-    "Andrzej Wajda"
-   ],
-   "fetched_at": "2026-11-28T08:56:52.750603+00:00",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "id": 511,
-   "original_language": "pl",
-   "original_title": "Ziemia obiecana",
-   "overview": "At the turn of the century, Lodz, Poland, was a quick-paced manufacturing center for textiles, replete with cutthroat industrialists and unsafe working conditions. Three young friends, a Pole, a Jew, and a German, pool their money together to build a factory.",
-   "poster_path": "/pjk8K5MpQJX0XczTC2KOVWNj0lC.jpg",
-   "runtime": 179,
-   "title": "The Promised Land",
-   "year": 1975
   },
   "51110": {
    "directors": [
@@ -3962,42 +3785,6 @@
    "runtime": 120,
    "title": "Ray Gunn",
    "year": 2026
-  },
-  "94527": {
-   "directors": [
-    "Andrzej Wajda"
-   ],
-   "fetched_at": "2026-11-28T08:56:52.750603+00:00",
-   "genres": [
-    "Drama"
-   ],
-   "id": 94527,
-   "original_language": "pl",
-   "original_title": "Wszystko na sprzedaż",
-   "overview": "Wajda's homage to Zbigniew Cybulski, the \"Polish James Dean\" who starred in the director's ASHES AND DIAMONDS and died young. The movie follows the tribulations of a director attempting to make a movie with a Cybulski-like star who never shows up.",
-   "poster_path": "/oPTIKRNJ2rexJS93AjIdBbr2lcA.jpg",
-   "runtime": 105,
-   "title": "Everything for Sale",
-   "year": 1969
-  },
-  "9479": {
-   "directors": [
-    "Henry Selick"
-   ],
-   "fetched_at": "2026-11-28T08:56:52.750603+00:00",
-   "genres": [
-    "Fantasy",
-    "Animation",
-    "Family"
-   ],
-   "id": 9479,
-   "original_language": "en",
-   "original_title": "The Nightmare Before Christmas",
-   "overview": "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning in his place. But, as the holiday approaches, Jack's rag-doll girlfriend Sally tries to foil his well-meaning yet misguided plans.",
-   "poster_path": "/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg",
-   "runtime": 76,
-   "title": "The Nightmare Before Christmas",
-   "year": 1993
   },
   "950028": {
    "directors": [
@@ -4851,6 +4638,54 @@
     }
    ],
    "total": 1
+  },
+  "best in show": {
+   "fetched_at": "2026-12-28T23:24:41.844216+00:00",
+   "loose": [
+    {
+     "id": 352510,
+     "original_language": "en",
+     "original_title": "Fantasia in Best Show Minor",
+     "title": "Fantasia in Best Show Minor",
+     "vote_count": 0,
+     "year": 2010
+    },
+    {
+     "id": 338169,
+     "original_language": "en",
+     "original_title": "Strawberry Shortcake: Berry Best in Show",
+     "title": "Strawberry Shortcake: Berry Best in Show",
+     "vote_count": 2,
+     "year": 2015
+    },
+    {
+     "id": 816723,
+     "original_language": "en",
+     "original_title": "Ticket to Hollywood",
+     "title": "Ticket to Hollywood",
+     "vote_count": 0,
+     "year": 1984
+    }
+   ],
+   "results": [
+    {
+     "id": 13785,
+     "original_language": "en",
+     "original_title": "Best in Show",
+     "title": "Best in Show",
+     "vote_count": 730,
+     "year": 2000
+    },
+    {
+     "id": 1720074,
+     "original_language": "xx",
+     "original_title": "Best in Show",
+     "title": "Best in Show",
+     "vote_count": 0,
+     "year": 2026
+    }
+   ],
+   "total": 5
   },
   "bitter christmas": {
    "fetched_at": "2026-12-25T07:42:59.139700+00:00",
@@ -7274,6 +7109,21 @@
    ],
    "total": 1
   },
+  "irandu vaanam": {
+   "fetched_at": "2026-12-28T23:24:41.844216+00:00",
+   "loose": [],
+   "results": [
+    {
+     "id": 1318314,
+     "original_language": "ta",
+     "original_title": "இரண்டு வானம்",
+     "title": "Irandu Vaanam",
+     "vote_count": 1,
+     "year": 2026
+    }
+   ],
+   "total": 1
+  },
   "it s a wonderful life": {
    "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
@@ -7531,6 +7381,18 @@
     }
    ],
    "total": 1
+  },
+  "knitflix best in show": {
+   "fetched_at": "2026-12-28T23:24:41.844216+00:00",
+   "loose": [],
+   "results": [],
+   "total": 0
+  },
+  "knitflix best in show|2000": {
+   "fetched_at": "2026-12-28T23:24:41.844216+00:00",
+   "loose": [],
+   "results": [],
+   "total": 0
   },
   "kokuho": {
    "fetched_at": "2026-12-23T19:37:33.591569+00:00",
