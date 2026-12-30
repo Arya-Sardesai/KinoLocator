@@ -1,15 +1,15 @@
 {
  "stats_version": 1,
- "generated_at": "2026-12-29T20:59:33.500475+00:00",
- "days": 74,
+ "generated_at": "2026-12-30T08:09:37.445443+00:00",
+ "days": 75,
  "first_day": "2026-10-12",
- "last_day": "2026-12-29",
+ "last_day": "2026-12-30",
  "screening_dates": {
   "first": "2026-10-12",
   "last": "2027-12-21"
  },
  "totals": {
-  "screenings": 1439,
+  "screenings": 1454,
   "films": 426,
   "cinemas": 5
  },
@@ -63,21 +63,21 @@
   },
   "new": {
    "films": 126,
-   "screenings": 815
+   "screenings": 823
   },
   "unknown_year": {
    "films": 102,
-   "screenings": 233
+   "screenings": 240
   }
  },
  "languages": [
   {
    "code": "en",
-   "screenings": 775
+   "screenings": 783
   },
   {
    "code": "unknown",
-   "screenings": 136
+   "screenings": 143
   },
   {
    "code": "ja",
@@ -119,7 +119,7 @@
  "formats": [
   {
    "format": "unlisted",
-   "screenings": 1087
+   "screenings": 1102
   },
   {
    "format": "DCP",
@@ -143,7 +143,7 @@
    "title": "Dune: Part Three",
    "year": 2026,
    "tmdb_id": 1170608,
-   "screenings": 63
+   "screenings": 77
   },
   {
    "title": "Wicker",
@@ -156,6 +156,12 @@
    "year": 2026,
    "tmdb_id": 1300968,
    "screenings": 46
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "year": null,
+   "tmdb_id": null,
+   "screenings": 35
   },
   {
    "title": "LA BOLA NEGRA",
@@ -188,16 +194,10 @@
    "screenings": 29
   },
   {
-   "title": "Avengers: Doomsday",
+   "title": "Fatherland",
    "year": 2026,
-   "tmdb_id": 1003596,
-   "screenings": 28
-  },
-  {
-   "title": "Avengers: Doomsday",
-   "year": null,
-   "tmdb_id": null,
-   "screenings": 28
+   "tmdb_id": 1437696,
+   "screenings": 24
   }
  ],
  "cinemas": [
@@ -205,6 +205,11 @@
    "venue_id": "viff_centre",
    "name": "VIFF Centre",
    "screenings": 570
+  },
+  {
+   "venue_id": "dunbar_theatre",
+   "name": "Dunbar Theatre",
+   "screenings": 242
   },
   {
    "venue_id": "park_theatre",
@@ -215,11 +220,6 @@
    "venue_id": "cinematheque",
    "name": "The Cinematheque",
    "screenings": 237
-  },
-  {
-   "venue_id": "dunbar_theatre",
-   "name": "Dunbar Theatre",
-   "screenings": 227
   },
   {
    "venue_id": "rio_theatre",

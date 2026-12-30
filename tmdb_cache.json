@@ -4067,70 +4067,6 @@
    ],
    "total": 5
   },
-  "akashi": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
-   "loose": [
-    {
-     "id": 18095,
-     "original_language": "ja",
-     "original_title": "ドラゴンボールＧＴ 悟空外伝！ 勇気の証しは四星球",
-     "title": "Dragon Ball GT: A Hero's Legacy",
-     "vote_count": 410,
-     "year": 1997
-    },
-    {
-     "id": 714430,
-     "original_language": "en",
-     "original_title": "Akashinga: The Brave Ones",
-     "title": "Akashinga: The Brave Ones",
-     "vote_count": 9,
-     "year": 2020
-    },
-    {
-     "id": 1731940,
-     "original_language": "ja",
-     "original_title": "この道赤信号",
-     "title": "Kono michi akashingō",
-     "vote_count": 0,
-     "year": 1964
-    },
-    {
-     "id": 1261409,
-     "original_language": "ja",
-     "original_title": "ウルトラセブン EVOLUTION EPISODE：5 アカシックレコード",
-     "title": "UltraSeven Evolution - Episode 5: Akashic Records",
-     "vote_count": 2,
-     "year": 2002
-    },
-    {
-     "id": 125222,
-     "original_language": "ja",
-     "original_title": "洲崎パラダイス　赤信号",
-     "title": "Suzaki Paradise: Red Light District",
-     "vote_count": 28,
-     "year": 1956
-    }
-   ],
-   "results": [
-    {
-     "id": 1537161,
-     "original_language": "ja",
-     "original_title": "あかし",
-     "title": "Akashi",
-     "vote_count": 0,
-     "year": 2025
-    },
-    {
-     "id": 632637,
-     "original_language": "ja",
-     "original_title": "あかし",
-     "title": "Akashi",
-     "vote_count": 1,
-     "year": 2018
-    }
-   ],
-   "total": 8
-  },
   "all of a sudden": {
    "fetched_at": "2026-12-26T18:09:21.046615+00:00",
    "loose": [
@@ -4322,7 +4258,7 @@
    "total": 4
   },
   "avengers doomsday in digital 3d": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
+   "fetched_at": "2026-12-30T07:59:08.794830+00:00",
    "loose": [],
    "results": [],
    "total": 0
@@ -5413,78 +5349,6 @@
    "results": [],
    "total": 10
   },
-  "die hard": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
-   "loose": [
-    {
-     "id": 1573,
-     "original_language": "en",
-     "original_title": "Die Hard 2",
-     "title": "Die Hard 2",
-     "vote_count": 6790,
-     "year": 1990
-    },
-    {
-     "id": 1572,
-     "original_language": "en",
-     "original_title": "Die Hard: With a Vengeance",
-     "title": "Die Hard: With a Vengeance",
-     "vote_count": 7043,
-     "year": 1995
-    },
-    {
-     "id": 1571,
-     "original_language": "en",
-     "original_title": "Live Free or Die Hard",
-     "title": "Live Free or Die Hard",
-     "vote_count": 6691,
-     "year": 2007
-    },
-    {
-     "id": 28339,
-     "original_language": "en",
-     "original_title": "Hard to Die",
-     "title": "Hard to Die",
-     "vote_count": 77,
-     "year": 1990
-    },
-    {
-     "id": 47964,
-     "original_language": "en",
-     "original_title": "A Good Day to Die Hard",
-     "title": "A Good Day to Die Hard",
-     "vote_count": 6987,
-     "year": 2013
-    }
-   ],
-   "results": [
-    {
-     "id": 562,
-     "original_language": "en",
-     "original_title": "Die Hard",
-     "title": "Die Hard",
-     "vote_count": 13046,
-     "year": 1988
-    },
-    {
-     "id": 721037,
-     "original_language": "ru",
-     "original_title": "Крепкий орешек",
-     "title": "Die Hard",
-     "vote_count": 5,
-     "year": 1996
-    },
-    {
-     "id": 1774905,
-     "original_language": "fa",
-     "original_title": "جان سخت",
-     "title": "Die Hard",
-     "vote_count": 0,
-     "year": 1971
-    }
-   ],
-   "total": 124
-  },
   "die rebellion": {
    "fetched_at": "2026-12-25T19:21:02.784904+00:00",
    "loose": [
@@ -5565,7 +5429,7 @@
    "total": 1
   },
   "digger": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
+   "fetched_at": "2026-12-30T07:59:08.794830+00:00",
    "loose": [
     {
      "id": 392985,
@@ -5614,7 +5478,7 @@
      "original_language": "en",
      "original_title": "Digger",
      "title": "Digger",
-     "vote_count": 583,
+     "vote_count": 658,
      "year": 2026
     },
     {
@@ -5622,7 +5486,7 @@
      "original_language": "el",
      "original_title": "Digger",
      "title": "Digger",
-     "vote_count": 31,
+     "vote_count": 32,
      "year": 2021
     },
     {
@@ -5725,7 +5589,7 @@
    "total": 138
   },
   "doomsday in digital 3d": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
+   "fetched_at": "2026-12-30T07:59:08.794830+00:00",
    "loose": [],
    "results": [],
    "total": 0
@@ -7303,14 +7167,14 @@
    "total": 21
   },
   "ken russell s the devils": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
+   "fetched_at": "2026-12-30T07:59:08.794830+00:00",
    "loose": [
     {
      "id": 31767,
      "original_language": "en",
      "original_title": "The Devils",
      "title": "The Devils",
-     "vote_count": 531,
+     "vote_count": 538,
      "year": 1971
     }
    ],
@@ -7318,14 +7182,14 @@
    "total": 1
   },
   "ken russell s the devils|1971": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
+   "fetched_at": "2026-12-30T07:59:08.794830+00:00",
    "loose": [
     {
      "id": 31767,
      "original_language": "en",
      "original_title": "The Devils",
      "title": "The Devils",
-     "vote_count": 531,
+     "vote_count": 538,
      "year": 1971
     }
    ],
@@ -8811,7 +8675,7 @@
    "total": 2
   },
   "roadless": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
+   "fetched_at": "2026-12-30T07:59:08.794830+00:00",
    "loose": [],
    "results": [
     {
@@ -9903,14 +9767,14 @@
    "total": 1
   },
   "the devils": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
+   "fetched_at": "2026-12-30T07:59:08.794830+00:00",
    "loose": [
     {
      "id": 1813,
      "original_language": "en",
      "original_title": "The Devil's Advocate",
      "title": "The Devil's Advocate",
-     "vote_count": 7293,
+     "vote_count": 7313,
      "year": 1997
     },
     {
@@ -9918,7 +9782,7 @@
      "original_language": "en",
      "original_title": "The Devil's Mouth",
      "title": "The Devil's Mouth",
-     "vote_count": 885,
+     "vote_count": 888,
      "year": 2026
     },
     {
@@ -9926,7 +9790,7 @@
      "original_language": "en",
      "original_title": "The Devil's Own",
      "title": "The Devil's Own",
-     "vote_count": 1454,
+     "vote_count": 1455,
      "year": 1997
     },
     {
@@ -9934,16 +9798,16 @@
      "original_language": "en",
      "original_title": "The Devil's Rejects",
      "title": "The Devil's Rejects",
-     "vote_count": 1649,
+     "vote_count": 1652,
      "year": 2005
     },
     {
-     "id": 1530875,
+     "id": 1324696,
      "original_language": "en",
-     "original_title": "All the Devils Are Here",
-     "title": "All the Devils Are Here",
-     "vote_count": 101,
-     "year": 2025
+     "original_title": "Devils in the Bush",
+     "title": "Devils in the Bush",
+     "vote_count": 0,
+     "year": 2026
     }
    ],
    "results": [
@@ -9952,7 +9816,7 @@
      "original_language": "en",
      "original_title": "The Devils",
      "title": "The Devils",
-     "vote_count": 531,
+     "vote_count": 538,
      "year": 1971
     },
     {
@@ -9972,7 +9836,7 @@
      "year": 2002
     }
    ],
-   "total": 634
+   "total": 636
   },
   "the dinner": {
    "fetched_at": "2026-12-24T07:29:03.338821+00:00",
@@ -10132,68 +9996,6 @@
     }
    ],
    "total": 1
-  },
-  "the fellowship of the rings": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
-   "loose": [
-    {
-     "id": 120,
-     "original_language": "en",
-     "original_title": "The Lord of the Rings: The Fellowship of the Ring",
-     "title": "The Lord of the Rings: The Fellowship of the Ring",
-     "vote_count": 29191,
-     "year": 2001
-    },
-    {
-     "id": 1381105,
-     "original_language": "en",
-     "original_title": "Суета вокруг колец: Братство",
-     "title": "Trouble of the Rings: The Fellowship",
-     "vote_count": 1,
-     "year": 2002
-    },
-    {
-     "id": 622231,
-     "original_language": "en",
-     "original_title": "The Making of The Fellowship of the Ring",
-     "title": "The Making of The Fellowship of the Ring",
-     "vote_count": 14,
-     "year": 2006
-    },
-    {
-     "id": 192349,
-     "original_language": "en",
-     "original_title": "Beyond the Movie: The Fellowship of the Ring",
-     "title": "Beyond the Movie: The Fellowship of the Ring",
-     "vote_count": 20,
-     "year": 2001
-    }
-   ],
-   "results": [],
-   "total": 4
-  },
-  "the fellowship of the rings|2001": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
-   "loose": [
-    {
-     "id": 120,
-     "original_language": "en",
-     "original_title": "The Lord of the Rings: The Fellowship of the Ring",
-     "title": "The Lord of the Rings: The Fellowship of the Ring",
-     "vote_count": 29191,
-     "year": 2001
-    },
-    {
-     "id": 192349,
-     "original_language": "en",
-     "original_title": "Beyond the Movie: The Fellowship of the Ring",
-     "title": "Beyond the Movie: The Fellowship of the Ring",
-     "vote_count": 20,
-     "year": 2001
-    }
-   ],
-   "results": [],
-   "total": 2
   },
   "the friend s house is here": {
    "fetched_at": "2026-12-26T18:09:21.046615+00:00",
@@ -10384,124 +10186,6 @@
    ],
    "total": 3
   },
-  "the lord of the rings the fellowship of the rings": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
-   "loose": [
-    {
-     "id": 120,
-     "original_language": "en",
-     "original_title": "The Lord of the Rings: The Fellowship of the Ring",
-     "title": "The Lord of the Rings: The Fellowship of the Ring",
-     "vote_count": 29189,
-     "year": 2001
-    },
-    {
-     "id": 622231,
-     "original_language": "en",
-     "original_title": "The Making of The Fellowship of the Ring",
-     "title": "The Making of The Fellowship of the Ring",
-     "vote_count": 14,
-     "year": 2006
-    },
-    {
-     "id": 192349,
-     "original_language": "en",
-     "original_title": "Beyond the Movie: The Fellowship of the Ring",
-     "title": "Beyond the Movie: The Fellowship of the Ring",
-     "vote_count": 20,
-     "year": 2001
-    }
-   ],
-   "results": [],
-   "total": 3
-  },
-  "the lord of the rings the fellowship of the rings|2001": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
-   "loose": [
-    {
-     "id": 120,
-     "original_language": "en",
-     "original_title": "The Lord of the Rings: The Fellowship of the Ring",
-     "title": "The Lord of the Rings: The Fellowship of the Ring",
-     "vote_count": 29190,
-     "year": 2001
-    },
-    {
-     "id": 192349,
-     "original_language": "en",
-     "original_title": "Beyond the Movie: The Fellowship of the Ring",
-     "title": "Beyond the Movie: The Fellowship of the Ring",
-     "vote_count": 20,
-     "year": 2001
-    }
-   ],
-   "results": [],
-   "total": 2
-  },
-  "the lord of the rings the return of the king": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
-   "loose": [
-    {
-     "id": 1361,
-     "original_language": "en",
-     "original_title": "The Return of the King",
-     "title": "The Return of the King",
-     "vote_count": 231,
-     "year": 1980
-    },
-    {
-     "id": 517834,
-     "original_language": "en",
-     "original_title": "The Making of The Return of the King",
-     "title": "The Making of The Return of the King",
-     "vote_count": 12,
-     "year": 2006
-    },
-    {
-     "id": 218166,
-     "original_language": "en",
-     "original_title": "Beyond the Movie: The Return of the King",
-     "title": "Beyond the Movie: The Return of the King",
-     "vote_count": 15,
-     "year": 2003
-    }
-   ],
-   "results": [
-    {
-     "id": 122,
-     "original_language": "en",
-     "original_title": "The Lord of the Rings: The Return of the King",
-     "title": "The Lord of the Rings: The Return of the King",
-     "vote_count": 28133,
-     "year": 2003
-    }
-   ],
-   "total": 4
-  },
-  "the lord of the rings the two towers": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
-   "loose": [
-    {
-     "id": 622236,
-     "original_language": "en",
-     "original_title": "The Making of The Two Towers",
-     "title": "The Making of The Two Towers",
-     "vote_count": 13,
-     "year": 2006
-    }
-   ],
-   "results": [
-    {
-     "id": 121,
-     "original_language": "en",
-     "original_title": "The Lord of the Rings: The Two Towers",
-     "title": "The Lord of the Rings: The Two Towers",
-     "vote_count": 25267,
-     "year": 2002
-    }
-   ],
-   "total": 2
-  },
   "the misfits": {
    "fetched_at": "2026-12-25T19:21:02.784904+00:00",
    "loose": [
@@ -10605,21 +10289,6 @@
     }
    ],
    "total": 28
-  },
-  "the muppet christmas carol": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
-   "loose": [],
-   "results": [
-    {
-     "id": 10437,
-     "original_language": "en",
-     "original_title": "The Muppet Christmas Carol",
-     "title": "The Muppet Christmas Carol",
-     "vote_count": 1279,
-     "year": 1992
-    }
-   ],
-   "total": 1
   },
   "the piano": {
    "fetched_at": "2026-12-25T19:21:02.784904+00:00",
@@ -11304,30 +10973,6 @@
    ],
    "total": 2
   },
-  "tokyo godfathers": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
-   "loose": [
-    {
-     "id": 1534952,
-     "original_language": "en",
-     "original_title": "Unexpected Tours: The Making of Tokyo Godfathers",
-     "title": "Unexpected Tours: The Making of Tokyo Godfathers",
-     "vote_count": 0,
-     "year": 2004
-    }
-   ],
-   "results": [
-    {
-     "id": 13398,
-     "original_language": "ja",
-     "original_title": "東京ゴッドファーザーズ",
-     "title": "Tokyo Godfathers",
-     "vote_count": 1640,
-     "year": 2003
-    }
-   ],
-   "total": 2
-  },
   "union county": {
    "fetched_at": "2026-12-23T19:37:33.591569+00:00",
    "loose": [],
@@ -11796,7 +11441,7 @@
    "total": 22
   },
   "wild horse nine": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
+   "fetched_at": "2026-12-30T07:59:08.794830+00:00",
    "loose": [],
    "results": [
     {
@@ -11804,7 +11449,7 @@
      "original_language": "en",
      "original_title": "Wild Horse Nine",
      "title": "Wild Horse Nine",
-     "vote_count": 441,
+     "vote_count": 458,
      "year": 2026
     }
    ],
@@ -11883,7 +11528,7 @@
    "total": 10
   },
   "wildwood": {
-   "fetched_at": "2026-12-23T07:18:44.451190+00:00",
+   "fetched_at": "2026-12-30T07:59:08.794830+00:00",
    "loose": [
     {
      "id": 669683,
@@ -11932,7 +11577,7 @@
      "original_language": "en",
      "original_title": "Wildwood",
      "title": "Wildwood",
-     "vote_count": 560,
+     "vote_count": 625,
      "year": 2026
     },
     {
