@@ -56,23 +56,6 @@
    "title": "Strange River",
    "year": 2025
   },
-  "10404": {
-   "directors": [
-    "Zhang Yimou"
-   ],
-   "fetched_at": "2026-11-30T09:54:54.870265+00:00",
-   "genres": [
-    "Drama"
-   ],
-   "id": 10404,
-   "original_language": "zh",
-   "original_title": "大红灯笼高高挂",
-   "overview": "In 1920s China, 19-year-old Songlian becomes a concubine of a powerful lord and is forced to compete with his three wives for the privileges gained.",
-   "poster_path": "/j6MGZpg55cTqlHHwahBtzI2qQg1.jpg",
-   "runtime": 125,
-   "title": "Raise the Red Lantern",
-   "year": 1991
-  },
   "10437": {
    "directors": [
     "Brian Henson"
@@ -2158,21 +2141,6 @@
    "title": "Relax, Open Your Eyes",
    "year": 2026
   },
-  "1781858": {
-   "directors": [
-    "Stephen Crowe"
-   ],
-   "fetched_at": "2026-11-30T09:54:54.870265+00:00",
-   "genres": [],
-   "id": 1781858,
-   "original_language": "en",
-   "original_title": "The Minotaur",
-   "overview": "The Minotaur is a retelling of the Greek myth about a half man / half bull who is imprisoned in a labyrinth by King Minos. The film is made from 35mm slides found on eBay, each with a drawing scratched into the surface. Employing 2,500 drawings, The Minotaur took 10 months to make—having gone through several early forms including as a computer game and a clumsy animation made solely from mosaics. Music written and performed by Stephen Crowe.",
-   "poster_path": null,
-   "runtime": 5,
-   "title": "The Minotaur",
-   "year": 2026
-  },
   "1791": {
    "directors": [
     "Michael Haneke"
@@ -3402,25 +3370,6 @@
    "title": "Nostalgia for the Light",
    "year": 2010
   },
-  "742": {
-   "directors": [
-    "Lukas Moodysson"
-   ],
-   "fetched_at": "2026-11-30T09:54:54.870265+00:00",
-   "genres": [
-    "Drama",
-    "Comedy",
-    "Romance"
-   ],
-   "id": 742,
-   "original_language": "sv",
-   "original_title": "Tillsammans",
-   "overview": "Elisabeth leaves her abusive and drunken husband Rolf, and goes to live with her brother, Göran. The year is 1975 and Göran lives in a commune called Together. Living in this leftist commune Elisabeth learns that the world can be viewed from different perspectives.",
-   "poster_path": "/fIY5xko6dJOcn0hckudIhPXobve.jpg",
-   "runtime": 106,
-   "title": "Together",
-   "year": 2000
-  },
   "787118": {
    "directors": [
     "Stephen Harrison"
@@ -3581,25 +3530,6 @@
    "runtime": null,
    "title": "Wildwood",
    "year": null
-  },
-  "848700": {
-   "directors": [
-    "Andrei Zvyagintsev"
-   ],
-   "fetched_at": "2026-11-30T09:54:54.870265+00:00",
-   "genres": [
-    "Drama",
-    "Crime",
-    "Thriller"
-   ],
-   "id": 848700,
-   "original_language": "fr",
-   "original_title": "Minotaure",
-   "overview": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
-   "poster_path": "/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
-   "runtime": 142,
-   "title": "Minotaur",
-   "year": 2026
   },
   "865342": {
    "directors": [
@@ -3901,7 +3831,7 @@
    "total": 1
   },
   "a long winter": {
-   "fetched_at": "2026-12-23T19:37:33.591569+00:00",
+   "fetched_at": "2026-12-30T20:17:31.727480+00:00",
    "loose": [
     {
      "id": 612172,
@@ -5755,7 +5685,7 @@
    "total": 7980
   },
   "everybody digs bill evans": {
-   "fetched_at": "2026-12-23T19:37:33.591569+00:00",
+   "fetched_at": "2026-12-30T20:17:31.727480+00:00",
    "loose": [],
    "results": [
     {
@@ -6476,7 +6406,7 @@
    "total": 3
   },
   "gazelle": {
-   "fetched_at": "2026-12-23T19:37:33.591569+00:00",
+   "fetched_at": "2026-12-30T20:17:31.727480+00:00",
    "loose": [
     {
      "id": 1256695,
@@ -6812,7 +6742,7 @@
    "total": 0
   },
   "housekeeping": {
-   "fetched_at": "2026-12-23T19:37:33.591569+00:00",
+   "fetched_at": "2026-12-30T20:17:31.727480+00:00",
    "loose": [
     {
      "id": 1422674,
@@ -6835,7 +6765,7 @@
      "original_language": "mk",
      "original_title": "Домаќинство за почетници",
      "title": "Housekeeping for Beginners",
-     "vote_count": 24,
+     "vote_count": 25,
      "year": 2024
     },
     {
@@ -6857,11 +6787,19 @@
    ],
    "results": [
     {
+     "id": 731395,
+     "original_language": "en",
+     "original_title": "Housekeeping",
+     "title": "Housekeeping",
+     "vote_count": 5,
+     "year": 2018
+    },
+    {
      "id": 65501,
      "original_language": "en",
      "original_title": "Housekeeping",
      "title": "Housekeeping",
-     "vote_count": 58,
+     "vote_count": 59,
      "year": 1987
     },
     {
@@ -6879,14 +6817,6 @@
      "title": "Housekeeping",
      "vote_count": 3,
      "year": 2015
-    },
-    {
-     "id": 731395,
-     "original_language": "en",
-     "original_title": "Housekeeping",
-     "title": "Housekeeping",
-     "vote_count": 5,
-     "year": 2018
     },
     {
      "id": 1382109,
@@ -7224,7 +7154,7 @@
    "total": 0
   },
   "kokuho": {
-   "fetched_at": "2026-12-23T19:37:33.591569+00:00",
+   "fetched_at": "2026-12-30T20:17:31.727480+00:00",
    "loose": [],
    "results": [
     {
@@ -7335,7 +7265,7 @@
    "total": 3
   },
   "la gradiva": {
-   "fetched_at": "2026-12-23T19:37:33.591569+00:00",
+   "fetched_at": "2026-12-30T20:17:31.727480+00:00",
    "loose": [],
    "results": [
     {
@@ -7343,7 +7273,7 @@
      "original_language": "fr",
      "original_title": "La Gradiva",
      "title": "La Gradiva",
-     "vote_count": 80,
+     "vote_count": 87,
      "year": 2026
     }
    ],
@@ -8166,7 +8096,7 @@
    "total": 1
   },
   "once upon a time in the middle east": {
-   "fetched_at": "2026-12-23T19:37:33.591569+00:00",
+   "fetched_at": "2026-12-30T20:17:31.727480+00:00",
    "loose": [],
    "results": [
     {
@@ -8174,7 +8104,7 @@
      "original_language": "zh",
      "original_title": "欢迎来龙餐馆",
      "title": "Once Upon a Time in the Middle East",
-     "vote_count": 85,
+     "vote_count": 91,
      "year": 2026
     }
    ],
@@ -8636,7 +8566,7 @@
    "total": 24
   },
   "relax open your eyes": {
-   "fetched_at": "2026-12-23T19:37:33.591569+00:00",
+   "fetched_at": "2026-12-30T20:17:31.727480+00:00",
    "loose": [],
    "results": [
     {
@@ -8858,23 +8788,31 @@
    "total": 238
   },
   "rose": {
-   "fetched_at": "2026-12-23T19:37:33.591569+00:00",
+   "fetched_at": "2026-12-30T20:17:31.727480+00:00",
    "loose": [
     {
      "id": 192,
      "original_language": "en",
      "original_title": "The Name of the Rose",
      "title": "The Name of the Rose",
-     "vote_count": 3509,
+     "vote_count": 3514,
      "year": 1986
     },
     {
-     "id": 636565,
-     "original_language": "it",
-     "original_title": "L'incredibile storia dell'Isola delle Rose",
-     "title": "Rose Island",
-     "vote_count": 1439,
-     "year": 2020
+     "id": 1597713,
+     "original_language": "en",
+     "original_title": "Mary Rose",
+     "title": "Mary Rose",
+     "vote_count": 0,
+     "year": null
+    },
+    {
+     "id": 1399525,
+     "original_language": "en",
+     "original_title": "Rose of Nevada",
+     "title": "Rose of Nevada",
+     "vote_count": 54,
+     "year": 2026
     },
     {
      "id": 1631917,
@@ -8889,16 +8827,8 @@
      "original_language": "en",
      "original_title": "Wild Rose",
      "title": "Wild Rose",
-     "vote_count": 383,
+     "vote_count": 384,
      "year": 2019
-    },
-    {
-     "id": 32221,
-     "original_language": "en",
-     "original_title": "Rambling Rose",
-     "title": "Rambling Rose",
-     "vote_count": 88,
-     "year": 1991
     }
    ],
    "results": [
@@ -8907,7 +8837,7 @@
      "original_language": "de",
      "original_title": "Rose",
      "title": "Rose",
-     "vote_count": 85,
+     "vote_count": 91,
      "year": 2026
     },
     {
@@ -8943,7 +8873,7 @@
      "year": 1998
     }
    ],
-   "total": 2266
+   "total": 2270
   },
   "shaun the sheep the beast of mossy bottom": {
    "fetched_at": "2026-12-26T18:09:21.046615+00:00",
@@ -10974,7 +10904,7 @@
    "total": 2
   },
   "union county": {
-   "fetched_at": "2026-12-23T19:37:33.591569+00:00",
+   "fetched_at": "2026-12-30T20:17:31.727480+00:00",
    "loose": [],
    "results": [
     {
@@ -10982,7 +10912,7 @@
      "original_language": "en",
      "original_title": "Union County",
      "title": "Union County",
-     "vote_count": 20,
+     "vote_count": 21,
      "year": 2026
     },
     {
